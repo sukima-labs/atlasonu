@@ -1,0 +1,69 @@
+Instalación de los servicios de ATLAS ONU en el mini PC (usuario: jeisson)
+==========================================================================
+
+Estas unidades corren como servicios de usuario de systemd (`systemctl --user`),
+en una máquina de 7 GB de RAM compartida con DignityOS, Ollama y Mi empleo.
+Las unidades usan `%h` (nunca rutas fijas) y se instalan en `~/.config/systemd/user/`.
+
+1. Paquetes del sistema necesarios (si no están ya)
+---------------------------------------------------
+sudo apt update
+sudo apt install -y git python3 python3-venv poppler-utils gh
+
+2. Clonar el repositorio del servicio (clon dedicado, no editar a mano)
+-----------------------------------------------------------------------
+git clone https://github.com/sukima-labs/atlasonu.git ~/servidor-atlas
+
+3. Crear carpetas de datos y de aislamiento de IA
+-------------------------------------------------
+mkdir -p ~/.local/share/atlas-onu/{textos,modelos/gguf,trad,codex-home,codex-vacio,agy-vacio}
+mkdir -p ~/.config/atlas-onu ~/.config/systemd/user
+chmod 700 ~/.local/share/atlas-onu/codex-home ~/.local/share/atlas-onu/codex-vacio ~/.local/share/atlas-onu/agy-vacio
+
+El contador de visitas vive en `~/.local/share/atlas-onu/visitas.json`
+(si se migra desde otro servidor, copiarlo ahí antes de arrancar).
+
+4. Entorno virtual de Python (búsqueda por significado con fastembed)
+---------------------------------------------------------------------
+python3 -m venv ~/.local/share/atlas-onu/venv
+~/.local/share/atlas-onu/venv/bin/pip install --upgrade pip
+~/.local/share/atlas-onu/venv/bin/pip install -r ~/servidor-atlas/scripts/mini_pc/requirements.txt
+
+5. Motores de IA para «Preguntar a los documentos»
+--------------------------------------------------
+- Codex CLI en `~/.local/bin/codex` y enlace simbólico obligatorio a la sesión:
+  ln -sfn ~/.codex/auth.json ~/.local/share/atlas-onu/codex-home/auth.json
+  (si `auth.json` no es un enlace simbólico, `preguntar.py` salta Codex y pasa a Gemini).
+- Antigravity CLI (`agy`) en `~/.local/bin/agy` con sesión iniciada para el respaldo con Gemini.
+
+6. Traducción semanal local (T95)
+---------------------------------
+- Binario `llama-server` en `~/.local/opt/llama.cpp/current/llama-server`.
+- Modelo GGUF en `~/.local/share/atlas-onu/modelos/gguf/Qwen3-4B-Instruct-2507-Q4_K_M.gguf`.
+- Token de GitHub (grano fino, solo `sukima-labs/atlasonu`: Contents y Pull requests):
+  install -m 600 /dev/null ~/.config/atlas-onu/github-trad.env
+  printf 'GH_TOKEN=PON_AQUI_EL_TOKEN\n' > ~/.config/atlas-onu/github-trad.env
+
+7. Instalar y activar las unidades de usuario de systemd
+--------------------------------------------------------
+cp ~/servidor-atlas/scripts/mini_pc/systemd/atlas-*.{service,timer} ~/.config/systemd/user/
+systemctl --user daemon-reload
+systemctl --user enable --now atlas-busqueda.service atlas-textos.timer atlas-trad.timer
+
+8. Mantener los servicios activos sin sesión abierta (linger)
+-------------------------------------------------------------
+sudo loginctl enable-linger jeisson
+
+9. Publicar la búsqueda en vivo con Tailscale Funnel (puerto 8443)
+------------------------------------------------------------------
+tailscale funnel --bg --https=8443 http://127.0.0.1:8787
+
+URL pública resultante: https://dignityos.tailaa1f76.ts.net:8443
+
+10. Comprobaciones
+------------------
+systemctl --user status atlas-busqueda.service --no-pager
+systemctl --user list-timers 'atlas-*' --no-pager
+curl -fsS http://127.0.0.1:8787/salud
+curl -fsS https://dignityos.tailaa1f76.ts.net:8443/salud
+tailscale funnel status

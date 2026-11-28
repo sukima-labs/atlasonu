@@ -1,0 +1,35 @@
+# ATLAS ONU: servicio de búsqueda en vivo, texto completo, preguntas con IA y contador de visitas.
+# Comparte una máquina de 7 GB de RAM con DignityOS, Ollama y Mi empleo: por eso lleva límites de memoria y prioridad.
+[Unit]
+Description=ATLAS ONU: búsqueda en vivo, texto completo e IA (127.0.0.1:8787)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/servidor-atlas
+ExecStartPre=-/usr/bin/git -C %h/servidor-atlas pull -q --ff-only
+ExecStart=%h/.local/share/atlas-onu/venv/bin/python -I %h/servidor-atlas/scripts/mini_pc/busqueda_servicio.py
+Environment=ATLAS_BUSQUEDA_PUERTO=8787
+Environment=ATLAS_VISITAS_ARCHIVO=%h/.local/share/atlas-onu/visitas.json
+Environment=ATLAS_TEXTOS_DIR=%h/.local/share/atlas-onu/textos
+Environment=ATLAS_MODELOS_DIR=%h/.local/share/atlas-onu/modelos
+Environment=LANG=C.UTF-8
+Environment=ATLAS_CODEX=%h/.local/bin/codex
+Environment=ATLAS_CODEX_HOME=%h/.local/share/atlas-onu/codex-home
+Environment=ATLAS_CODEX_VACIO=%h/.local/share/atlas-onu/codex-vacio
+Environment=ATLAS_MODELO_IA=gpt-6-luna
+Environment=ATLAS_AGY=%h/.local/bin/agy
+Environment=ATLAS_AGY_MODELO=gemini-4-hydrogen-low
+Environment=ATLAS_AGY_BASE=%h/.local/share/atlas-onu/agy-vacio
+Environment=ATLAS_CUOTA_MAX=85
+Environment=ATLAS_IA_MAX_DIA=60
+Environment=ATLAS_IA_USO=%h/.local/share/atlas-onu/ia-uso.json
+Restart=always
+RestartSec=5
+RuntimeMaxSec=1d
+MemoryHigh=700M
+MemoryMax=1G
+Nice=5
+
+[Install]
+WantedBy=default.target

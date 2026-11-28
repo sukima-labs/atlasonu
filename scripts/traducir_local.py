@@ -10,8 +10,8 @@ Si falla, se repite una vez avisando del fallo; si vuelve a fallar, el texto se 
 español) y queda para la tanda de `atlas-rapido`. Lo traducido aquí se anota en idiomas/automaticas.json para la revisión
 de personas nativas (#262). Después se regeneran data/idiomas/<ln>.js (scripts/idiomas.py).
 
-El script arranca su propio llama-server en 127.0.0.1 y lo para al terminar. En sk-atlas se corre como `atlas` dentro de
-atlas-trad.slice (lo programa `maquina`), nunca a la vez que atlas-textos.
+El script arranca su propio llama-server en 127.0.0.1 y lo para al terminar. En el servidor del proyecto (mini PC)
+lo lanza la unidad de usuario atlas-trad.service, nunca a la vez que atlas-textos.
 
 Uso: traducir_local.py [--idiomas en,fr] [--max N] [--probar]   (--probar: no escribe nada; enseña lo que haría)
 Variables: ATLAS_MODELO, ATLAS_LLAMA_SERVER, ATLAS_LLM_PUERTO, ATLAS_LLM_HILOS."""
@@ -19,8 +19,8 @@ import json, os, re, subprocess, sys, time, urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDI = os.path.join(RAIZ, "idiomas")
-MODELO = os.environ.get("ATLAS_MODELO", "/var/lib/atlas/modelos/gguf/Qwen3-4B-Instruct-2507-Q4_K_M.gguf")
-SERVIDOR = os.environ.get("ATLAS_LLAMA_SERVER", "/usr/local/bin/llama-server")
+MODELO = os.path.expanduser(os.environ.get("ATLAS_MODELO", "~/.local/share/atlas-onu/modelos/gguf/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"))
+SERVIDOR = os.path.expanduser(os.environ.get("ATLAS_LLAMA_SERVER", "~/.local/opt/llama.cpp/current/llama-server"))
 PUERTO = int(os.environ.get("ATLAS_LLM_PUERTO", "8790"))
 HILOS = os.environ.get("ATLAS_LLM_HILOS", "3")
 NOMBRE = {"en": "English", "fr": "French", "ar": "Arabic", "zh": "Simplified Chinese", "ru": "Russian"}
@@ -116,7 +116,7 @@ def traduce(es, ln, glos, pantalla):
 
 def arranca():
     if not os.path.exists(MODELO) or not os.path.exists(SERVIDOR):
-        sys.exit("Falta el modelo (%s) o llama-server (%s): esto corre en sk-atlas (T95)." % (MODELO, SERVIDOR))
+        sys.exit("Falta el modelo (%s) o llama-server (%s): esto corre en el servidor del proyecto (mini PC) (T95)." % (MODELO, SERVIDOR))
     p = subprocess.Popen([SERVIDOR, "-m", MODELO, "-t", HILOS, "-c", "4096", "--host", "127.0.0.1", "--port", str(PUERTO)],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     for _ in range(180):

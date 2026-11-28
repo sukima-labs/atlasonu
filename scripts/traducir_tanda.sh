@@ -1,13 +1,13 @@
 #!/bin/bash
-# T95 · Tanda semanal de traducciones en sk-atlas. La lanza un temporizador de `maquina` como `atlas`, dentro de
-# atlas-trad.slice y nunca a la vez que atlas-textos. Trabaja en su propio clon (no en /opt/atlas ni en /root/atlas):
+# T95 · Tanda semanal de traducciones en el servidor del proyecto (mini PC). La lanza el temporizador de usuario
+# atlas-trad.timer y nunca corre a la vez que atlas-textos. Trabaja en su propio clon (no en ~/servidor-atlas):
 # lo pone igual que origin/main, traduce lo que falta con scripts/traducir_local.py y, si hay algo nuevo, sube la rama
-# trad-AAAA-MM-DD y abre un PR. Lo fusiona atlas con la CI en verde. Autoría pública: Sukima-Labs.
-# Necesita GH_TOKEN (token de grano fino, solo sukima-labs/atlasonu: contents y pull requests), de /etc/atlas/github-trad.env.
+# trad-AAAA-MM-DD y abre un PR. Se fusiona con la CI en verde. Autoría pública: Sukima-Labs.
+# Necesita GH_TOKEN (token de grano fino, solo sukima-labs/atlasonu: contents y pull requests), de ~/.config/atlas-onu/github-trad.env.
 set -euo pipefail
-CLON="${ATLAS_TRAD_CLON:-/var/lib/atlas/trad/atlasonu}"
+CLON="${ATLAS_TRAD_CLON:-$HOME/.local/share/atlas-onu/trad/atlasonu}"
 REPO="sukima-labs/atlasonu"
-: "${GH_TOKEN:?falta GH_TOKEN (/etc/atlas/github-trad.env)}"
+: "${GH_TOKEN:?falta GH_TOKEN (~/.config/atlas-onu/github-trad.env)}"
 export GH_TOKEN GIT_TERMINAL_PROMPT=0
 GH="${ATLAS_GH:-$(command -v gh || echo /usr/bin/gh)}"
 # El token va por un ayudante de credenciales que lo lee del entorno: nunca en la URL ni en la línea de órdenes.
@@ -39,7 +39,7 @@ git -c "$CRED" push -q origin "HEAD:refs/heads/$rama"
 resumen=$(echo "$salida" | tail -n 1)
 "$GH" pr create --repo "$REPO" --base main --head "$rama" --title "Traducciones: tanda del $(date +%d-%m-%Y) (T95)" --body "Refs #321
 
-Tanda automática de \`scripts/traducir_tanda.sh\` en sk-atlas: textos nuevos de \`idiomas/es.json\` traducidos a en, fr, ar, zh y ru con el modelo local (Qwen3-4B).
+Tanda automática de \`scripts/traducir_tanda.sh\` en el servidor del proyecto (mini PC): textos nuevos de \`idiomas/es.json\` traducidos a en, fr, ar, zh y ru con el modelo local (Qwen3-4B).
 
 $resumen
 
