@@ -26,8 +26,10 @@ Environment=ATLAS_IA_USO=%h/.local/share/atlas-onu/ia-uso.json
 Restart=always
 RestartSec=5
 RuntimeMaxSec=1d
-MemoryHigh=700M
-MemoryMax=1G
+# Medido el 28-11-2026: la búsqueda semántica (modelo + matriz de vectores) llega a 2,1 GB; con 700M se ahogaba en
+# swap y la primera pregunta tardaba más de 60 s. Por encima de MemoryHigh el núcleo la frena, no la mata.
+MemoryHigh=2300M
+MemoryMax=2700M
 Nice=5
 
 [Install]
