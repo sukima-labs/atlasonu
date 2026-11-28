@@ -54,16 +54,23 @@ no bastan, el modelo lo dice.
 - **Qué sale del servidor:** la pregunta y párrafos públicos de la ONU, hacia OpenAI (Codex) o Google (Gemini). Ni IP,
   ni cookies, ni identificadores. La web solo pregunta cuando la persona pulsa el botón, y antes le dice que la
   pregunta va a un servicio de IA externo (OpenAI o Google).
-- **Cadena y seguridad:** antes de usar Codex se comprueba que `ATLAS_CODEX_HOME/auth.json` sea un enlace simbólico y
-  que la cuota usada esté por debajo de `ATLAS_CUOTA_MAX` (85 % por defecto, consultada con caché de ~5 min); si no,
-  o si Codex falla, se usa Gemini en un `HOME` temporal limpio bajo `ATLAS_AGY_BASE` que se borra al terminar. El
-  prompt va por `stdin` en Codex y nunca se registran ni devuelven textos de `stderr`. Presupuesto total: 45 s por
-  pregunta (hasta 35 s para Codex; Gemini solo corre si quedan al menos 10 s).
-- **Límites:** 10 preguntas nuevas por minuto en total y tope diario de 60 llamadas reales (`ATLAS_IA_MAX_DIA`,
-  registrado en `ATLAS_IA_USO`); las repetidas salen de una caché de una hora y no gastan cupo. Solo se atiende si la
-  petición viene de la página (`Origin`).
-- **Sin clave API:** ya no se usa clave de OpenCode Go; basta con que al menos uno de los binarios (`ATLAS_CODEX` o
-  `ATLAS_AGY`) sea ejecutable. Sin ninguno, `/preguntar` contesta 503 y la web dice que ahora no se puede preguntar.
+- **Cadena y seguridad:** antes de usar Codex se comprueba que `ATLAS_CODEX_HOME/auth.json` sea un enlace simbólico
+  válido (con destino existente) y que la cuota usada esté por debajo de `ATLAS_CUOTA_MAX` (85 % por defecto,
+  consultada con caché de ~5 min —60 s si la consulta falla—; si Codex devuelve error de cuota, se marca agotada
+  durante 5 min). Codex corre con las herramientas de agente y `web_search` desactivados y con entorno mínimo (sin
+  DBus, `XDG_RUNTIME_DIR` ni pantalla); si no puede usarse o falla, se usa Gemini (`agy --sandbox`, sin
+  `--dangerously-skip-permissions`) en un `HOME` temporal limpio bajo `ATLAS_AGY_BASE` que se borra al terminar (los
+  huérfanos `h-*` con más de 10 min se limpian en la primera llamada a Gemini del proceso). El prompt va por `stdin` en
+  Codex y nunca se registran ni devuelven textos de `stderr`. Presupuesto total: 44 s desde el inicio de la pregunta
+  (con respaldo de Gemini, hasta 28 s para Codex reservando 12 s; sin respaldo, hasta 35 s; Gemini solo corre si quedan
+  al menos 10 s).
+- **Límites:** máximo 2 preguntas simultáneas, 10 preguntas nuevas por minuto en total y tope diario de 60 llamadas
+  reales (`ATLAS_IA_MAX_DIA`, registrado en `ATLAS_IA_USO`); las repetidas salen de una caché de una hora y no gastan
+  cupo, y rechazar por concurrencia tampoco descuenta contadores. Solo se atiende si la petición viene de la página
+  (`Origin`).
+- **Sin clave API:** ya no se usa clave de OpenCode Go; basta con que Codex sea ejecutable con un enlace simbólico
+  válido en `ATLAS_CODEX_HOME/auth.json`, o que `ATLAS_AGY` sea ejecutable. Sin ninguno disponible, `/preguntar`
+  contesta 503 y la web dice que ahora no se puede preguntar.
 - **Variables de entorno:** `ATLAS_CODEX` (`~/.local/bin/codex`), `ATLAS_CODEX_HOME`
   (`~/.local/share/atlas-onu/codex-home`), `ATLAS_CODEX_VACIO` (`~/.local/share/atlas-onu/codex-vacio`),
   `ATLAS_MODELO_IA` (`gpt-6-luna`), `ATLAS_AGY` (`~/.local/bin/agy`), `ATLAS_AGY_MODELO` (`gemini-4-hydrogen-low`),

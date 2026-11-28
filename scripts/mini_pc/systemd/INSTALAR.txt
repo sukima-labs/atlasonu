@@ -33,8 +33,9 @@ python3 -m venv ~/.local/share/atlas-onu/venv
 --------------------------------------------------
 - Codex CLI en `~/.local/bin/codex` y enlace simbólico obligatorio a la sesión:
   ln -sfn ~/.codex/auth.json ~/.local/share/atlas-onu/codex-home/auth.json
-  (si `auth.json` no es un enlace simbólico, `preguntar.py` salta Codex y pasa a Gemini).
+  (si `auth.json` no es un enlace simbólico válido cuyo destino exista, `preguntar.py` salta Codex y pasa a Gemini).
 - Antigravity CLI (`agy`) en `~/.local/bin/agy` con sesión iniciada para el respaldo con Gemini.
+- `atlas-busqueda.service` añade `~/.local/bin` al `PATH` del servicio para resolver herramientas auxiliares.
 
 6. Traducción semanal local (T95)
 ---------------------------------
@@ -49,6 +50,13 @@ python3 -m venv ~/.local/share/atlas-onu/venv
 cp ~/servidor-atlas/scripts/mini_pc/systemd/atlas-*.{service,timer} ~/.config/systemd/user/
 systemctl --user daemon-reload
 systemctl --user enable --now atlas-busqueda.service atlas-textos.timer atlas-trad.timer
+
+Notas de coordinación:
+- `atlas-textos.service` y `atlas-trad.service` comparten el cerrojo `%t/atlas-pesado.lock`
+  (`/usr/bin/flock -n`), además de la `ExecCondition` de `atlas-trad.service`: si uno está
+  corriendo cuando salta el otro, el segundo sale con error y deja constancia en el registro
+  sin competir por CPU ni memoria.
+- Las unidades de usuario no usan `network-online.target` (solo existe en el gestor del sistema).
 
 8. Mantener los servicios activos sin sesión abierta (linger)
 -------------------------------------------------------------

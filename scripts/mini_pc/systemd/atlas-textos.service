@@ -1,14 +1,12 @@
 # ATLAS ONU: descarga, extracción e indexación diaria del texto completo de los documentos de la ONU.
 [Unit]
 Description=ATLAS ONU: actualizar índice de texto completo
-After=network-online.target
-Wants=network-online.target
 
 [Service]
 Type=oneshot
 WorkingDirectory=%h/servidor-atlas
 ExecStartPre=-/usr/bin/git -C %h/servidor-atlas pull -q --ff-only
-ExecStart=%h/.local/share/atlas-onu/venv/bin/python -I %h/servidor-atlas/scripts/texto_completo.py todo
+ExecStart=/usr/bin/flock -n %t/atlas-pesado.lock %h/.local/share/atlas-onu/venv/bin/python -I %h/servidor-atlas/scripts/texto_completo.py todo
 Environment=ATLAS_TEXTOS_DIR=%h/.local/share/atlas-onu/textos
 Environment=ATLAS_MODELOS_DIR=%h/.local/share/atlas-onu/modelos
 Environment=LANG=C.UTF-8

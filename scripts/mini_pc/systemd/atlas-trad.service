@@ -2,8 +2,6 @@
 # Nunca corre a la vez que atlas-textos.service para no disputar CPU ni memoria en el mini PC.
 [Unit]
 Description=ATLAS ONU: tanda semanal de traducciones locales (T95)
-After=network-online.target
-Wants=network-online.target
 
 [Service]
 Type=oneshot
@@ -14,7 +12,7 @@ Environment=ATLAS_TRAD_CLON=%h/.local/share/atlas-onu/trad/atlasonu
 Environment=ATLAS_MODELO=%h/.local/share/atlas-onu/modelos/gguf/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
 Environment=ATLAS_LLAMA_SERVER=%h/.local/opt/llama.cpp/current/llama-server
 Environment=LANG=C.UTF-8
-ExecStart=%h/servidor-atlas/scripts/traducir_tanda.sh
+ExecStart=/usr/bin/flock -n %t/atlas-pesado.lock %h/servidor-atlas/scripts/traducir_tanda.sh
 CPUQuota=300%
 CPUWeight=20
 MemoryMax=4G

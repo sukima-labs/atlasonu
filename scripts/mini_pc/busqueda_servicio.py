@@ -195,6 +195,8 @@ class H(BaseHTTPRequestHandler):
                 return self._json(400, {"error": "pregunta inválida"}, cache="no-store")
             try:
                 r = preguntar_docs(q)
+            except preguntar.NoDisponible:
+                return self._json(503, {"error": "no disponible"}, cache="no-store")
             except RuntimeError:
                 return self._json(429, {"error": "demasiadas preguntas; inténtalo en un minuto"}, cache="no-store")
             except Exception:

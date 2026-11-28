@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Pruebas del texto completo: troceo, consulta segura, índice y la ruta /texto del servicio. Sin red.
   python3 -I tests/texto_completo_test.py"""
-import json, os, sys, tempfile, threading, unittest, urllib.error, urllib.request
+import atexit, json, os, shutil, sys, tempfile, threading, unittest, urllib.error, urllib.request
 
-TMP = tempfile.mkdtemp()
+TMP = tempfile.mkdtemp(prefix="atlas-texto-test-")
+atexit.register(shutil.rmtree, TMP, True)
 os.environ["ATLAS_TEXTOS_DIR"] = TMP
 os.environ["ATLAS_IA_USO"] = os.path.join(TMP, "ia-uso.json")
+os.environ["ATLAS_AGY_BASE"] = os.path.join(TMP, "agy-base")
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "scripts"))
 sys.path.insert(0, os.path.join(RAIZ, "scripts", "mini_pc"))
@@ -140,7 +142,7 @@ class Pruebas(unittest.TestCase):
         enviado = {}
         orig = pg._llamar
         try:
-            def falso(m):
+            def falso(m, deadline=None):
                 enviado["m"] = m
                 return "Deben responder a las solicitudes de visitas [1] y otra cosa [42]."
             pg._llamar = falso
@@ -150,12 +152,31 @@ class Pruebas(unittest.TestCase):
             self.assertEqual(len({p["simbolo"] for p in r["parrafos"]}), len(r["parrafos"]))  # uno por documento
             self.assertIn("[1] A/HRC/RES/", enviado["m"][1]["content"])
             self.assertNotIn("\x02", enviado["m"][1]["content"])
-            pg._llamar = lambda m: "No lo sé."
+            pg._llamar = lambda m, deadline=None: "No lo sé."
             pg._cache.clear()
             r = pg.responder(con, "¿qué se pide sobre las visitas a los países?")
             self.assertEqual((r["respuesta"], r["motivo"]), ("", "sin_citas"))
         finally:
             pg._llamar = orig
+            pg._cache.clear()
+
+    def test_ruta_preguntar_no_disponible_devuelve_503(self):
+        orig_disp, orig_llamar = pg.disponible, pg._llamar
+        try:
+            pg.disponible = lambda: True
+            def falla_nd(m, deadline=None):
+                raise pg.NoDisponible("sin motor disponible")
+            pg._llamar = falla_nd
+            pg._cache.clear()
+            req = urllib.request.Request(
+                self.base + "/preguntar?q=" + urllib.request.quote("¿qué se pide sobre visitas a los países?"),
+                headers={"Origin": "https://sukimalabs.com"},
+            )
+            with self.assertRaises(urllib.error.HTTPError) as e:
+                urllib.request.urlopen(req, timeout=5)
+            self.assertEqual(e.exception.code, 503)
+        finally:
+            pg.disponible, pg._llamar = orig_disp, orig_llamar
             pg._cache.clear()
 
     def test_ruta_preguntar_exige_origen_y_motor(self):

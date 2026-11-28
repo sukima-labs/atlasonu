@@ -19,20 +19,47 @@ import texto_completo as tc  # noqa: E402
 
 ENV_PERMITIDAS = (
     "PATH", "LANG", "LC_ALL", "USER", "LOGNAME",
-    "XDG_RUNTIME_DIR", "DBUS_SESSION_BUS_ADDRESS",
-    "DISPLAY", "WAYLAND_DISPLAY",
     "HTTP_PROXY", "HTTPS_PROXY", "NO_PROXY",
 )
+# agy guarda su sesión en el llavero del escritorio; necesita XDG_RUNTIME_DIR y DBUS_SESSION_BUS_ADDRESS
+# (medido el 28-11-2026), nunca DISPLAY ni WAYLAND_DISPLAY. Codex se autentica con auth.json y no necesita ninguno.
+ENV_PERMITIDAS_AGY = ENV_PERMITIDAS + ("XDG_RUNTIME_DIR", "DBUS_SESSION_BUS_ADDRESS")
+
+# 28-11-2026: en prueba real con -s read-only, una inyección en una pregunta anónima exfiltró /etc/hostname y un
+# listado de /home usando las herramientas de agente de Codex (shell, navegador, apps…). Se desactivan todas y web_search.
+CODEX_SIN_HERRAMIENTAS = (
+    "-c", "features.shell_tool=false",
+    "-c", "features.unified_exec=false",
+    "-c", "features.apps=false",
+    "-c", "features.browser_use=false",
+    "-c", "features.browser_use_external=false",
+    "-c", "features.computer_use=false",
+    "-c", "features.in_app_browser=false",
+    "-c", "features.image_generation=false",
+    "-c", "features.plugins=false",
+    "-c", "features.remote_plugin=false",
+    "-c", "features.view_image=false",
+    "-c", "features.skill_search=false",
+    "-c", "features.tool_suggest=false",
+    "-c", 'web_search="disabled"',
+)
+
 MAX_BYTES_PROMPT = 120000
-PRESUPUESTO = 45.0                             # presupuesto total por pregunta (el navegador corta a los 50 s)
+PRESUPUESTO = 44.0                             # presupuesto total por pregunta (el navegador corta a los 50 s)
 TIMEOUT_CODEX = 35.0
+TIMEOUT_CODEX_CON_RESPALDO = 28.0
+RESERVA_GEMINI = 12.0
 MIN_RESTANTE_GEMINI = 10.0
-TIMEOUT_CUOTA = 12.0
+TIMEOUT_CUOTA = 5.0
 CUOTA_TTL = 300.0                              # caché de la consulta de cuota (~5 min)
+CUOTA_FALLO_TTL = 60.0                         # caché si la consulta de cuota falla (60 s)
+EDAD_HUERFANOS_AGY = 600.0                     # solo borrar carpetas h-* huérfanas con más de 10 min
 
 MAX_POR_MIN = 10                               # preguntas nuevas por minuto, todas las visitas juntas
+MAX_CONCURRENTES = 2
 TTL, MAX_CACHE, N_PARRAFOS = 3600, 300, 8
 _cache, _veces, _lock = {}, [], threading.Lock()
+_semaforo = threading.BoundedSemaphore(MAX_CONCURRENTES)
 _cuota_cache, _cuota_lock = {}, threading.Lock()
 _agy_limpiadas, _agy_lock = set(), threading.Lock()
 
@@ -141,9 +168,9 @@ def clasificar_error(stderr):
     return "otro"
 
 
-def _entorno_minimo(home, extra=None):
+def _entorno_minimo(home, extra=None, permitidas=ENV_PERMITIDAS):
     e = {"HOME": home}
-    for k in ENV_PERMITIDAS:
+    for k in permitidas:
         if k in os.environ:
             e[k] = os.environ[k]
     if extra:
@@ -159,6 +186,23 @@ def _matar_grupo(proc):
             pass
 
 
+def _cerrar_proceso(proc):
+    if proc is None:
+        return
+    for s in (proc.stdin, proc.stdout, proc.stderr):
+        if s is not None:
+            try:
+                if not s.closed:
+                    s.close()
+            except OSError:
+                pass
+    _matar_grupo(proc)
+    try:
+        proc.wait(timeout=3)
+    except Exception:
+        pass
+
+
 def _limpiar_huerfanos_agy(base, crear=False):
     if not base:
         return
@@ -167,10 +211,17 @@ def _limpiar_huerfanos_agy(base, crear=False):
             os.makedirs(base, mode=0o700, exist_ok=True)
         if base in _agy_limpiadas or not os.path.isdir(base):
             return
+        corte = time.time() - EDAD_HUERFANOS_AGY
         try:
             for nombre in os.listdir(base):
-                if nombre.startswith("h-"):
-                    shutil.rmtree(os.path.join(base, nombre), ignore_errors=True)
+                if not nombre.startswith("h-"):
+                    continue
+                ruta = os.path.join(base, nombre)
+                try:
+                    if os.path.isdir(ruta) and not os.path.islink(ruta) and os.path.getmtime(ruta) < corte:
+                        shutil.rmtree(ruta, ignore_errors=True)
+                except OSError:
+                    pass
         except OSError:
             pass
         _agy_limpiadas.add(base)
@@ -196,12 +247,16 @@ def evaluar_cuota(r, maximo=85):
     return {"ok": ok, "medido": True, "usado5h": c5, "usadoSemana": sem}
 
 
-def consultar_cuota(codex_bin, env, tiempo=TIMEOUT_CUOTA):
+def consultar_cuota(codex_bin, env, tiempo=TIMEOUT_CUOTA, cwd=None):
     """Consulta a Codex (app-server) la cuota real. Devuelve el dict rateLimits o lanza ErrorMotor."""
     proc = None
+    dir_trabajo = cwd if cwd is not None else _codex_vacio()
+    if dir_trabajo:
+        os.makedirs(dir_trabajo, mode=0o700, exist_ok=True)
     try:
         proc = subprocess.Popen(
             [codex_bin, "app-server"],
+            cwd=dir_trabajo or None,
             stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             stderr=subprocess.DEVNULL,
@@ -246,36 +301,41 @@ def consultar_cuota(codex_bin, env, tiempo=TIMEOUT_CUOTA):
     except OSError:
         raise ErrorMotor("sin respuesta")
     finally:
-        if proc is not None:
-            for s in (proc.stdin, proc.stdout):
-                if s is not None:
-                    try:
-                        s.close()
-                    except OSError:
-                        pass
-            _matar_grupo(proc)
-            try:
-                proc.wait(timeout=3)
-            except Exception:
-                pass
+        _cerrar_proceso(proc)
 
 
-def _guardia_cuota(codex_bin, codex_home, env, maximo, tiempo):
+def _marcar_cuota_agotada(codex_bin, codex_home, maximo):
     clave = (codex_bin, codex_home, maximo)
     with _cuota_lock:
+        _cuota_cache[clave] = (time.monotonic() + CUOTA_TTL, {"ok": False, "medido": True})
+
+
+def _guardia_cuota(codex_bin, codex_home, env, maximo, tiempo, cwd=None):
+    clave = (codex_bin, codex_home, maximo)
+    with _cuota_lock:
+        ahora = time.monotonic()
         hit = _cuota_cache.get(clave)
-        if hit and time.monotonic() - hit[0] < CUOTA_TTL:
+        if hit and ahora < hit[0]:
             return hit[1]
         try:
-            res = evaluar_cuota(consultar_cuota(codex_bin, env, tiempo), maximo)
+            res = evaluar_cuota(consultar_cuota(codex_bin, env, tiempo, cwd=cwd), maximo)
+            ttl = CUOTA_TTL if res.get("medido") else CUOTA_FALLO_TTL
         except Exception:
             res = {"ok": True, "medido": False}
-        _cuota_cache[clave] = (time.monotonic(), res)
+            ttl = CUOTA_FALLO_TTL
+        _cuota_cache[clave] = (time.monotonic() + ttl, res)
         return res
 
 
+def _codex_disponible(codex_bin=None, codex_home=None):
+    codex_bin = codex_bin if codex_bin is not None else _codex_bin()
+    codex_home = codex_home if codex_home is not None else _codex_home()
+    auth = os.path.join(codex_home, "auth.json")
+    return _ejecutable(codex_bin) and os.path.islink(auth) and os.path.exists(auth)
+
+
 def disponible():
-    return _ejecutable(_codex_bin()) or _ejecutable(_agy_bin())
+    return _codex_disponible() or _ejecutable(_agy_bin())
 
 
 def _llamar_codex(prompt, tiempo):
@@ -294,12 +354,14 @@ def _llamar_codex(prompt, tiempo):
         "--ephemeral",
         "-C", vacio,
         "--output-last-message", "/dev/stdout",
+        *CODEX_SIN_HERRAMIENTAS,
         "-",
     ]
     proc = None
     try:
         proc = subprocess.Popen(
             argv,
+            cwd=vacio,
             stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
@@ -308,25 +370,20 @@ def _llamar_codex(prompt, tiempo):
         )
         out_b, err_b = proc.communicate(input=prompt.encode("utf-8"), timeout=max(0.1, tiempo))
     except subprocess.TimeoutExpired:
-        _matar_grupo(proc)
         print("Codex falló: tiempo agotado", file=sys.stderr)
         raise ErrorMotor("Codex falló: tiempo agotado")
     except OSError:
-        _matar_grupo(proc)
         print("Codex falló: otro", file=sys.stderr)
         raise ErrorMotor("Codex falló: otro")
     finally:
-        if proc is not None:
-            _matar_grupo(proc)
-            try:
-                proc.wait(timeout=3)
-            except Exception:
-                pass
+        _cerrar_proceso(proc)
     out = (out_b or b"").decode("utf-8", errors="replace").strip()
     err = (err_b or b"")[-4096:].decode("utf-8", errors="replace")
     if proc.returncode == 0 and out:
         return out, f"codex:{modelo}"
     cat = clasificar_error(err)
+    if cat == "cuota":
+        _marcar_cuota_agotada(codex_bin, codex_home, _cuota_max())
     print(f"Codex falló: {cat}", file=sys.stderr)
     raise ErrorMotor(f"Codex falló: {cat}")
 
@@ -345,6 +402,7 @@ def _llamar_gemini(prompt, tiempo):
     proc = None
     try:
         print_timeout = max(1, math.ceil(max(1.0, tiempo)))
+        # Nunca añadir --dangerously-skip-permissions: sin él, en modo sin interfaz (-p) agy deniega read_file (medido el 28-11-2026).
         argv = [
             agy_bin,
             "-p", limpio,
@@ -357,7 +415,7 @@ def _llamar_gemini(prompt, tiempo):
             proc = subprocess.Popen(
                 argv,
                 cwd=tmp,
-                env=_entorno_minimo(tmp),
+                env=_entorno_minimo(tmp, permitidas=ENV_PERMITIDAS_AGY),
                 stdin=subprocess.DEVNULL,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
@@ -365,20 +423,13 @@ def _llamar_gemini(prompt, tiempo):
             )
             out_b, err_b = proc.communicate(timeout=max(0.1, tiempo))
         except subprocess.TimeoutExpired:
-            _matar_grupo(proc)
             print("Gemini falló: tiempo agotado", file=sys.stderr)
             raise ErrorMotor("Gemini falló: tiempo agotado")
         except OSError:
-            _matar_grupo(proc)
             print("Gemini falló: otro", file=sys.stderr)
             raise ErrorMotor("Gemini falló: otro")
         finally:
-            if proc is not None:
-                _matar_grupo(proc)
-                try:
-                    proc.wait(timeout=3)
-                except Exception:
-                    pass
+            _cerrar_proceso(proc)
         out = (out_b or b"").decode("utf-8", errors="replace").strip()
         err = (err_b or b"")[-4096:].decode("utf-8", errors="replace")
         if proc.returncode == 0 and out:
@@ -390,37 +441,45 @@ def _llamar_gemini(prompt, tiempo):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
-def _llamar(mensajes):
+def _llamar(mensajes, deadline=None):
     if not disponible():
         raise NoDisponible("sin motor")
     prompt = "\n\n".join(m["content"] for m in mensajes)
-    t0 = time.monotonic()
+    if deadline is None:
+        deadline = time.monotonic() + PRESUPUESTO
 
     def restante():
-        return PRESUPUESTO - (time.monotonic() - t0)
+        return deadline - time.monotonic()
 
     codex_bin = _codex_bin()
     codex_home = _codex_home()
     vacio = _codex_vacio()
-    auth = os.path.join(codex_home, "auth.json")
+    tiene_agy = _ejecutable(_agy_bin())
     intento_codex = False
 
-    if _ejecutable(codex_bin) and os.path.islink(auth):
+    if _codex_disponible(codex_bin, codex_home):
         os.makedirs(vacio, mode=0o700, exist_ok=True)
         env_c = _entorno_minimo(vacio, {"CODEX_HOME": codex_home})
-        cuota = _guardia_cuota(codex_bin, codex_home, env_c, _cuota_max(), min(TIMEOUT_CUOTA, max(0.5, restante())))
+        cuota = _guardia_cuota(
+            codex_bin, codex_home, env_c, _cuota_max(),
+            min(TIMEOUT_CUOTA, max(0.5, restante())),
+            cwd=vacio,
+        )
         if cuota.get("ok", True):
             rem_c = restante()
-            if rem_c > 0:
+            limite_codex = min(TIMEOUT_CODEX_CON_RESPALDO, rem_c - RESERVA_GEMINI) if tiene_agy else min(TIMEOUT_CODEX, rem_c)
+            if limite_codex > 0:
                 intento_codex = True
                 try:
-                    return _llamar_codex(prompt, min(TIMEOUT_CODEX, rem_c))
+                    return _llamar_codex(prompt, limite_codex)
                 except ErrorMotor:
                     pass
+            elif not tiene_agy:
+                raise ErrorMotor("tiempo agotado")
         else:
             print("Codex omitido: cuota alta", file=sys.stderr)
 
-    if not _ejecutable(_agy_bin()):
+    if not tiene_agy:
         if intento_codex:
             raise ErrorMotor("Codex falló: sin respaldo")
         raise NoDisponible("sin motor disponible")
@@ -483,6 +542,8 @@ def _recortar(t):
 
 
 def responder(con, pregunta, clave=None):
+    t0 = time.monotonic()
+    deadline = t0 + PRESUPUESTO
     pregunta = re.sub(r"\s+", " ", pregunta).strip()
     ck = pregunta.lower()
     ahora = time.time()
@@ -504,21 +565,28 @@ def responder(con, pregunta, clave=None):
         p["_texto"] = texto
     if not parrafos:
         return {"pregunta": pregunta, "respuesta": "", "citas": [], "parrafos": [], "motivo": "sin_parrafos"}
-    hoy = datetime.date.today().isoformat()
-    ruta_uso = _ia_uso()
-    with _lock:
-        _veces[:] = [t for t in _veces if ahora - t < 60]
-        if len(_veces) >= MAX_POR_MIN:
-            raise RuntimeError("limite")
-        usadas_dia = _leer_uso(ruta_uso, hoy)
-        if usadas_dia >= _max_dia():
-            raise RuntimeError("limite")
-        _veces.append(ahora)
-        _guardar_uso(ruta_uso, hoy, usadas_dia + 1)
-    extractos = "\n\n".join(f"[{i}] {p['simbolo']} ({p.get('tipo') or 'Resolución'}, {p['lengua']}, párrafo {p['parrafo']}): "
-                            f"{_recortar(p.pop('_texto'))}" for i, p in enumerate(parrafos, 1))
-    res = _llamar([{"role": "system", "content": SISTEMA},
-                   {"role": "user", "content": f"Extractos:\n{extractos}\n\nPregunta: {pregunta}"}])
+    if not _semaforo.acquire(blocking=False):
+        raise RuntimeError("limite")
+    try:
+        ahora_llamada = time.time()
+        hoy = datetime.date.today().isoformat()
+        ruta_uso = _ia_uso()
+        with _lock:
+            _veces[:] = [t for t in _veces if ahora_llamada - t < 60]
+            if len(_veces) >= MAX_POR_MIN:
+                raise RuntimeError("limite")
+            usadas_dia = _leer_uso(ruta_uso, hoy)
+            if usadas_dia >= _max_dia():
+                raise RuntimeError("limite")
+            _veces.append(ahora_llamada)
+            _guardar_uso(ruta_uso, hoy, usadas_dia + 1)
+        extractos = "\n\n".join(f"[{i}] {p['simbolo']} ({p.get('tipo') or 'Resolución'}, {p['lengua']}, párrafo {p['parrafo']}): "
+                                f"{_recortar(p.pop('_texto'))}" for i, p in enumerate(parrafos, 1))
+        res = _llamar([{"role": "system", "content": SISTEMA},
+                       {"role": "user", "content": f"Extractos:\n{extractos}\n\nPregunta: {pregunta}"}],
+                      deadline=deadline)
+    finally:
+        _semaforo.release()
     texto, modelo = res if isinstance(res, tuple) else (res, _modelo_codex())
     texto, usadas = limpiar_citas(texto, len(parrafos))
     out = {"pregunta": pregunta, "modelo": modelo, "parrafos": parrafos, "citas": usadas,
@@ -526,11 +594,8 @@ def responder(con, pregunta, clave=None):
     with _lock:
         if len(_cache) >= MAX_CACHE:
             _cache.clear()
-        _cache[ck] = (ahora, out)
+        _cache[ck] = (time.time(), out)
     return out
-
-
-_limpiar_huerfanos_agy(_agy_base(), crear=False)
 
 
 if __name__ == "__main__":
