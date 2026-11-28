@@ -21,7 +21,7 @@ donde aparece lo buscado, resaltado, con el símbolo, la lengua y el enlace al P
 `python3 scripts/texto_completo.py todo` hace los tres pasos y, mientras descarga, reindexa cada 300 PDF nuevos (la primera vez tarda horas y así la búsqueda va creciendo); `buscar "…"` prueba una consulta desde la terminal.
 
 ## Búsqueda por significado
-Si el servicio corre con `/opt/atlas-venv` (fastembed y numpy) y el modelo está en `~/modelos`
+Si el servicio corre con el entorno virtual `~/.local/share/atlas-onu/venv` (`scripts/mini_pc/requirements.txt`: `fastembed`, `onnxruntime` y `numpy`) y el modelo está en `~/.local/share/atlas-onu/modelos`
 (`ATLAS_MODELOS_DIR`), cada párrafo se guarda también como vector dentro del mismo índice. La búsqueda mezcla
 palabras (BM25) y significado (coseno ≥ 0,5) por rango recíproco: «visitas sin previo aviso» encuentra «To conduct
 country visits», en inglés. El modelo es `paraphrase-multilingual-MiniLM-L12-v2` (Apache-2.0), corre en local
@@ -44,14 +44,28 @@ Nada de esto va al repositorio. PDF, textos e índice están en `ATLAS_TEXTOS_DI
 
 ## Preguntar a los documentos (IA con citas)
 Debajo de «Dentro de los textos» hay un botón **Preguntar a los documentos** (cuando lo escrito tiene al menos 8
-letras). Al pulsarlo, `scripts/preguntar.py` toma los 8 párrafos más pertinentes (uno por documento) y le pide a un
-modelo de OpenCode Go (`glm-5.3-flash`, cambiable con `ATLAS_MODELO_IA`) que responda **solo** con ellos y que cite
-cada afirmación con `[n]`. Después se comprueba la respuesta: se quitan las citas a párrafos que no se le dieron y, si
-no queda ninguna válida, no se muestra respuesta, solo los párrafos. Si los párrafos no bastan, el modelo lo dice.
+letras). Al pulsarlo, `scripts/preguntar.py` toma los 8 párrafos más pertinentes (uno por documento) y consulta una
+cadena de motores CLI en el mini PC —**Codex CLI** primero (`gpt-6-luna`, cambiable con `ATLAS_MODELO_IA`) y **Gemini
+vía Antigravity CLI (`agy`)** como respaldo (`gemini-4-hydrogen-low`, `ATLAS_AGY_MODELO`)— pidiéndole que responda
+**solo** con ellos y que cite cada afirmación con `[n]`. Después se comprueba la respuesta: se quitan las citas a
+párrafos que no se le dieron y, si no queda ninguna válida, no se muestra respuesta, solo los párrafos. Si los párrafos
+no bastan, el modelo lo dice.
 
-- **Qué sale del servidor:** la pregunta y párrafos públicos de la ONU. Ni IP, ni cookies, ni identificadores. La web
-  solo pregunta cuando la persona pulsa el botón, y antes le dice que la pregunta va a un servicio de IA externo.
-- **Límites:** 10 preguntas nuevas por minuto en total; las repetidas salen de una caché de una hora. Solo se atiende
-  si la petición viene de la página (`Origin`).
-- **Clave:** `OPENCODE_GO_API_KEY`, fuera del repositorio (en el servidor, `/etc/atlas/opencode.env`). Sin clave,
-  `/preguntar` contesta 503 y la web dice que ahora no se puede preguntar.
+- **Qué sale del servidor:** la pregunta y párrafos públicos de la ONU, hacia OpenAI (Codex) o Google (Gemini). Ni IP,
+  ni cookies, ni identificadores. La web solo pregunta cuando la persona pulsa el botón, y antes le dice que la
+  pregunta va a un servicio de IA externo (OpenAI o Google).
+- **Cadena y seguridad:** antes de usar Codex se comprueba que `ATLAS_CODEX_HOME/auth.json` sea un enlace simbólico y
+  que la cuota usada esté por debajo de `ATLAS_CUOTA_MAX` (85 % por defecto, consultada con caché de ~5 min); si no,
+  o si Codex falla, se usa Gemini en un `HOME` temporal limpio bajo `ATLAS_AGY_BASE` que se borra al terminar. El
+  prompt va por `stdin` en Codex y nunca se registran ni devuelven textos de `stderr`. Presupuesto total: 45 s por
+  pregunta (hasta 35 s para Codex; Gemini solo corre si quedan al menos 10 s).
+- **Límites:** 10 preguntas nuevas por minuto en total y tope diario de 60 llamadas reales (`ATLAS_IA_MAX_DIA`,
+  registrado en `ATLAS_IA_USO`); las repetidas salen de una caché de una hora y no gastan cupo. Solo se atiende si la
+  petición viene de la página (`Origin`).
+- **Sin clave API:** ya no se usa clave de OpenCode Go; basta con que al menos uno de los binarios (`ATLAS_CODEX` o
+  `ATLAS_AGY`) sea ejecutable. Sin ninguno, `/preguntar` contesta 503 y la web dice que ahora no se puede preguntar.
+- **Variables de entorno:** `ATLAS_CODEX` (`~/.local/bin/codex`), `ATLAS_CODEX_HOME`
+  (`~/.local/share/atlas-onu/codex-home`), `ATLAS_CODEX_VACIO` (`~/.local/share/atlas-onu/codex-vacio`),
+  `ATLAS_MODELO_IA` (`gpt-6-luna`), `ATLAS_AGY` (`~/.local/bin/agy`), `ATLAS_AGY_MODELO` (`gemini-4-hydrogen-low`),
+  `ATLAS_AGY_BASE` (`~/.local/share/atlas-onu/agy-vacio`), `ATLAS_CUOTA_MAX` (`85`), `ATLAS_IA_MAX_DIA` (`60`) y
+  `ATLAS_IA_USO` (`~/.local/share/atlas-onu/ia-uso.json`).

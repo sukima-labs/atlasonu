@@ -1,12 +1,35 @@
-# Revisión automática desde un mini PC (opcional)
+# Servicios de ATLAS ONU en el mini PC
 
-> **Retirado el 06-11-2026 (decisión de los socios).** El proyecto ya no necesita el mini PC: la revisión de
-> fuentes corre en GitHub Actions (el repositorio es público, así que no gasta cupo) y la búsqueda en vivo
-> (`scripts/mini_pc/busqueda_servicio.py`) corre en el servidor de sukima-labs, en `sk-atlas`, publicada en
-> `https://sk-atlas.pig-mimosa.ts.net`. En el mini PC se desarrolla (clon, ramas y pruebas), pero no corre
-> ningún servicio ni temporizador del proyecto. Lo de abajo queda como historia.
+> **Vigente de nuevo desde el 28-11-2026.** La búsqueda en vivo, el índice de texto completo, las preguntas con IA
+> (Codex CLI primero y Gemini vía `agy` como respaldo), el contador de visitas y la tanda semanal de traducciones se
+> trasladaron desde `sk-atlas` al mini PC (`dignityos`), donde corren como **unidades de usuario de systemd**
+> (`scripts/mini_pc/systemd/`), publicados con Tailscale Funnel en `https://dignityos.tailaa1f76.ts.net:8443`.
+> La revisión diaria de datos sigue en GitHub Actions y la web estática sigue en GitHub Pages.
 
-## Papel del mini PC
+## Despliegue vigente (28-11-2026)
+
+El mini PC (7 GB de RAM compartidos con DignityOS, Ollama y Mi empleo) ejecuta tres piezas como servicios de usuario
+(`systemctl --user`, con `%h` en todas las unidades y `loginctl enable-linger`):
+
+| Unidad | Qué hace | Horario / límites |
+|---|---|---|
+| `atlas-busqueda.service` | Búsqueda en vivo (`/buscar`, `/texto`, `/preguntar`, `/visitas`, `/salud`) en `127.0.0.1:8787`, publicada con Tailscale Funnel en el puerto `8443` | Permanente (`RuntimeMaxSec=1d`, `MemoryHigh=700M`, `MemoryMax=1G`, `Nice=5`) |
+| `atlas-textos.service` + `.timer` | Descarga PDF oficiales, extrae texto e indexa (`scripts/texto_completo.py todo`) | Diario a las `03:30` (`MemoryHigh=1G`, `MemoryMax=2G`, `Nice=15`, `IOSchedulingClass=idle`) |
+| `atlas-trad.service` + `.timer` | Tanda semanal de traducciones locales con Qwen3-4B y `llama-server` (`scripts/traducir_tanda.sh`); se salta si `atlas-textos.service` está activo | Domingos `14:30` (`CPUQuota=300%`, `CPUWeight=20`, `MemoryMax=4G`, `Nice=19`) |
+
+- **Instalación paso a paso:** `scripts/mini_pc/systemd/INSTALAR.txt`.
+- **Dependencias de Python fijadas:** `scripts/mini_pc/requirements.txt` (entorno en `~/.local/share/atlas-onu/venv`).
+- **Datos persistentes:** `~/.local/share/atlas-onu/{textos,modelos,trad,visitas.json,ia-uso.json}` y directorios de
+  aislamiento `codex-home`, `codex-vacio` y `agy-vacio`.
+- **Exposición:** `tailscale funnel --bg --https=8443 http://127.0.0.1:8787` → `https://dignityos.tailaa1f76.ts.net:8443`.
+
+---
+
+## Historia: revisión diaria de fuentes desde el mini PC (retirada el 06-11-2026)
+
+> La revisión diaria de fuentes (`atlas-onu.timer`) pasó el 06-11-2026 a GitHub Actions (`.github/workflows/actualizar-datos.yml`) y no hace falta reinstalarla en el mini PC. Lo que sigue queda solo como referencia histórica.
+
+### Papel antiguo del mini PC
 
 El mini PC es el **ejecutor principal** de la actualización: a las **12:00 y 00:00 (hora local, España)** revisa las fuentes oficiales de la ONU, valida los datos y publica en `main` solo si todo está bien. Sale por tu conexión doméstica, así que la Biblioteca Digital de la ONU no lo limita como a los servidores de GitHub.
 

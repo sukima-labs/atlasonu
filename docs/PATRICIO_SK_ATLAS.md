@@ -1,4 +1,6 @@
-# `sk-atlas`: ficha técnica del servicio de búsqueda y visitas
+# `sk-atlas`: ficha técnica del servicio de búsqueda y visitas (histórico)
+
+> **Histórico (retirado el 28-11-2026).** El servicio de búsqueda en vivo, texto completo, preguntas con IA y traducciones se trasladó al mini PC (`dignityos`, `https://dignityos.tailaa1f76.ts.net:8443`). La documentación vigente está en `docs/MINI_PC.md` y `scripts/mini_pc/systemd/INSTALAR.txt`. Lo que sigue se conserva solo como historial de `sk-atlas`.
 
 Complemento de `docs/PARA_PATRICIO.md`. Describe lo que hace el código; lo que depende del servidor (unidad systemd, usuario, rutas del contenedor) lo decides tú y conviene anotarlo en la documentación del servidor, no aquí.
 

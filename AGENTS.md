@@ -34,7 +34,7 @@ entra en la cola: se anota en #337 y la decide Sukima-Labs. El trabajo pendiente
 - **`index.html` es muy grande (~500 KB):** se lee por trozos (`grep -n` y luego el rango), nunca entero.
 - Una pantalla usa los tokens y componentes de `docs/DISENO.md`, nunca colores escritos a mano.
 - **Traducciones:** solo se escribe el español (`idiomas/es.json`). No se traduce a mano en cada PR; lo que falta lo
-  traduce cada domingo el modelo local de sk-atlas, que abre su propio PR (T95; `docs/TRADUCCIONES.md`).
+  traduce cada domingo el modelo local del mini PC, que abre su propio PR (T95; `docs/TRADUCCIONES.md`).
   `data/idiomas/*.js` se generan: no se editan a mano. Los datos oficiales no se traducen.
 - Python con `python3 -I`. Sigue el estilo del código vecino.
 
@@ -57,26 +57,26 @@ entra en la cola: se anota en #337 y la decide Sukima-Labs. El trabajo pendiente
 - El repositorio es público: ni secretos, ni datos personales, ni el correo de nadie.
 - Gratis, abierto y privado: sin servicios de pago, sin rastreo ni cookies de terceros.
 
-## Infraestructura: aquí NO se crea (06-11-2026)
-Desde el 06-11-2026 ATLAS ya no corre en el mini PC (`dignityos`): la **búsqueda en vivo** corre en el contenedor
-`sk-atlas` de sukima-labs (servicio `atlas-busqueda`, `https://sk-atlas.pig-mimosa.ts.net`), la **actualización de
-datos** en GitHub Actions y la **web** en GitHub Pages.
+## Infraestructura: aquí NO se crea (actualizado el 28-11-2026)
+Desde el 28-11-2026 la **búsqueda en vivo**, el índice de texto completo, las preguntas con IA (Codex CLI y Gemini vía
+`agy`) y la tanda semanal de traducciones vuelven a correr en el mini PC (`dignityos`) como unidades de usuario de
+systemd (`scripts/mini_pc/systemd/`, servicio `atlas-busqueda`, publicadas en
+`https://dignityos.tailaa1f76.ts.net:8443`). La **actualización de datos** sigue en GitHub Actions y la **web** en
+GitHub Pages.
 
 **Infraestructura** es todo lo que se queda corriendo o se expone: servicios y temporizadores de systemd (también los de
 usuario), cron, servidores o puertos abiertos, túneles o Funnel, DNS, la configuración de Tailscale, Cloudflare o
-Supabase, runners de CI, copias de seguridad y secretos. **La lleva `maquina`, el agente del servidor, a través de Patricio.**
+Supabase, runners de CI, copias de seguridad y secretos. **La instalación y cambios de infraestructura los coordina el
+equipo de operaciones.**
 
 Un agente que trabaja en un clon **trabaja solo con su clon de git y con GitHub**: ramas, commits, PR e issues. No crea,
 no instala y no cambia infraestructura, tampoco «para probar». Si algo la necesita:
 1. abre un issue con la etiqueta `infra`, explicando qué hace falta y por qué;
-2. pídele al fundador que avise a Patricio.
+2. pídele al fundador que coordine el despliegue.
 
-**Si estás en el mini PC** y ves activos servicios o temporizadores viejos de ATLAS (`atlas-onu.service`,
-`atlas-onu.timer`, `atlas-respaldo.timer` o una búsqueda local), díselo al fundador: se desactivan con
-`systemctl --user disable --now <nombre>`. No montes nada que los sustituya.
-
-`scripts/mini_pc/` y `docs/MINI_PC.md` son historia, con una excepción: `scripts/mini_pc/busqueda_servicio.py` es lo que
-corre hoy en `sk-atlas`. No lo muevas ni le cambies el nombre sin hablarlo antes con Patricio.
+Los archivos de `scripts/mini_pc/systemd/`, `scripts/mini_pc/requirements.txt`, `scripts/mini_pc/busqueda_servicio.py` y
+`docs/MINI_PC.md` son la referencia vigente del despliegue en el mini PC (no muevas ni renombres
+`scripts/mini_pc/busqueda_servicio.py` sin coordinarlo antes). `docs/PATRICIO_SK_ATLAS.md` queda como historia.
 
 ## Skills
 Las skills del proyecto siguen la [especificación Agent Skills](https://agentskills.io/specification) y viven en

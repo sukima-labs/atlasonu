@@ -110,4 +110,4 @@ En «Alertas de verificación» hay un panel **«Exactitud de los números de ca
 
 ## Búsqueda en vivo y mini PC
 
-La búsqueda en vivo (`scripts/mini_pc/busqueda_servicio.py`) corre en `sk-atlas`, el servidor de sukima-labs, publicada en https://sk-atlas.pig-mimosa.ts.net. La revisión diaria corre en GitHub Actions. El mini PC se retiró el 06-11-2026; `docs/MINI_PC.md` queda como historia.
+La búsqueda en vivo, el índice de texto completo, las preguntas con IA y la tanda semanal de traducciones (`scripts/mini_pc/busqueda_servicio.py` y unidades en `scripts/mini_pc/systemd/`) corren en el mini PC del proyecto, publicados en https://dignityos.tailaa1f76.ts.net:8443 (ver `docs/MINI_PC.md`). La revisión diaria de datos corre en GitHub Actions y la web estática en GitHub Pages.
