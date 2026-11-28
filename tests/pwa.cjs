@@ -42,7 +42,7 @@ const pngTam = b => b.length > 24 && b.readUInt32BE(0) === 0x89504e47 ? [b.readU
 
 async function preparar(ctx) {
   // La búsqueda en vivo nunca se llama de verdad en las pruebas.
-  await ctx.route(/sk-atlas\.pig-mimosa/, r => r.fulfill({ status: 200, contentType: 'application/json',
+  await ctx.route(/dignityos\.tailaa1f76\.ts\.net/, r => r.fulfill({ status: 200, contentType: 'application/json',
     headers: { 'access-control-allow-origin': '*' }, body: '{"resultados":[]}' }));
 }
 const lista = (pg, t = 15000) => pg.waitForFunction(() => window.__atlasListo === true, null, { timeout: t });
@@ -92,9 +92,9 @@ const controlada = pg => pg.waitForFunction(() => !!(navigator.serviceWorker && 
     ok('con red no hay aviso de «sin conexión»', await pg.evaluate(() => document.getElementById('sinRedCopia').hidden && document.getElementById('sinRedSolo').hidden));
     // Visita normal ya controlada (guarda la copia de lo que usa la portada) y una búsqueda (no debe guardarse).
     await pg.reload(); await lista(pg);
-    await pg.evaluate(() => fetch('https://sk-atlas.pig-mimosa.ts.net/buscar?q=agua').catch(() => {}));
+    await pg.evaluate(() => fetch('https://dignityos.tailaa1f76.ts.net:8443/buscar?q=agua').catch(() => {}));
     await pg.waitForTimeout(500);
-    const claves = await pg.evaluate(async () => { const c = await caches.open('atlas-onu-v1'); return (await c.keys()).map(r => r.url); });
+    const claves = await pg.evaluate(async () => { const c = await caches.open('atlas-onu-v2'); return (await c.keys()).map(r => r.url); });
     ok('la copia guarda la página y los datos', claves.includes(URL0) && claves.includes(URL0 + 'data/atlas-data.js'), claves.slice(0, 8).join(' '));
     ok('nada de otro dominio en la copia (ni la búsqueda en vivo)', claves.every(u => u.startsWith(ORIGEN)), claves.filter(u => !u.startsWith(ORIGEN)).join(' '));
     ok('la copia no se multiplica por el «?v=…» de los datos', claves.every(u => !u.includes('?')), claves.filter(u => u.includes('?')).join(' '));
@@ -102,7 +102,7 @@ const controlada = pg => pg.waitForFunction(() => !!(navigator.serviceWorker && 
     // Abrir un archivo de descarga (navegación a un JSON) no puede pisar la copia de la página ni guardarse.
     await pg.goto(URL0 + 'data/catalogo.json');
     await pg.goto(URL0); await lista(pg);
-    const tras = await pg.evaluate(async () => { const c = await caches.open('atlas-onu-v1'); const r = await c.match(new URL('./', location.href).href);
+    const tras = await pg.evaluate(async () => { const c = await caches.open('atlas-onu-v2'); const r = await c.match(new URL('./', location.href).href);
       return { html: !!r && /^<!DOCTYPE html>/i.test((await r.text()).trim()), json: !!(await c.match(new URL('data/catalogo.json', location.href).href)) }; });
     ok('abrir una descarga no pisa la copia de la página ni se guarda', tras.html && !tras.json, JSON.stringify(tras));
 
@@ -157,7 +157,7 @@ const controlada = pg => pg.waitForFunction(() => !!(navigator.serviceWorker && 
     await pa.goto(URL0); await lista(pa);
     await controlada(pa);
     await pa.evaluate(async () => { const r = await navigator.serviceWorker.ready; if (r.installing || r.waiting) await new Promise(ok => setTimeout(ok, 1500)); });
-    await pa.waitForFunction(async () => !!(await (await caches.open('atlas-onu-v1')).match(new URL('data/idiomas/ar.js', location.href).href)), null, { timeout: 15000 }).catch(() => {});
+    await pa.waitForFunction(async () => !!(await (await caches.open('atlas-onu-v2')).match(new URL('data/idiomas/ar.js', location.href).href)), null, { timeout: 15000 }).catch(() => {});
     await ca.setOffline(true);
     await pa.reload(); await lista(pa);
     await pa.waitForFunction(() => !document.getElementById('sinRedCopia').hidden, null, { timeout: 5000 }).catch(() => {});
@@ -176,12 +176,12 @@ const controlada = pg => pg.waitForFunction(() => !!(navigator.serviceWorker && 
     const letras = await pa.evaluate(async () => { await document.fonts.ready;
       return [...document.fonts].filter(f => f.family.replace(/"/g, '') === 'DejaVu Sans' && f.unicodeRange.includes('U+600')).map(f => f.status); });
     ok('sin red, las letras árabes salen de la copia', letras.length > 0 && !letras.includes('error'), JSON.stringify(letras));
-    const otros = await pa.evaluate(async () => { const c = await caches.open('atlas-onu-v1'); const f = [];
+    const otros = await pa.evaluate(async () => { const c = await caches.open('atlas-onu-v2'); const f = [];
       for (const l of ['en', 'fr', 'zh', 'ru']) if (await c.match(new URL(`data/idiomas/${l}.js`, location.href).href)) f.push(l);
       return f; });
     ok('solo se guarda el diccionario del idioma que se usa (ahorra datos)', otros.length === 0, otros.join(' '));
     // Las pantallas de datos que se cargan aparte (mapa, noticias…) están en la copia aunque no se hayan abierto con red.
-    const aparte = await pa.evaluate(async () => { const c = await caches.open('atlas-onu-v1'); const f = [];
+    const aparte = await pa.evaluate(async () => { const c = await caches.open('atlas-onu-v2'); const f = [];
       for (const r of ['data/mapa.js', 'data/noticias.js', 'data/epu.js', 'data/conflictos.js', 'data/jurisprudencia.js', 'data/comunicaciones.js'])
         if (!(await c.match(new URL(r, location.href).href))) f.push(r);
       return f; });

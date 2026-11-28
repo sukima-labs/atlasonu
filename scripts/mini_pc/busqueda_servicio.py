@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Servicio de búsqueda en vivo de ATLAS ONU (corre en sk-atlas, el servidor de sukima-labs).
+"""Servicio de búsqueda en vivo de ATLAS ONU (corre en el mini PC del proyecto).
 
 El navegador no puede leer la Biblioteca Digital ONU (no envía CORS), así que la página pregunta
 aquí cuando el catálogo no encuentra nada. Escucha solo en 127.0.0.1; se publica con Tailscale Funnel.
   GET /buscar?q=<texto>[&ln=es|en]  ->  {"consulta":..., "total":N, "resultados":[{recid,simbolo,titulo,fecha,url,archivos:[{idioma,url}]}]}
   GET /texto?q=<texto>[&ln=es|en]   ->  {"consulta":..., "total":N, "documentos":D, "resultados":[{simbolo,lengua,parrafo,fragmento,url,por_significado}]}
                                        párrafos del texto completo de las resoluciones (índice de scripts/texto_completo.py;
-                                       el fragmento marca lo encontrado entre \x02 y \x03). Con /opt/atlas-venv (fastembed) mezcla
+                                       el fragmento marca lo encontrado entre \x02 y \x03). Con el venv de fastembed mezcla
                                        palabras y significado; sin él, solo palabras. 503 si aún no hay índice.
   GET /preguntar?q=<pregunta>       ->  {"respuesta","citas":[n…],"parrafos":[…],"modelo","motivo"}: respuesta con citas
-                                       redactada por IA (OpenCode Go) SOLO con párrafos del índice. Solo si el Origin es
-                                       la página; 503 sin clave o sin índice; 429 si se pasa el límite global.
+                                       redactada por IA (Codex CLI con respaldo de Gemini vía agy) SOLO con párrafos del
+                                       índice. Solo si el Origin es la página; 503 sin motor disponible o sin índice;
+                                       429 si se pasa el límite global por minuto o el tope diario.
   GET /visitas?pais=XX              ->  {"total":N, "pais":M}              (solo lee)
   GET /visita?pais=XX               ->  igual, pero suma una visita        (solo si el Origin es la página)
 El contador guarda únicamente dos números agregados (total y por código de país): ni IP, ni cookies, ni identificadores.

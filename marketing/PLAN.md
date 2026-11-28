@@ -1,6 +1,6 @@
 # Proyecto de promoción de ATLAS ONU (11-11-2026 → 10-02-2027)
 
-Un trimestre, **0 €**, con las herramientas que tiene el asistente: navegador real (Chrome/Brave con las sesiones del equipo, con una extensión del navegador), búsqueda web, `gh`, el servidor `sk-atlas`, Playwright para generar imágenes y capturas, Gmail/Drive/Calendar/Sheets conectados para correos y seguimiento. Lo hace el asistente de ATLAS; lo que es público y no se deshace pasa antes por quien lleva el proyecto (ver «Puertas de aprobación»).
+Un trimestre, **0 €**, con las herramientas que tiene el asistente: navegador real (Chrome/Brave con las sesiones del equipo, con una extensión del navegador), búsqueda web, `gh`, el mini PC del proyecto, Playwright para generar imágenes y capturas, Gmail/Drive/Calendar/Sheets conectados para correos y seguimiento. Lo hace el asistente de ATLAS; lo que es público y no se deshace pasa antes por quien lleva el proyecto (ver «Puertas de aprobación»).
 
 ## Objetivo
 Pasar de **cero audiencia a una base pequeña pero real de personas que usan ATLAS para citar a la ONU**, y dejar la visibilidad web montada para que siga creciendo sin esfuerzo.

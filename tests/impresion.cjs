@@ -11,7 +11,7 @@ const MAX_HOJAS = 15;
   const b = await chromium.launch();
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
   const p = await ctx.newPage();
-  await p.route(/sk-atlas\.pig-mimosa/, r => r.fulfill({ status: 200, contentType: 'application/json',
+  await p.route(/dignityos\.tailaa1f76\.ts\.net/, r => r.fulfill({ status: 200, contentType: 'application/json',
     headers: { 'access-control-allow-origin': '*' }, body: '{"resultados":[]}' }));
   await p.goto(INDEX);
   await p.waitForTimeout(600);

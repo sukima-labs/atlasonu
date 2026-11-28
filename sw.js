@@ -3,14 +3,14 @@
    solo se usa cuando no hay red. Así la web nunca enseña datos viejos después de la revisión diaria, que era el
    riesgo por el que T58 descartó la PWA.
    - Solo peticiones GET del mismo sitio y dentro de la web (la página, assets/ y data/). Nunca la búsqueda en vivo
-     (sk-atlas.pig-mimosa.ts.net) ni nada de otro dominio: eso no pasa por aquí.
+     (dignityos.tailaa1f76.ts.net:8443) ni nada de otro dominio: eso no pasa por aquí.
    - La copia se guarda sin la parte «?v=…» de la dirección (los datos llevan un número que cambia cada 5 minutos para
      saltarse la caché del navegador); así hay una sola copia de cada archivo.
    - Todas las pantallas son la misma página (index.html, con «#pantalla»): «./» e «index.html» comparten una copia.
    - Si una respuesta sale de la copia, se avisa a la página para que muestre «Sin conexión: datos del …».
    Para cambiar la lógica de este archivo, sube la versión de CACHE: al activarse, se borran las copias anteriores. */
 'use strict';
-const CACHE = 'atlas-onu-v1';
+const CACHE = 'atlas-onu-v2';
 const BASE = new URL('./', self.location).href; // p. ej. https://sukima-labs.github.io/atlasonu/
 const PAGINA = BASE; // clave de la copia de index.html
 const desdeCopia = new Set(); // ids de las pestañas a las que se sirvió algo de la copia

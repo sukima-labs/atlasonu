@@ -6,7 +6,7 @@ issues abiertos y el contador propio de la web (total y por país, sin identific
 
   python3 -I marketing/metricas/medir.py [--visitas-url URL] [--sin-escribir]
 
-Necesita `gh` con sesión. El contador se lee de --visitas-url (en sk-atlas: http://127.0.0.1:8787/visitas);
+Necesita `gh` con sesión. El contador se lee de --visitas-url (en el servidor del proyecto: http://127.0.0.1:8787/visitas);
 sin esa opción la columna queda vacía. No guarda IP, cookies ni nada de personas.
 """
 import csv

@@ -2,7 +2,7 @@
 """Pruebas del texto de cada recomendación del EPU (T75, scripts/epu_recs.py), con fragmentos reales copiados de los
 informes del Grupo de Trabajo: Argentina 2012 (A/HRC/22/4), Congo 2014 (A/HRC/25/16), Togo 2016 (A/HRC/34/4) y
 Afganistán 2019 (A/HRC/41/5, en inglés y en español). Sin red. Si están los textos completos (ATLAS_TEXTOS_DIR, en
-ct/129 sk-atlas), comprueba además todos los informes de los ciclos 2 a 4.
+el servidor del proyecto —mini PC—), comprueba además todos los informes de los ciclos 2 a 4.
   python3 -I tests/epu_recs_test.py"""
 import json, os, sys, unittest
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -362,7 +362,7 @@ class Estados(unittest.TestCase):
 DIR = os.environ.get('ATLAS_TEXTOS_DIR', '')
 
 
-@unittest.skipUnless(DIR and os.path.isdir(os.path.join(DIR, 'txt')), 'sin los textos completos (solo en ct/129 sk-atlas)')
+@unittest.skipUnless(DIR and os.path.isdir(os.path.join(DIR, 'txt')), 'sin los textos completos (solo en el servidor del proyecto)')
 class Corpus(unittest.TestCase):
     def test_todos_los_informes(self):
         inf = json.load(open(os.path.join(RAIZ, 'data/fuentes/epu_informes.json'), encoding='utf-8'))['paises']

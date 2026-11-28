@@ -25,7 +25,7 @@ const CASOS = [
     await ctx.addInitScript(ln => { try { localStorage.setItem('atlas_idioma', ln); } catch (e) {} }, c.idioma);
     const p = await ctx.newPage();
     // La búsqueda en vivo no se toca desde la prueba: respuesta vacía.
-    await p.route(/sk-atlas\.pig-mimosa/, r => r.fulfill({ status: 200, contentType: 'application/json',
+    await p.route(/dignityos\.tailaa1f76\.ts\.net/, r => r.fulfill({ status: 200, contentType: 'application/json',
       headers: { 'access-control-allow-origin': '*' }, body: '{"resultados":[]}' }));
     await p.goto(INDEX);
     await p.waitForTimeout(500);

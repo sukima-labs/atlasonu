@@ -10,7 +10,7 @@ const LARGO_FICHA = 9; // ficha de país de Colombia en el celular: 48,9 pantall
 (async () => {
   const b = await chromium.launch();
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
-  await ctx.route(/sk-atlas\.pig-mimosa/, r => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"resultados":[]}' }));
+  await ctx.route(/dignityos\.tailaa1f76\.ts\.net/, r => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"resultados":[]}' }));
   const p = await ctx.newPage();
   await p.goto('file://' + ruta + '?movil=1');
   await p.waitForFunction(() => window.__atlasListo, null, { timeout: 20000 }).catch(() => {});
