@@ -1,8 +1,35 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-11-28T04:50:04Z",
-"total": 129,
+"actualizado": "2026-11-28T19:04:01Z",
+"total": 132,
 "notas": [
+{
+"titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
+"fecha": "2026-11-27",
+"enlace": "https://news.un.org/feed/view/es/story/2026/11/1542220",
+"resumen": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese.…",
+"visto": "2026-11-28",
+"derechos": true,
+"americas": false
+},
+{
+"titulo": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño",
+"fecha": "2026-11-27",
+"enlace": "https://news.un.org/feed/view/es/story/2026/11/1542219",
+"resumen": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y…",
+"visto": "2026-11-28",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia",
+"fecha": "2026-11-27",
+"enlace": "https://news.un.org/feed/view/es/story/2026/11/1542218",
+"resumen": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década…",
+"visto": "2026-11-28",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "El comercio marítimo mundial se estanca y amenaza con encarecer el costo de la vida",
 "fecha": "2026-11-26",

@@ -1,8 +1,32 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-11-28T04:50:04Z",
+ "actualizado": "2026-11-28T19:04:01Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
+    "fecha": "2026-11-27",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542220",
+    "resumen": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese.…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WFP-Honduras-drought-02.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño",
+    "fecha": "2026-11-27",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542219",
+    "resumen": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2026_WFP_Haiti-03.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia",
+    "fecha": "2026-11-27",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542218",
+    "resumen": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/27-11-2026-UNHCR-Sudan-GBV.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "El comercio marítimo mundial se estanca y amenaza con encarecer el costo de la vida",
     "fecha": "2026-11-26",
@@ -138,33 +162,16 @@ window.NOTICIAS={
     "resumen": "La decisión preocupa a los activistas presentes en la Conferencia y exigen un plan significativo que proteja a todo el mundo. Actualmente, el borrador sí respalda la meta de Turquía de aumentar al 35% la proporción de electricidad en el consumo final de…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_COP31.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Myanmar, COP31 y El Niño en Guatemala… las noticias del jueves",
-    "fecha": "2026-11-19",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542193",
-    "resumen": "La Corte Internacional de Justicia declara a Myanmar responsable de genocidio contra los rohinyá. En la COP31 desaparece del borrador final la salida de los combustibles fósiles. El Niño deja a más de tres millones de guatemaltecos en riesgo de hambre.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_ICJ_Myanmar.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La Corte Internacional de Justicia declara a Myanmar culpable de genocidio contra los rohinyás",
-    "fecha": "2026-11-19",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542191",
-    "resumen": "La Corte Internacional de Justicia, el principal órgano judicial de la ONU, dictó este jueves su sentencia en el caso “Gambia contra Myanmar” sobre la aplicación de la Convención sobre el Genocidio, en la que declara a Myanmar responsable del crimen cometido…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/15-01-2026-ICJ-Gambia-Myanmar-01.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "COP31: 21 asuntos sin resolver a tres días del final",
-    "fecha": "2026-11-18",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542190",
-    "resumen": "La cumbre del clima de Antalya acumula asuntos entre corchetes, lo que significa “sin acuerdo” en jerga diplomática. No son temas menores, sino capítulos como financiación, el abandono de los combustibles fósiles y adaptación al cambio climático. Todo ello…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/18-11-2026_COP31.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
+   {
+    "titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
+    "fecha": "2026-11-27",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542220",
+    "resumen": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese.…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WFP-Honduras-drought-02.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Palestina, violencia de género, estrecho de Ormuz, Nepal… Las noticias del miércoles",
     "fecha": "2026-11-25",
@@ -297,13 +304,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542028",
     "resumen": "Se estima que en 2025 había 664 millones de mujeres de 60 años o más, y esa cifra alcanzará los 1130 millones en 2050, pero siguen siendo \"invisibles\" en las leyes, los datos y los servicios contra la violencia: sufren explotación de pensiones y propiedades,…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/08-10-2026-WHO-Peru-eyecare.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "La ONU reivindica la vivienda como un derecho humano",
-    "fecha": "2026-10-05",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542015",
-    "resumen": "Más de 1000 millones de personas viven en asentamientos informales y barrios marginales, y 3000 millones carecen de vivienda adecuada. La ONU reclama reformar la arquitectura financiera internacional para que los países en desarrollo puedan invertir en…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/05-10-2026_UN_Habitat_Somalia_Bosaso_.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
