@@ -5,6 +5,7 @@ import json, os, sys, tempfile, threading, unittest, urllib.error, urllib.reques
 
 TMP = tempfile.mkdtemp()
 os.environ["ATLAS_TEXTOS_DIR"] = TMP
+os.environ["ATLAS_IA_USO"] = os.path.join(TMP, "ia-uso.json")
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "scripts"))
 sys.path.insert(0, os.path.join(RAIZ, "scripts", "mini_pc"))
@@ -157,19 +158,27 @@ class Pruebas(unittest.TestCase):
             pg._llamar = orig
             pg._cache.clear()
 
-    def test_ruta_preguntar_exige_origen_y_clave(self):
+    def test_ruta_preguntar_exige_origen_y_motor(self):
         cod, _ = self.get("/preguntar?q=" + urllib.request.quote("¿qué se pide sobre visitas?"))
         self.assertEqual(cod, 403)
         req = urllib.request.Request(self.base + "/preguntar?q=" + urllib.request.quote("¿qué se pide sobre visitas?"),
                                      headers={"Origin": "https://sukima-labs.github.io"})
-        clave = os.environ.pop("OPENCODE_GO_API_KEY", None)
+        viejo_c, viejo_a = os.environ.get("ATLAS_CODEX"), os.environ.get("ATLAS_AGY")
+        os.environ["ATLAS_CODEX"] = os.path.join(TMP, "no-existe-codex")
+        os.environ["ATLAS_AGY"] = os.path.join(TMP, "no-existe-agy")
         try:
             with self.assertRaises(urllib.error.HTTPError) as e:
                 urllib.request.urlopen(req, timeout=5)
             self.assertEqual(e.exception.code, 503)
         finally:
-            if clave:
-                os.environ["OPENCODE_GO_API_KEY"] = clave
+            if viejo_c is None:
+                os.environ.pop("ATLAS_CODEX", None)
+            else:
+                os.environ["ATLAS_CODEX"] = viejo_c
+            if viejo_a is None:
+                os.environ.pop("ATLAS_AGY", None)
+            else:
+                os.environ["ATLAS_AGY"] = viejo_a
 
     def test_origenes_de_la_web(self):
         # 11-11-2026: la web vive en sukimalabs.com/atlasonu/; la dirección antigua sigue valiendo (redirige con 301)

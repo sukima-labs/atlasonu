@@ -11,6 +11,7 @@ jobs:
         with: { node-version: 20 }
       - run: cd tests && node smoke.cjs
       - run: python3 -I tests/texto_completo_test.py
+      - run: python3 -I tests/preguntar_motores_test.py
       - run: python3 -I tests/epu_recomendaciones_test.py   # T68 c: contador de recomendaciones del EPU y datos publicados
       - run: python3 -I tests/hoja_ruta_github_test.py   # T90: la pantalla «Qué falta y qué viene» sigue el estado de los issues
       - run: python3 -I tests/epu_recs_test.py              # T75: texto, Estados y español de cada recomendación del EPU

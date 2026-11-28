@@ -2,27 +2,48 @@
 """Preguntar a los documentos (fase 4): respuesta redactada por IA, solo con párrafos de la ONU y con su cita.
 
 1. Busca los párrafos más pertinentes en el índice de texto completo (palabras + significado, texto_completo.py).
-2. Se los pasa a un modelo de OpenCode Go (API compatible con OpenAI) con la orden de responder SOLO con ellos y
-   citar cada afirmación con [n]. Si no bastan, debe decirlo.
+2. Se los pasa a una cadena de motores locales de CLI —Codex CLI primero y Gemini vía Antigravity CLI (`agy`) como
+   respaldo— con la orden de responder SOLO con esos extractos y citar cada afirmación con [n]. Si no bastan, debe decirlo.
 3. Comprueba la respuesta: se quitan las citas a párrafos que no se le dieron; sin ninguna cita válida, no se da
    la respuesta y se muestran solo los párrafos.
 
-Qué sale de aquí: la pregunta y párrafos públicos de la ONU. Ni IP, ni cookies, ni nada de quien pregunta. La web
-solo pregunta cuando la persona pulsa el botón y le avisa antes. La clave va en OPENCODE_GO_API_KEY (fuera del
-repositorio); sin clave, la función no está disponible.
+Qué sale del servidor: la pregunta y párrafos públicos de la ONU, hacia OpenAI (Codex) o Google (Gemini) bajo las
+cuentas de Jeisson. Ni IP, ni cookies, ni nada de quien pregunta. La web solo pregunta cuando la persona pulsa el botón
+y le avisa antes. Sin ningún binario ejecutable disponible, la función no está disponible.
   python3 scripts/preguntar.py "¿Pueden los relatores visitar un país sin invitación?"
 """
-import json, os, re, sqlite3, sys, threading, time, urllib.request, uuid
+import datetime, json, math, os, re, select, shutil, signal, sqlite3, subprocess, sys, tempfile, threading, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import texto_completo as tc  # noqa: E402
 
-API = os.environ.get("OPENCODE_GO_URL", "https://opencode.ai/zen/go/v1") + "/chat/completions"
-MODELO = os.environ.get("ATLAS_MODELO_IA", "glm-5.3-flash")
-SESION = "atlas-" + str(uuid.uuid4())          # la API exige x-opencode-session; identifica el uso de ATLAS
+ENV_PERMITIDAS = (
+    "PATH", "LANG", "LC_ALL", "USER", "LOGNAME",
+    "XDG_RUNTIME_DIR", "DBUS_SESSION_BUS_ADDRESS",
+    "DISPLAY", "WAYLAND_DISPLAY",
+    "HTTP_PROXY", "HTTPS_PROXY", "NO_PROXY",
+)
+MAX_BYTES_PROMPT = 120000
+PRESUPUESTO = 45.0                             # presupuesto total por pregunta (el navegador corta a los 50 s)
+TIMEOUT_CODEX = 35.0
+MIN_RESTANTE_GEMINI = 10.0
+TIMEOUT_CUOTA = 12.0
+CUOTA_TTL = 300.0                              # caché de la consulta de cuota (~5 min)
+
 MAX_POR_MIN = 10                               # preguntas nuevas por minuto, todas las visitas juntas
 TTL, MAX_CACHE, N_PARRAFOS = 3600, 300, 8
 _cache, _veces, _lock = {}, [], threading.Lock()
+_cuota_cache, _cuota_lock = {}, threading.Lock()
+_agy_limpiadas, _agy_lock = set(), threading.Lock()
+
+_PETICION_CUOTA = (
+    '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"clientInfo":{"name":"guardia","version":"1"}}}\n'
+    '{"jsonrpc":"2.0","method":"initialized"}\n'
+    '{"jsonrpc":"2.0","id":2,"method":"account/rateLimits/read"}\n'
+).encode("utf-8")
+
+_ERR_CUOTA = re.compile(r"usage limit|quota|rate limit|resource.?exhausted|429", re.I)
+_ERR_SESION = re.compile(r"sign in|login|auth|unauthenticated|401|403", re.I)
 
 SISTEMA = """Eres el asistente documental de ATLAS ONU. Respondes en español, con claridad y en pocas frases, a partir
 EXCLUSIVAMENTE de los extractos numerados de documentos oficiales de la ONU que se te dan.
@@ -42,6 +63,57 @@ _PORTADA = re.compile(r"\b(Adición|Addendum|Nota de la Secretaría|Note by the 
 _TITULO = re.compile(r"^\s*(Informe|Report)\b", re.I)
 
 
+def _ruta_env(var, defecto):
+    val = os.environ.get(var, defecto)
+    return os.path.expanduser(val) if val else ""
+
+
+def _codex_bin():
+    return _ruta_env("ATLAS_CODEX", "~/.local/bin/codex")
+
+
+def _codex_home():
+    return _ruta_env("ATLAS_CODEX_HOME", "~/.local/share/atlas-onu/codex-home")
+
+
+def _codex_vacio():
+    return _ruta_env("ATLAS_CODEX_VACIO", "~/.local/share/atlas-onu/codex-vacio")
+
+
+def _modelo_codex():
+    return os.environ.get("ATLAS_MODELO_IA") or "gpt-6-luna"
+
+
+def _agy_bin():
+    return _ruta_env("ATLAS_AGY", "~/.local/bin/agy")
+
+
+def _modelo_agy():
+    return os.environ.get("ATLAS_AGY_MODELO") or "gemini-4-hydrogen-low"
+
+
+def _agy_base():
+    return _ruta_env("ATLAS_AGY_BASE", "~/.local/share/atlas-onu/agy-vacio")
+
+
+def _cuota_max():
+    v = os.environ.get("ATLAS_CUOTA_MAX")
+    return float(v) if v not in (None, "") else 85.0
+
+
+def _max_dia():
+    v = os.environ.get("ATLAS_IA_MAX_DIA")
+    return int(v) if v not in (None, "") else 60
+
+
+def _ia_uso():
+    return _ruta_env("ATLAS_IA_USO", "~/.local/share/atlas-onu/ia-uso.json")
+
+
+def _ejecutable(ruta):
+    return bool(ruta) and os.path.isfile(ruta) and os.access(ruta, os.X_OK)
+
+
 def es_relleno(texto, n):
     """True si el párrafo no dice nada por sí mismo: índice, encabezado suelto o portada."""
     t = re.sub(r"\s+", " ", texto).strip()
@@ -54,19 +126,337 @@ class NoDisponible(Exception):
     pass
 
 
+class ErrorMotor(Exception):
+    """Error de ejecución de un motor de IA (no hereda de RuntimeError para distinguirlo del límite 429)."""
+    pass
+
+
+def clasificar_error(stderr):
+    """Mapeo fijo de stderr a categoría (nunca se registra ni devuelve el texto de stderr)."""
+    s = str(stderr or "")
+    if _ERR_CUOTA.search(s):
+        return "cuota"
+    if _ERR_SESION.search(s):
+        return "sesión"
+    return "otro"
+
+
+def _entorno_minimo(home, extra=None):
+    e = {"HOME": home}
+    for k in ENV_PERMITIDAS:
+        if k in os.environ:
+            e[k] = os.environ[k]
+    if extra:
+        e.update(extra)
+    return e
+
+
+def _matar_grupo(proc):
+    if proc and proc.pid:
+        try:
+            os.killpg(proc.pid, signal.SIGKILL)
+        except OSError:
+            pass
+
+
+def _limpiar_huerfanos_agy(base, crear=False):
+    if not base:
+        return
+    with _agy_lock:
+        if crear:
+            os.makedirs(base, mode=0o700, exist_ok=True)
+        if base in _agy_limpiadas or not os.path.isdir(base):
+            return
+        try:
+            for nombre in os.listdir(base):
+                if nombre.startswith("h-"):
+                    shutil.rmtree(os.path.join(base, nombre), ignore_errors=True)
+        except OSError:
+            pass
+        _agy_limpiadas.add(base)
+
+
+def evaluar_cuota(r, maximo=85):
+    """Decide si se puede gastar cuota de Codex. Si no se puede medir, devuelve ok=True."""
+    def pct(k):
+        if not isinstance(r, dict):
+            return None
+        bloque = r.get(k)
+        if not isinstance(bloque, dict):
+            return None
+        val = bloque.get("usedPercent")
+        if isinstance(val, bool) or not isinstance(val, (int, float)) or not math.isfinite(val):
+            return None
+        return float(val)
+
+    c5, sem = pct("primary"), pct("secondary")
+    if c5 is None and sem is None:
+        return {"ok": True, "medido": False}
+    ok = (c5 if c5 is not None else 0.0) < maximo and (sem if sem is not None else 0.0) < maximo
+    return {"ok": ok, "medido": True, "usado5h": c5, "usadoSemana": sem}
+
+
+def consultar_cuota(codex_bin, env, tiempo=TIMEOUT_CUOTA):
+    """Consulta a Codex (app-server) la cuota real. Devuelve el dict rateLimits o lanza ErrorMotor."""
+    proc = None
+    try:
+        proc = subprocess.Popen(
+            [codex_bin, "app-server"],
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+            env=env,
+            start_new_session=True,
+        )
+        try:
+            proc.stdin.write(_PETICION_CUOTA)
+            proc.stdin.flush()
+        except OSError:
+            pass
+        fd = proc.stdout.fileno()
+        buf = b""
+        fin = time.monotonic() + max(0.1, tiempo)
+        while True:
+            queda = fin - time.monotonic()
+            if queda <= 0:
+                raise ErrorMotor("sin respuesta")
+            listos, _, _ = select.select([fd], [], [], queda)
+            if not listos:
+                raise ErrorMotor("sin respuesta")
+            trozo = os.read(fd, 4096)
+            if not trozo:
+                raise ErrorMotor("Codex se cerró")
+            buf += trozo
+            while b"\n" in buf:
+                linea, buf = buf.split(b"\n", 1)
+                texto = linea.decode("utf-8", errors="replace").strip()
+                if not texto:
+                    continue
+                try:
+                    resp = json.loads(texto)
+                except ValueError:
+                    continue
+                if isinstance(resp, dict) and resp.get("id") == 2 and ("result" in resp or "error" in resp):
+                    res = resp.get("result")
+                    if isinstance(res, dict) and res.get("rateLimits") is not None:
+                        return res["rateLimits"]
+                    raise ErrorMotor("respuesta sin cuota")
+    except ErrorMotor:
+        raise
+    except OSError:
+        raise ErrorMotor("sin respuesta")
+    finally:
+        if proc is not None:
+            for s in (proc.stdin, proc.stdout):
+                if s is not None:
+                    try:
+                        s.close()
+                    except OSError:
+                        pass
+            _matar_grupo(proc)
+            try:
+                proc.wait(timeout=3)
+            except Exception:
+                pass
+
+
+def _guardia_cuota(codex_bin, codex_home, env, maximo, tiempo):
+    clave = (codex_bin, codex_home, maximo)
+    with _cuota_lock:
+        hit = _cuota_cache.get(clave)
+        if hit and time.monotonic() - hit[0] < CUOTA_TTL:
+            return hit[1]
+        try:
+            res = evaluar_cuota(consultar_cuota(codex_bin, env, tiempo), maximo)
+        except Exception:
+            res = {"ok": True, "medido": False}
+        _cuota_cache[clave] = (time.monotonic(), res)
+        return res
+
+
 def disponible():
-    return bool(os.environ.get("OPENCODE_GO_API_KEY"))
+    return _ejecutable(_codex_bin()) or _ejecutable(_agy_bin())
+
+
+def _llamar_codex(prompt, tiempo):
+    codex_bin = _codex_bin()
+    codex_home = _codex_home()
+    vacio = _codex_vacio()
+    modelo = _modelo_codex()
+    os.makedirs(vacio, mode=0o700, exist_ok=True)
+    env = _entorno_minimo(vacio, {"CODEX_HOME": codex_home})
+    argv = [
+        codex_bin, "exec",
+        "-m", modelo,
+        "-c", "model_reasoning_effort=low",
+        "--skip-git-repo-check",
+        "-s", "read-only",
+        "--ephemeral",
+        "-C", vacio,
+        "--output-last-message", "/dev/stdout",
+        "-",
+    ]
+    proc = None
+    try:
+        proc = subprocess.Popen(
+            argv,
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            env=env,
+            start_new_session=True,
+        )
+        out_b, err_b = proc.communicate(input=prompt.encode("utf-8"), timeout=max(0.1, tiempo))
+    except subprocess.TimeoutExpired:
+        _matar_grupo(proc)
+        print("Codex falló: tiempo agotado", file=sys.stderr)
+        raise ErrorMotor("Codex falló: tiempo agotado")
+    except OSError:
+        _matar_grupo(proc)
+        print("Codex falló: otro", file=sys.stderr)
+        raise ErrorMotor("Codex falló: otro")
+    finally:
+        if proc is not None:
+            _matar_grupo(proc)
+            try:
+                proc.wait(timeout=3)
+            except Exception:
+                pass
+    out = (out_b or b"").decode("utf-8", errors="replace").strip()
+    err = (err_b or b"")[-4096:].decode("utf-8", errors="replace")
+    if proc.returncode == 0 and out:
+        return out, f"codex:{modelo}"
+    cat = clasificar_error(err)
+    print(f"Codex falló: {cat}", file=sys.stderr)
+    raise ErrorMotor(f"Codex falló: {cat}")
+
+
+def _llamar_gemini(prompt, tiempo):
+    agy_bin = _agy_bin()
+    modelo = _modelo_agy()
+    base = _agy_base()
+    bruto = str(prompt or "")
+    if len(bruto.encode("utf-8")) > MAX_BYTES_PROMPT:
+        print("Gemini falló: prompt demasiado largo", file=sys.stderr)
+        raise ErrorMotor("Gemini falló: prompt demasiado largo")
+    limpio = bruto.replace("\x00", "")
+    _limpiar_huerfanos_agy(base, crear=True)
+    tmp = tempfile.mkdtemp(prefix="h-", dir=base)
+    proc = None
+    try:
+        print_timeout = max(1, math.ceil(max(1.0, tiempo)))
+        argv = [
+            agy_bin,
+            "-p", limpio,
+            "--model", modelo,
+            "--output-format", "text",
+            "--print-timeout", f"{print_timeout}s",
+            "--sandbox",
+        ]
+        try:
+            proc = subprocess.Popen(
+                argv,
+                cwd=tmp,
+                env=_entorno_minimo(tmp),
+                stdin=subprocess.DEVNULL,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                start_new_session=True,
+            )
+            out_b, err_b = proc.communicate(timeout=max(0.1, tiempo))
+        except subprocess.TimeoutExpired:
+            _matar_grupo(proc)
+            print("Gemini falló: tiempo agotado", file=sys.stderr)
+            raise ErrorMotor("Gemini falló: tiempo agotado")
+        except OSError:
+            _matar_grupo(proc)
+            print("Gemini falló: otro", file=sys.stderr)
+            raise ErrorMotor("Gemini falló: otro")
+        finally:
+            if proc is not None:
+                _matar_grupo(proc)
+                try:
+                    proc.wait(timeout=3)
+                except Exception:
+                    pass
+        out = (out_b or b"").decode("utf-8", errors="replace").strip()
+        err = (err_b or b"")[-4096:].decode("utf-8", errors="replace")
+        if proc.returncode == 0 and out:
+            return out, f"gemini:{modelo}"
+        cat = clasificar_error(err)
+        print(f"Gemini falló: {cat}", file=sys.stderr)
+        raise ErrorMotor(f"Gemini falló: {cat}")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def _llamar(mensajes):
     if not disponible():
-        raise NoDisponible("sin clave")
-    body = {"model": MODELO, "messages": mensajes, "temperature": 0.1, "max_tokens": 1000}
-    req = urllib.request.Request(API, data=json.dumps(body).encode(), headers={
-        "Authorization": "Bearer " + os.environ["OPENCODE_GO_API_KEY"], "Content-Type": "application/json",
-        "x-opencode-session": SESION, "User-Agent": "ATLAS-ONU/1.0 (+https://github.com/sukima-labs/atlasonu)"})
-    with urllib.request.urlopen(req, timeout=45) as r:
-        return json.load(r)["choices"][0]["message"]["content"] or ""
+        raise NoDisponible("sin motor")
+    prompt = "\n\n".join(m["content"] for m in mensajes)
+    t0 = time.monotonic()
+
+    def restante():
+        return PRESUPUESTO - (time.monotonic() - t0)
+
+    codex_bin = _codex_bin()
+    codex_home = _codex_home()
+    vacio = _codex_vacio()
+    auth = os.path.join(codex_home, "auth.json")
+    intento_codex = False
+
+    if _ejecutable(codex_bin) and os.path.islink(auth):
+        os.makedirs(vacio, mode=0o700, exist_ok=True)
+        env_c = _entorno_minimo(vacio, {"CODEX_HOME": codex_home})
+        cuota = _guardia_cuota(codex_bin, codex_home, env_c, _cuota_max(), min(TIMEOUT_CUOTA, max(0.5, restante())))
+        if cuota.get("ok", True):
+            rem_c = restante()
+            if rem_c > 0:
+                intento_codex = True
+                try:
+                    return _llamar_codex(prompt, min(TIMEOUT_CODEX, rem_c))
+                except ErrorMotor:
+                    pass
+        else:
+            print("Codex omitido: cuota alta", file=sys.stderr)
+
+    if not _ejecutable(_agy_bin()):
+        if intento_codex:
+            raise ErrorMotor("Codex falló: sin respaldo")
+        raise NoDisponible("sin motor disponible")
+
+    rem_g = restante()
+    if rem_g < MIN_RESTANTE_GEMINI:
+        print("Gemini omitido: presupuesto agotado", file=sys.stderr)
+        raise ErrorMotor("tiempo agotado")
+    return _llamar_gemini(prompt, rem_g)
+
+
+def _leer_uso(ruta, hoy):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            d = json.load(f)
+        if isinstance(d, dict) and d.get("dia") == hoy:
+            return int(d.get("n", 0))
+    except (OSError, ValueError, TypeError):
+        pass
+    return 0
+
+
+def _guardar_uso(ruta, hoy, n):
+    carpeta = os.path.dirname(ruta) or "."
+    os.makedirs(carpeta, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=carpeta)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump({"dia": hoy, "n": n}, f)
+        os.replace(tmp, ruta)
+    except Exception:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def limpiar_citas(texto, n):
@@ -114,23 +504,33 @@ def responder(con, pregunta, clave=None):
         p["_texto"] = texto
     if not parrafos:
         return {"pregunta": pregunta, "respuesta": "", "citas": [], "parrafos": [], "motivo": "sin_parrafos"}
+    hoy = datetime.date.today().isoformat()
+    ruta_uso = _ia_uso()
     with _lock:
         _veces[:] = [t for t in _veces if ahora - t < 60]
         if len(_veces) >= MAX_POR_MIN:
             raise RuntimeError("limite")
+        usadas_dia = _leer_uso(ruta_uso, hoy)
+        if usadas_dia >= _max_dia():
+            raise RuntimeError("limite")
         _veces.append(ahora)
+        _guardar_uso(ruta_uso, hoy, usadas_dia + 1)
     extractos = "\n\n".join(f"[{i}] {p['simbolo']} ({p.get('tipo') or 'Resolución'}, {p['lengua']}, párrafo {p['parrafo']}): "
                             f"{_recortar(p.pop('_texto'))}" for i, p in enumerate(parrafos, 1))
-    texto = _llamar([{"role": "system", "content": SISTEMA},
-                     {"role": "user", "content": f"Extractos:\n{extractos}\n\nPregunta: {pregunta}"}])
+    res = _llamar([{"role": "system", "content": SISTEMA},
+                   {"role": "user", "content": f"Extractos:\n{extractos}\n\nPregunta: {pregunta}"}])
+    texto, modelo = res if isinstance(res, tuple) else (res, _modelo_codex())
     texto, usadas = limpiar_citas(texto, len(parrafos))
-    out = {"pregunta": pregunta, "modelo": MODELO, "parrafos": parrafos, "citas": usadas,
+    out = {"pregunta": pregunta, "modelo": modelo, "parrafos": parrafos, "citas": usadas,
            "respuesta": texto if usadas else "", "motivo": "" if usadas else "sin_citas"}
     with _lock:
         if len(_cache) >= MAX_CACHE:
             _cache.clear()
         _cache[ck] = (ahora, out)
     return out
+
+
+_limpiar_huerfanos_agy(_agy_base(), crear=False)
 
 
 if __name__ == "__main__":
