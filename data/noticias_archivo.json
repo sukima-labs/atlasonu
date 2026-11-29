@@ -1,8 +1,17 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-11-28T19:04:01Z",
-"total": 132,
+"actualizado": "2026-11-29T03:50:53Z",
+"total": 133,
 "notas": [
+{
+"titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
+"fecha": "2026-11-28",
+"enlace": "https://news.un.org/feed/view/es/story/2026/11/1542221",
+"resumen": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que…",
+"visto": "2026-11-29",
+"derechos": false,
+"americas": true
+},
 {
 "titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
 "fecha": "2026-11-27",

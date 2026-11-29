@@ -1,8 +1,16 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-11-28T19:04:01Z",
+ "actualizado": "2026-11-29T03:50:53Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
+    "fecha": "2026-11-28",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542221",
+    "resumen": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/30-06-23%20C24%20FALKLANDS.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
     "fecha": "2026-11-27",
@@ -154,14 +162,6 @@ window.NOTICIAS={
     "resumen": "Ante la reducción del espacio público por parte de los Gobiernos, un Comité de la ONU emite un observación general sobre el Pacto Internacional de Derechos Civiles y Políticos: la libertad de asociación, reconocida en las leyes internacionales, permite a las…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-07-2025-UN-Photo-ICJ-advisory-opinion-03.jpg/image560x340cropped.jpg",
     "destacada": true
-   },
-   {
-    "titulo": "COP31: Los combustibles fósiles quedan fuera del borrador del acuerdo",
-    "fecha": "2026-11-19",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542194",
-    "resumen": "La decisión preocupa a los activistas presentes en la Conferencia y exigen un plan significativo que proteja a todo el mundo. Actualmente, el borrador sí respalda la meta de Turquía de aumentar al 35% la proporción de electricidad en el consumo final de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_COP31.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
@@ -308,6 +308,13 @@ window.NOTICIAS={
   ],
   "americas": [
    {
+    "titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
+    "fecha": "2026-11-28",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542221",
+    "resumen": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/30-06-23%20C24%20FALKLANDS.jpg/image560x340cropped.jpg"
+   },
+   {
     "titulo": "Aumentan los casos de mpox en las Américas y llaman a reforzar la vacunación",
     "fecha": "2026-11-26",
     "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542216",
@@ -439,13 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542062",
     "resumen": "\"La geografía comercial está cambiando\", advierte la ONU. Las exportaciones de bienes de América Latina y el Caribe crecerán un 20 % en 2026, el mayor aumento desde 2021, impulsadas por los precios de los productos básicos en América del Sur y las…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/14-04-2026-World-Bank-Tonga.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Terremoto en Panamá: unas 38.000 personas necesitan ayuda humanitaria",
-    "fecha": "2026-10-12",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542044",
-    "resumen": "Naciones Unidas ha movilizado suministros de emergencia y apoya la atención sanitaria mientras cientos de personas permanecen desplazadas, más de 400 escuelas presentan daños y varias comunidades siguen incomunicadas.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2020-UN%20Panama-IMG_5675_3.jpg/image560x340cropped.jpg"
    }
   ]
  }
