@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-01T00:12:07Z",
+ "actualizado": "2026-12-01T11:55:47Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario",
+    "fecha": "2026-11-30",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542227",
+    "resumen": "El año ha pasado, pero la paz de Gaza sigue en construcción. Israel autorizó la entrada de los primeros efectivos internacionales de la Fuerza de Estabilización con una sola misión, desarmar a Hamás, y firmó el pacto que abre su despliegue. Pero en el…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_3.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Ecuador, Gaza, ébola, trata de personas… Las noticias del lunes",
+    "fecha": "2026-11-30",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542226",
+    "resumen": "El Niño y la inseguridad agravan el hambre en Ecuador: 2,9 millones de personas afectadas. Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario. El ébola supera los 6000 muertos en RD Congo y casi la mitad de…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-03-2025_UNFPA_Ecuador1.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Ébola en la República Democrática del Congo: se supera la barrera de los 6000 muertos",
     "fecha": "2026-11-30",
@@ -145,22 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542201",
     "resumen": "La guerra en Ucrania se intensifica: un ataque con drones contra un bloque de viviendas deja once muertos y los apagones se extienden por todo el país. En Barbados, el Secretario General pide un marco multilateral para gestionar los riesgos de la…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/23-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La COP31 termina sin pacto climático por la división sobre los combustibles fósiles",
-    "fecha": "2026-11-22",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542199",
-    "resumen": "El titular de la ONU califica el fracaso como un revés “profundamente decepcionante” y advierte que \"no hay ambigüedad en la ciencia\". \"No podemos apagar el fuego mientras le echamos combustible\", dijo, acusando a los poderosos intereses de los combustibles…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/22-11-2026_COP31-Close1.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Discordia en la COP31, Ucrania, Afganistán y hambre global: las noticias del viernes",
-    "fecha": "2026-11-20",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542198",
-    "resumen": "Discordia en el último día de la cumbre del clima contra el borrador del acuerdo. Ucrania registra el máximo de niños muertos en casi cuatro años. En Afganistán, la mitad de las organizaciones de mujeres anuncia que tendrá que cerrar sus servicios por falta…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_COP31.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
