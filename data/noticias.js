@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-11-30T04:20:30Z",
+ "actualizado": "2026-12-01T00:12:07Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Ébola en la República Democrática del Congo: se supera la barrera de los 6000 muertos",
+    "fecha": "2026-11-30",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542225",
+    "resumen": "Nunca había sido tan letal. Medio año después de declararse la epidemia, el ébola en el país africano deja más 12.254 casos, casi el doble que el peor brote anterior y con una tasa de mortalidad de casi el 50 %. Sin vacuna homologada ni tratamiento contra la…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/26-08-2026-UNOCHA-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Los criminales sacan partido a la IA y otras tecnologías para alimentar la trata y la explotación de personas",
+    "fecha": "2026-11-30",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542224",
+    "resumen": "La trata de personas ya no comienza en la calle, sino en una pantalla. Los traficantes reclutan y explotan hoy a través de redes sociales, videojuegos y mensajería cifrada, y la inteligencia artificial multiplica su alcance, según un nuevo informe de la ONU.…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
     "fecha": "2026-11-28",
@@ -146,22 +162,6 @@ window.NOTICIAS={
     "resumen": "Discordia en el último día de la cumbre del clima contra el borrador del acuerdo. Ucrania registra el máximo de niños muertos en casi cuatro años. En Afganistán, la mitad de las organizaciones de mujeres anuncia que tendrá que cerrar sus servicios por falta…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_COP31.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "COP31: Sin mención a los combustibles fósiles, no habrá acuerdo, aseguran varios países",
-    "fecha": "2026-11-20",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542196",
-    "resumen": "Los países definieron seis prioridades que deseaban ver reflejadas en el acuerdo: la necesidad de una transición, decidir con la ciencia en la mano, obligar a pagar a quienes contaminan, electrificar los países con base en las energías limpias, reducir las…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/55662349225_208649f008_k.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "No se necesita aprobación del gobierno para formar una asociación",
-    "fecha": "2026-11-19",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542195",
-    "resumen": "Ante la reducción del espacio público por parte de los Gobiernos, un Comité de la ONU emite un observación general sobre el Pacto Internacional de Derechos Civiles y Políticos: la libertad de asociación, reconocida en las leyes internacionales, permite a las…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-07-2025-UN-Photo-ICJ-advisory-opinion-03.jpg/image560x340cropped.jpg",
-    "destacada": true
    }
   ],
   "derechos": [

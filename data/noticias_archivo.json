@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-11-30T04:20:30Z",
-"total": 133,
+"actualizado": "2026-12-01T00:12:07Z",
+"total": 135,
 "notas": [
+{
+"titulo": "Ébola en la República Democrática del Congo: se supera la barrera de los 6000 muertos",
+"fecha": "2026-11-30",
+"enlace": "https://news.un.org/feed/view/es/story/2026/11/1542225",
+"resumen": "Nunca había sido tan letal. Medio año después de declararse la epidemia, el ébola en el país africano deja más 12.254 casos, casi el doble que el peor brote anterior y con una tasa de mortalidad de casi el 50 %. Sin vacuna homologada ni tratamiento contra la…",
+"visto": "2026-12-01",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Los criminales sacan partido a la IA y otras tecnologías para alimentar la trata y la explotación de personas",
+"fecha": "2026-11-30",
+"enlace": "https://news.un.org/feed/view/es/story/2026/11/1542224",
+"resumen": "La trata de personas ya no comienza en la calle, sino en una pantalla. Los traficantes reclutan y explotan hoy a través de redes sociales, videojuegos y mensajería cifrada, y la inteligencia artificial multiplica su alcance, según un nuevo informe de la ONU.…",
+"visto": "2026-12-01",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
 "fecha": "2026-11-28",
