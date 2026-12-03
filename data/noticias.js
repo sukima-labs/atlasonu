@@ -1,8 +1,32 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-03T13:33:04Z",
+ "actualizado": "2026-12-03T22:13:21Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
+    "fecha": "2026-12-03",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542242",
+    "resumen": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones en Ucrania. El 43% de…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-07-2025-UNDP-Peru-agrobiodiversity-06.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Un nuevo plan coloca a las personas con discapacidad en el corazón de la respuesta humanitaria",
+    "fecha": "2026-12-03",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542243",
+    "resumen": "Pese a los recortes de la ayuda humanitaria de Estados Unidos y otros países, la ONU asegura que no dará la espalda a las personas que ya enfrentan enormes barreras para obtener la ayuda y la protección que necesitan.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/06-11-2026-EducAid-Gaza-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027",
+    "fecha": "2026-12-03",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542241",
+    "resumen": "El mundo acaba de registrar diez días consecutivos con temperaturas medias superiores en más de 2°C a los niveles preindustriales. La excepcionalidad de el Niño “va a hacer daño”, aseguran los científicos. América Latina y el Caribe ya sufre sequías,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
     "fecha": "2026-12-02",
@@ -39,7 +63,7 @@ window.NOTICIAS={
     "titulo": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
     "fecha": "2026-12-02",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542235",
-    "resumen": "Una patera que partió de Mauritania rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
+    "resumen": "Una patera que partió de Senegal rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
     "destacada": false
    },
@@ -137,30 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542218",
     "resumen": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/27-11-2026-UNHCR-Sudan-GBV.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El comercio marítimo mundial se estanca y amenaza con encarecer el costo de la vida",
-    "fecha": "2026-11-26",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542217",
-    "resumen": "Los conflictos armados, las restricciones provocadas por la sequía y la incertidumbre comercial están frenando el transporte marítimo mundial. Un nuevo informe de las Naciones Unidas advierte de que el encarecimiento del combustible y del transporte podría…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/13-12-2022_Unsplash_Singapore.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Aumentan los casos de mpox en las Américas y llaman a reforzar la vacunación",
-    "fecha": "2026-11-26",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542216",
-    "resumen": "El aumento de los contagios desde septiembre, principalmente en Brasil, y la creciente detección de una variante del virus han llevado a la Organización Panamericana de la Salud a emitir una alerta epidemiológica. En lo que va de año, la región ha registrado…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-06-2022_CDC_monkeypox.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Mpox en las Américas, comercio marítimo, Haití, conflicto y ébola…Las noticias del jueves",
-    "fecha": "2026-11-26",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542215",
-    "resumen": "La Organización Panamericana de la Salud alerta de un aumento de los casos de mpox en las Américas; el comercio marítimo mundial se estanca en 2026 y el aumento de los costes del transporte amenaza con encarecer los alimentos y la energía; solo uno de cada…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/12-09-2024-WHO-DRC-Mpox-03.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],

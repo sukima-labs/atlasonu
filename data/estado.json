@@ -1,8 +1,8 @@
 {
- "revisado_el": "2026-12-03T13:33:04+00:00",
- "datos_del": "2026-11-24",
- "hubo_cambios_en_esta_revision": false,
- "ultimo_cambio_el": "2026-11-24T21:18:12+00:00",
+ "revisado_el": "2026-12-03T22:13:21+00:00",
+ "datos_del": "2026-12-03",
+ "hubo_cambios_en_esta_revision": true,
+ "ultimo_cambio_el": "2026-12-03T22:13:21+00:00",
  "contadores": {
   "mandatos": 57,
   "actos": 424,
@@ -33,6 +33,13 @@
   }
  ],
  "ultimos_cambios": [
+  {
+   "fecha": "2026-12-03",
+   "n": 1,
+   "ejemplos": [
+    "Irlanda: ahora es parte en OP-CRC-SC (2 Dec 2026)"
+   ]
+  },
   {
    "fecha": "2026-11-24",
    "n": 1,
@@ -84,14 +91,6 @@
    "n": 1,
    "ejemplos": [
     "Arabia Saudí: visita ya no figura como programada"
-   ]
-  },
-  {
-   "fecha": "2026-11-04",
-   "n": 2,
-   "ejemplos": [
-    "Relator Especial sobre los derechos humanos al agua potable y el saneamiento: titulares sin titular → Juliet WILLETTS",
-    "1 resolución(es) nueva(s) localizada(s): A/HRC/RES/63/34"
    ]
   }
  ]

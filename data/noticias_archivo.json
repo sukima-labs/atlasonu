@@ -1,8 +1,35 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-03T13:33:04Z",
-"total": 146,
+"actualizado": "2026-12-03T22:13:21Z",
+"total": 149,
 "notas": [
+{
+"titulo": "Un nuevo plan coloca a las personas con discapacidad en el corazón de la respuesta humanitaria",
+"fecha": "2026-12-03",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542243",
+"resumen": "Pese a los recortes de la ayuda humanitaria de Estados Unidos y otros países, la ONU asegura que no dará la espalda a las personas que ya enfrentan enormes barreras para obtener la ayuda y la protección que necesitan.",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
+"fecha": "2026-12-03",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542242",
+"resumen": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones en Ucrania. El 43% de…",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027",
+"fecha": "2026-12-03",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542241",
+"resumen": "El mundo acaba de registrar diez días consecutivos con temperaturas medias superiores en más de 2°C a los niveles preindustriales. La excepcionalidad de el Niño “va a hacer daño”, aseguran los científicos. América Latina y el Caribe ya sufre sequías,…",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
 "fecha": "2026-12-02",
