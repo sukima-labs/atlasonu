@@ -1,8 +1,89 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-01T11:55:47Z",
-"total": 137,
+"actualizado": "2026-12-03T13:33:04Z",
+"total": 146,
 "notas": [
+{
+"titulo": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
+"fecha": "2026-12-02",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542240",
+"resumen": "La reanudación de los enfrentamientos entre los hutíes y las fuerzas gubernamentales ha puesto fin a cuatro años de relativa calma en Yemen. Desde agosto, más de 380.000 personas se han visto obligadas a abandonar sus hogares, mientras más de 18 millones…",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Riesgo de una nueva hambruna en el Cuerno de África",
+"fecha": "2026-12-02",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542238",
+"resumen": "Millones de personas en Sudán, Sudán del Sur y Somalia están al borde de una catástrofe alimentaria. Los conflictos armados, los fenómenos climáticos extremos y el encarecimiento de los alimentos agravan una crisis que amenaza con convertirse en hambruna,…",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Tragedia en el Atlántico, hambruna en África, Cisjordania, conservación marina… Las noticias del miércoles",
+"fecha": "2026-12-02",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542237",
+"resumen": "Una nueva tragedia en África Occidental deja más de 100 muertos. Guterres: nuevo riesgo de hambruna en el Cuerno de África. La ONU condena los ataques contra iglesias en Cisjordania. La mexicana Cristina Mittermeier, galardonada por sus fotografías marinas.",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El lago Baikal, reflejo del convulso estado del clima",
+"fecha": "2026-12-02",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542236",
+"resumen": "Una exposición en la ONU con exposición conmemora los 30 años desde la inscripción del Baikal, un lago con 25 millones de años, en la Lista del Patrimonio Mundial y su importancia a la hora de investigar las condiciones climáticas del planeta.",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
+"fecha": "2026-12-02",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542235",
+"resumen": "Una patera que partió de Mauritania rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El número de desplazados en Haití alcanza un triste récord de un millón y medio de desplazados en Haití",
+"fecha": "2026-12-01",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542233",
+"resumen": "A pesar de ello, muchos haitianos todavía ven su futuro en sus propias comunidades. Por eso debemos invertir no solo en asistencia humanitaria, sino en estabilización, recuperación comunitaria y soluciones a más largo plazo.",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": true
+},
+{
+"titulo": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
+"fecha": "2026-12-01",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542232",
+"resumen": "Un nuevo informe de Derechos Humanos de la ONU señala que existen motivos razonables para creer que Israel cometió crímenes de guerra y que algunas de sus acciones podrían constituir crímenes de lesa humanidad en el Líbano. La investigación también documenta…",
+"visto": "2026-12-03",
+"derechos": true,
+"americas": false
+},
+{
+"titulo": "El desarrollo humano se estanca y el mundo revierte tres décadas de avances",
+"fecha": "2026-12-01",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542230",
+"resumen": "El deterioro de la naturaleza y la ruptura de los vínculos entre las personas amenazan las posibilidades de desarrollo de la humanidad. En un mundo cada vez más polarizado, desigual y afectado por el cambio climático, un nuevo informe de la ONU propone…",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Líbano, desarrollo humano, dietas saludables, Haití… Las noticias del martes",
+"fecha": "2026-12-01",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542229",
+"resumen": "Líbano: ONU Derechos Humanos encuentra indicios de crímenes de guerra y de lesa humanidad por parte de Israel. El progreso mundial del desarrollo humano se frena a mínimos históricos. La FAO pide cambios en las políticas agrícolas para garantizar una…",
+"visto": "2026-12-03",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario",
 "fecha": "2026-11-30",

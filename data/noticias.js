@@ -1,8 +1,80 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-01T11:55:47Z",
+ "actualizado": "2026-12-03T13:33:04Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
+    "fecha": "2026-12-02",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542240",
+    "resumen": "La reanudación de los enfrentamientos entre los hutíes y las fuerzas gubernamentales ha puesto fin a cuatro años de relativa calma en Yemen. Desde agosto, más de 380.000 personas se han visto obligadas a abandonar sus hogares, mientras más de 18 millones…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-UNOCHA-Yemen-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Tragedia en el Atlántico, hambruna en África, Cisjordania, conservación marina… Las noticias del miércoles",
+    "fecha": "2026-12-02",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542237",
+    "resumen": "Una nueva tragedia en África Occidental deja más de 100 muertos. Guterres: nuevo riesgo de hambruna en el Cuerno de África. La ONU condena los ataques contra iglesias en Cisjordania. La mexicana Cristina Mittermeier, galardonada por sus fotografías marinas.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/21-07-2026-Wikipedia-Mauritania.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Riesgo de una nueva hambruna en el Cuerno de África",
+    "fecha": "2026-12-02",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542238",
+    "resumen": "Millones de personas en Sudán, Sudán del Sur y Somalia están al borde de una catástrofe alimentaria. Los conflictos armados, los fenómenos climáticos extremos y el encarecimiento de los alimentos agravan una crisis que amenaza con convertirse en hambruna,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El lago Baikal, reflejo del convulso estado del clima",
+    "fecha": "2026-12-02",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542236",
+    "resumen": "Una exposición en la ONU con exposición conmemora los 30 años desde la inscripción del Baikal, un lago con 25 millones de años, en la Lista del Patrimonio Mundial y su importancia a la hora de investigar las condiciones climáticas del planeta.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
+    "fecha": "2026-12-02",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542235",
+    "resumen": "Una patera que partió de Mauritania rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El número de desplazados en Haití alcanza un triste récord de un millón y medio de desplazados en Haití",
+    "fecha": "2026-12-01",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542233",
+    "resumen": "A pesar de ello, muchos haitianos todavía ven su futuro en sus propias comunidades. Por eso debemos invertir no solo en asistencia humanitaria, sino en estabilización, recuperación comunitaria y soluciones a más largo plazo.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
+    "fecha": "2026-12-01",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542232",
+    "resumen": "Un nuevo informe de Derechos Humanos de la ONU señala que existen motivos razonables para creer que Israel cometió crímenes de guerra y que algunas de sus acciones podrían constituir crímenes de lesa humanidad en el Líbano. La investigación también documenta…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/18-08-2026-Gaza-Tyre-UNHCR-01.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "El desarrollo humano se estanca y el mundo revierte tres décadas de avances",
+    "fecha": "2026-12-01",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542230",
+    "resumen": "El deterioro de la naturaleza y la ruptura de los vínculos entre las personas amenazan las posibilidades de desarrollo de la humanidad. En un mundo cada vez más polarizado, desigual y afectado por el cambio climático, un nuevo informe de la ONU propone…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/19-08-2026-Beira-Cyclone-Moz.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Líbano, desarrollo humano, dietas saludables, Haití… Las noticias del martes",
+    "fecha": "2026-12-01",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542229",
+    "resumen": "Líbano: ONU Derechos Humanos encuentra indicios de crímenes de guerra y de lesa humanidad por parte de Israel. El progreso mundial del desarrollo humano se frena a mínimos históricos. La FAO pide cambios en las políticas agrícolas para garantizar una…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/02-06-2026-UNHCR-Lebanon-03.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario",
     "fecha": "2026-11-30",
@@ -90,81 +162,16 @@ window.NOTICIAS={
     "resumen": "La Organización Panamericana de la Salud alerta de un aumento de los casos de mpox en las Américas; el comercio marítimo mundial se estanca en 2026 y el aumento de los costes del transporte amenaza con encarecer los alimentos y la energía; solo uno de cada…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/12-09-2024-WHO-DRC-Mpox-03.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Palestina, violencia de género, estrecho de Ormuz, Nepal… Las noticias del miércoles",
-    "fecha": "2026-11-25",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542211",
-    "resumen": "El Alto Comisionado para los Derechos Humanos alerta del creciente riesgo de crímenes atroces contra el pueblo palestino; los recortes de ayuda dejan a las mujeres migrantes sin protección frente a la violencia; un nadador cruza el estrecho de Ormuz para…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_UNNews_ChildDay_Gaza_04.jpg/image560x340cropped.jpg",
-    "destacada": true
-   },
-   {
-    "titulo": "La ONU pide actuar antes de que se comentan nuevos «crímenes atroces» contra los palestinos",
-    "fecha": "2026-11-25",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542209",
-    "resumen": "La continuación de los ataques, las políticas y las violaciones israelíes contra los palestinos hacen temer «un riesgo creciente», advierte ONU Derechos Humanos, que recuerda todos los Estados tienen la obligación de actuar ahora para prevenirlos.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_1.jpg/image560x340cropped.jpg",
-    "destacada": true
-   },
-   {
-    "titulo": "Violencia sexual: el hijo mayor de Gisèle Pelicot quiere acabar con el silencio de los hombres",
-    "fecha": "2026-11-25",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542208",
-    "resumen": "Si su madre luchó por romper el silencio vergonzoso de las mujeres, él quiere romper el silencio encubridor de los hombres: «Hay muchos hombres que saben, que callan y que nunca han dicho nada», asegura David Pelicot.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/24-11-2026-UN-David-Pelicot.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "47.000 feminicidios en 2025: América Latina entre las regiones más golpeadas",
-    "fecha": "2026-11-24",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542207",
-    "resumen": "Cada hora mueren cinco mujeres a manos de parejas o familiares en el mundo. En América Latina 24 al día son víctimas de la violencia. Un dato preocupante muestra la violencia de género de forma reveladora en la región: entre 2010 y 2025, los homicidios en…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/24-11-2026-UN-Women-GBV-03.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La terquedad de trabajar por la paz: el músico colombiano que convirtió un fusil en guitarra",
-    "fecha": "2026-11-24",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542203",
-    "resumen": "Diez años después de la firma del Acuerdo de Paz en Colombia, el músico César López vuelve a encontrarse con su escopetarra en la sede de las Naciones Unidas. El instrumento, nacido de uno de los episodios más dolorosos de la violencia en Colombia, encierra…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/24-11-26-Cesar_Lopez4_Colombia.jpeg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Proceso de paz en Colombia, violencia contra las mujeres, IA y guerras, gripe aviar… Las noticias del martes",
-    "fecha": "2026-11-24",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542206",
-    "resumen": "Guterres pide redoblar los esfuerzos por la paz en Colombia. El brote de ébola agrava la violencia contra las mujeres en la República Democrática del Congo. Cinco mujeres y niñas son asesinadas cada hora por sus parejas o familiares. El Secretario General…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/11-07-2024_UNVMC_peace.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La diáspora latinoamericana se triplica 30 años: 48 millones viven fuera de su país de nacimiento",
-    "fecha": "2026-11-23",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542204",
-    "resumen": "Un informe sobre migración y población mide cómo la migración ha alterado nacimientos, defunciones y edades. El resultado es contundente: si desde 1990 el saldo migratorio hubiera sido cero, América del Norte tendría hoy un 23% menos de habitantes, Oceanía…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-03-2026-IOM-Colombia-07.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Guterres advierte que la IA traerá un cambio histórico de poder",
-    "fecha": "2026-11-23",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542202",
-    "resumen": "La IA no debería ampliar las desigualdades globales, sino estar moldeada por la humanidad, con la humanidad y para toda la humanidad. Las empresas deben pagar por los daños de sus sistemas y crear un «botón de apagado» para emergencias.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/22-06-2026-Adobe-artificial-intelligence-02.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Ataques contra civiles en Ucrania, IA, violencia machista… las noticias del lunes",
-    "fecha": "2026-11-23",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542201",
-    "resumen": "La guerra en Ucrania se intensifica: un ataque con drones contra un bloque de viviendas deja once muertos y los apagones se extienden por todo el país. En Barbados, el Secretario General pide un marco multilateral para gestionar los riesgos de la…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/23-11-2026-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
+   {
+    "titulo": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
+    "fecha": "2026-12-01",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542232",
+    "resumen": "Un nuevo informe de Derechos Humanos de la ONU señala que existen motivos razonables para creer que Israel cometió crímenes de guerra y que algunas de sus acciones podrían constituir crímenes de lesa humanidad en el Líbano. La investigación también documenta…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/18-08-2026-Gaza-Tyre-UNHCR-01.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
     "fecha": "2026-11-27",
@@ -297,16 +304,16 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542031",
     "resumen": "Desde abajo y desde arriba, desde fuera y desde dentro de la ONU, como simple abogada y como Alta Comisionada de la ONU para los Derechos Humanos, Navi Pillay ha luchado contra el apartheid en Sudáfrica, juzgado el genocidio de Rwanda y probado el genocidio…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/30-10-2024_UN_News_PressConf_Navi.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Los derechos no disminuyen con la edad, asegura experta",
-    "fecha": "2026-10-08",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542028",
-    "resumen": "Se estima que en 2025 había 664 millones de mujeres de 60 años o más, y esa cifra alcanzará los 1130 millones en 2050, pero siguen siendo \"invisibles\" en las leyes, los datos y los servicios contra la violencia: sufren explotación de pensiones y propiedades,…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/08-10-2026-WHO-Peru-eyecare.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
+   {
+    "titulo": "El número de desplazados en Haití alcanza un triste récord de un millón y medio de desplazados en Haití",
+    "fecha": "2026-12-01",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542233",
+    "resumen": "A pesar de ello, muchos haitianos todavía ven su futuro en sus propias comunidades. Por eso debemos invertir no solo en asistencia humanitaria, sino en estabilización, recuperación comunitaria y soluciones a más largo plazo.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
     "fecha": "2026-11-28",
@@ -439,13 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542065",
     "resumen": "Dos meses después del terremoto que afectó a casi medio millón de personas, la falta de financiación amenaza con dejar a miles de familias sin vivienda segura, agua potable ni atención sanitaria. El fenómeno de El Niño agrava la emergencia, con riesgos de…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/20-08-2026-UNICEF-Colombia.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "América Latina exporta un 20 % más, con Asia ganando peso como socio",
-    "fecha": "2026-10-15",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542062",
-    "resumen": "\"La geografía comercial está cambiando\", advierte la ONU. Las exportaciones de bienes de América Latina y el Caribe crecerán un 20 % en 2026, el mayor aumento desde 2021, impulsadas por los precios de los productos básicos en América del Sur y las…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/14-04-2026-World-Bank-Tonga.jpg/image560x340cropped.jpg"
    }
   ]
  }
