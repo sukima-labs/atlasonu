@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-03T22:13:21Z",
+ "actualizado": "2026-12-04T11:38:48Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "El reciclaje de baterías: una oportunidad de 32.000 millones de dólares para proteger el planeta",
+    "fecha": "2026-12-03",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542246",
+    "resumen": "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que contienen estos…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/12-06-2026-Adobe-lithium.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Del mar Negro al estrecho de Ormuz, los marinos civiles pagan el precio de las guerras",
+    "fecha": "2026-12-03",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542245",
+    "resumen": "Miles de marinos han quedado atrapados por los conflictos armados en 2026, mientras que el aumento de los ataques contra buques mercantes desordena el comercio mundial. Varios funcionarios piden ante el Consejo de Seguridad reforzar la protección de estos…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/09-08-2021_US-Navy_Somalia_piracy.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
     "fecha": "2026-12-03",
@@ -146,22 +162,6 @@ window.NOTICIAS={
     "resumen": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese.…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WFP-Honduras-drought-02.jpg/image560x340cropped.jpg",
     "destacada": true
-   },
-   {
-    "titulo": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño",
-    "fecha": "2026-11-27",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542219",
-    "resumen": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2026_WFP_Haiti-03.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia",
-    "fecha": "2026-11-27",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542218",
-    "resumen": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/27-11-2026-UNHCR-Sudan-GBV.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
