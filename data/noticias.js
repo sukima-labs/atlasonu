@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-04T11:38:48Z",
+ "actualizado": "2026-12-04T19:49:44Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
+    "fecha": "2026-12-04",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542248",
+    "resumen": "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Nacido entre las inundaciones de Gaza: la ONU pide eliminar las barreras a la ayuda",
+    "fecha": "2026-12-04",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542247",
+    "resumen": "Más de 150.000 tiendas de campaña esperan entrar en Gaza para socorrer a una población, que tras tres años de guerra y un acuerdo de alto el fuego, sigue sufriendo no solo los bombardeos de Israel, sino también las inclemencias del tiempo, debido a que las…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "El reciclaje de baterías: una oportunidad de 32.000 millones de dólares para proteger el planeta",
     "fecha": "2026-12-03",
@@ -146,22 +162,6 @@ window.NOTICIAS={
     "resumen": "La trata de personas ya no comienza en la calle, sino en una pantalla. Los traficantes reclutan y explotan hoy a través de redes sociales, videojuegos y mensajería cifrada, y la inteligencia artificial multiplica su alcance, según un nuevo informe de la ONU.…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
-    "fecha": "2026-11-28",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542221",
-    "resumen": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/30-06-23%20C24%20FALKLANDS.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
-    "fecha": "2026-11-27",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542220",
-    "resumen": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese.…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WFP-Honduras-drought-02.jpg/image560x340cropped.jpg",
-    "destacada": true
    }
   ],
   "derechos": [

@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-04T11:38:48Z",
-"total": 151,
+"actualizado": "2026-12-04T19:49:44Z",
+"total": 153,
 "notas": [
+{
+"titulo": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
+"fecha": "2026-12-04",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542248",
+"resumen": "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
+"visto": "2026-12-04",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Nacido entre las inundaciones de Gaza: la ONU pide eliminar las barreras a la ayuda",
+"fecha": "2026-12-04",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542247",
+"resumen": "Más de 150.000 tiendas de campaña esperan entrar en Gaza para socorrer a una población, que tras tres años de guerra y un acuerdo de alto el fuego, sigue sufriendo no solo los bombardeos de Israel, sino también las inclemencias del tiempo, debido a que las…",
+"visto": "2026-12-04",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "El reciclaje de baterías: una oportunidad de 32.000 millones de dólares para proteger el planeta",
 "fecha": "2026-12-03",
