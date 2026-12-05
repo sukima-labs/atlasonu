@@ -1,8 +1,32 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-04T19:49:44Z",
+ "actualizado": "2026-12-05T04:28:25Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
+    "fecha": "2026-12-04",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542253",
+    "resumen": "La próxima tableta que coma puede llevar una pizca de veneno: el árbol del cacao absorbe del suelo el cadmio, un metal pesado tóxico, y lo acumula en sus granos. Con solo el 34 % de los suelos de América Latina en un estado saludable, la ONU advierte que…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-04-2022-haiti-cacao.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "La sífilis no frena en las Américas: 3,6 millones de nuevas infecciones en 2025, un 21 % más que en 2022",
+    "fecha": "2026-12-04",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542251",
+    "resumen": "El 86 % de los casos se concentra en América Latina y el Caribe, donde uno de cada cinco embarazos carece de los servicios para prevenir la transmisión congénita: 61000 bebés infectados en 2025, nueve veces el umbral de eliminación. La enfermedad es…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/15-11-2021_UNICEF_HIV-syphilis-test.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Meningitis en Gaza, Honduras, cannabis, precios de los alimentos… Las noticias del viernes",
+    "fecha": "2026-12-04",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542249",
+    "resumen": "La meningitis se multiplica por cuatro en Gaza y afecta sobre todo a bebés. Orlando Bloom alerta sobre la violencia que amenaza a la infancia en Honduras. La OMS clasifica el cannabis fumado como “probablemente cancerígeno” para los seres humanos. Los…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_02.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
     "fecha": "2026-12-04",
@@ -137,30 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542227",
     "resumen": "El año ha pasado, pero la paz de Gaza sigue en construcción. Israel autorizó la entrada de los primeros efectivos internacionales de la Fuerza de Estabilización con una sola misión, desarmar a Hamás, y firmó el pacto que abre su despliegue. Pero en el…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_3.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Ecuador, Gaza, ébola, trata de personas… Las noticias del lunes",
-    "fecha": "2026-11-30",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542226",
-    "resumen": "El Niño y la inseguridad agravan el hambre en Ecuador: 2,9 millones de personas afectadas. Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario. El ébola supera los 6000 muertos en RD Congo y casi la mitad de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-03-2025_UNFPA_Ecuador1.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Ébola en la República Democrática del Congo: se supera la barrera de los 6000 muertos",
-    "fecha": "2026-11-30",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542225",
-    "resumen": "Nunca había sido tan letal. Medio año después de declararse la epidemia, el ébola en el país africano deja más 12.254 casos, casi el doble que el peor brote anterior y con una tasa de mortalidad de casi el 50 %. Sin vacuna homologada ni tratamiento contra la…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/26-08-2026-UNOCHA-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Los criminales sacan partido a la IA y otras tecnologías para alimentar la trata y la explotación de personas",
-    "fecha": "2026-11-30",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542224",
-    "resumen": "La trata de personas ya no comienza en la calle, sino en una pantalla. Los traficantes reclutan y explotan hoy a través de redes sociales, videojuegos y mensajería cifrada, y la inteligencia artificial multiplica su alcance, según un nuevo informe de la ONU.…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-03-2026_UNODC.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
