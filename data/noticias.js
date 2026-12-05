@@ -1,6 +1,6 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-05T04:28:25Z",
+ "actualizado": "2026-12-05T19:21:43Z",
  "temas": {
   "todas": [
    {
@@ -308,6 +308,20 @@ window.NOTICIAS={
   ],
   "americas": [
    {
+    "titulo": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
+    "fecha": "2026-12-04",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542253",
+    "resumen": "La próxima tableta que coma puede llevar una pizca de veneno: el árbol del cacao absorbe del suelo el cadmio, un metal pesado tóxico, y lo acumula en sus granos. Con solo el 34 % de los suelos de América Latina en un estado saludable, la ONU advierte que…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-04-2022-haiti-cacao.jpg/image560x340cropped.jpg"
+   },
+   {
+    "titulo": "La sífilis no frena en las Américas: 3,6 millones de nuevas infecciones en 2025, un 21 % más que en 2022",
+    "fecha": "2026-12-04",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542251",
+    "resumen": "El 86 % de los casos se concentra en América Latina y el Caribe, donde uno de cada cinco embarazos carece de los servicios para prevenir la transmisión congénita: 61000 bebés infectados en 2025, nueve veces el umbral de eliminación. La enfermedad es…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/15-11-2021_UNICEF_HIV-syphilis-test.jpg/image560x340cropped.jpg"
+   },
+   {
     "titulo": "El número de desplazados en Haití alcanza un triste récord de un millón y medio de desplazados en Haití",
     "fecha": "2026-12-01",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542233",
@@ -432,20 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542055",
     "resumen": "Un ingeniero audiovisual y sus compañeros de la Biblioteca Pública de la ciudad trabajan contrarreloj para preservar el contenido de películas y discos que guardan más de un siglo de sonidos e imágenes en movimiento. Los soportes se deterioran, mientras…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/13-10-2026_Media%20Preservation%204.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "¿Por qué tu avión da vueltas antes de aterrizar? El plan de la ONU para reducir las esperas en el aire",
-    "fecha": "2026-10-18",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542074",
-    "resumen": "Los retrasos del tráfico aéreo cuestan miles de millones de dólares y pueden convertirse en una pesadilla para los pasajeros. Sin embargo, algunos países ya están demostrando que una mejor coordinación permite ahorrar miles de horas de vuelo y reducir las…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/16-10-2026-Unsplash-air-traffic-02.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Terremoto en Colombia: 57.000 personas podrían quedarse sin ayuda ante la llegada de El Niño",
-    "fecha": "2026-10-15",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542065",
-    "resumen": "Dos meses después del terremoto que afectó a casi medio millón de personas, la falta de financiación amenaza con dejar a miles de familias sin vivienda segura, agua potable ni atención sanitaria. El fenómeno de El Niño agrava la emergencia, con riesgos de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/20-08-2026-UNICEF-Colombia.jpg/image560x340cropped.jpg"
    }
   ]
  }
