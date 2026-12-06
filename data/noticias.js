@@ -1,8 +1,16 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-05T19:21:43Z",
+ "actualizado": "2026-12-06T04:02:47Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU",
+    "fecha": "2026-12-05",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542255",
+    "resumen": "Las divisiones entre las grandes potencias han paralizado al Consejo de Seguridad y dificultan la elección del próximo Secretario General de la ONU, advierte António Guterres. A pocas semanas de concluir su mandato, el titular de las Naciones Unidas insiste…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
     "fecha": "2026-12-04",
@@ -153,14 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542229",
     "resumen": "Líbano: ONU Derechos Humanos encuentra indicios de crímenes de guerra y de lesa humanidad por parte de Israel. El progreso mundial del desarrollo humano se frena a mínimos históricos. La FAO pide cambios en las políticas agrícolas para garantizar una…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/02-06-2026-UNHCR-Lebanon-03.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario",
-    "fecha": "2026-11-30",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542227",
-    "resumen": "El año ha pasado, pero la paz de Gaza sigue en construcción. Israel autorizó la entrada de los primeros efectivos internacionales de la Fuerza de Estabilización con una sola misión, desarmar a Hamás, y firmó el pacto que abre su despliegue. Pero en el…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_3.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
