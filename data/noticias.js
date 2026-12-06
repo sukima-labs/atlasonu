@@ -1,6 +1,6 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-06T04:02:47Z",
+ "actualizado": "2026-12-06T19:22:58Z",
  "temas": {
   "todas": [
    {
