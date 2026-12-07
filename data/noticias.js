@@ -1,8 +1,16 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-06T19:22:58Z",
+ "actualizado": "2026-12-07T04:22:29Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
+    "fecha": "2026-12-06",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542234",
+    "resumen": "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millones carecen de…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU",
     "fecha": "2026-12-05",
@@ -153,14 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542230",
     "resumen": "El deterioro de la naturaleza y la ruptura de los vínculos entre las personas amenazan las posibilidades de desarrollo de la humanidad. En un mundo cada vez más polarizado, desigual y afectado por el cambio climático, un nuevo informe de la ONU propone…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/19-08-2026-Beira-Cyclone-Moz.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Líbano, desarrollo humano, dietas saludables, Haití… Las noticias del martes",
-    "fecha": "2026-12-01",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542229",
-    "resumen": "Líbano: ONU Derechos Humanos encuentra indicios de crímenes de guerra y de lesa humanidad por parte de Israel. El progreso mundial del desarrollo humano se frena a mínimos históricos. La FAO pide cambios en las políticas agrícolas para garantizar una…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/02-06-2026-UNHCR-Lebanon-03.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
