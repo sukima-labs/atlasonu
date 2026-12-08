@@ -1,8 +1,53 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-07T04:22:29Z",
-"total": 158,
+"actualizado": "2026-12-08T00:37:12Z",
+"total": 163,
 "notas": [
+{
+"titulo": "La Asamblea General reafirma su apoyo a la «insustituible» agencia para los refugiados palestinos UNRWA",
+"fecha": "2026-12-07",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542261",
+"resumen": "El órgano más democrático de la ONU prorroga el mandato de la agencia por 148 votos a favor frente a los 11 en contra, entre ellos los de Israel, la potencia ocupante, EE. UU. y Argentina. La resolución, que exige a Israel levantar las restricciones a la…",
+"visto": "2026-12-08",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El océano cubre el 70% del planeta, pero los países destinan menos del 1% de su inversión científica a estudiarlo",
+"fecha": "2026-12-07",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542259",
+"resumen": "El océano regula el clima, proporciona alimentos y sostiene una economía que sería la quinta más grande del mundo si fuera un país. Sin embargo, la inversión en estudiarlo es insuficiente y los recursos científicos se concentran en unas pocas naciones. Un…",
+"visto": "2026-12-08",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "La ONU pide 37.000 millones de dólares para responder a las crisis humanitarias en 2027",
+"fecha": "2026-12-07",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542258",
+"resumen": "Los conflictos, los desastres naturales y los brotes de enfermedades siguen aumentando las necesidades humanitarias en el mundo. La ONU y sus socios esperan asistir a 148 millones de personas en 41 países el próximo año, 13 millones más que en 2026. El…",
+"visto": "2026-12-08",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Myanmar, patrimonio de América Latina, Ecuador, Perú… Las noticias del lunes",
+"fecha": "2026-12-07",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542257",
+"resumen": "El Alto Comisionado pide que Myanmar cumpla el fallo que reconoce el genocidio contra los rohinyás. América Latina recupera más de 37.000 bienes culturales en nueve años. Ecuador presidirá el Consejo de Derechos Humanos de la ONU en 2027. Perú: Expertos…",
+"visto": "2026-12-08",
+"derechos": true,
+"americas": false
+},
+{
+"titulo": "América Latina, en busca de su patrimonio perdido",
+"fecha": "2026-12-07",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542256",
+"resumen": "América Latina y el Caribe ha recuperado más de 37.000 bienes culturales entre 2015 y 2023, y con ellos, parte de su historia e identidad. Según un informe pionero de la UNESCO, México y Perú concentran dos tercios de las piezas recuperadas. Sin embargo,…",
+"visto": "2026-12-08",
+"derechos": false,
+"americas": true
+},
 {
 "titulo": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
 "fecha": "2026-12-06",

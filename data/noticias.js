@@ -1,8 +1,48 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-07T04:22:29Z",
+ "actualizado": "2026-12-08T00:37:12Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "La Asamblea General reafirma su apoyo a la «insustituible» agencia para los refugiados palestinos UNRWA",
+    "fecha": "2026-12-07",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542261",
+    "resumen": "El órgano más democrático de la ONU prorroga el mandato de la agencia por 148 votos a favor frente a los 11 en contra, entre ellos los de Israel, la potencia ocupante, EE. UU. y Argentina. La resolución, que exige a Israel levantar las restricciones a la…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-08-2025-UNRWA-Gaza-05.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El océano cubre el 70% del planeta, pero los países destinan menos del 1% de su inversión científica a estudiarlo",
+    "fecha": "2026-12-07",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542259",
+    "resumen": "El océano regula el clima, proporciona alimentos y sostiene una economía que sería la quinta más grande del mundo si fuera un país. Sin embargo, la inversión en estudiarlo es insuficiente y los recursos científicos se concentran en unas pocas naciones. Un…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-05-2026-Ocean-Image-Bank-Philippines.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Myanmar, patrimonio de América Latina, Ecuador, Perú… Las noticias del lunes",
+    "fecha": "2026-12-07",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542257",
+    "resumen": "El Alto Comisionado pide que Myanmar cumpla el fallo que reconoce el genocidio contra los rohinyás. América Latina recupera más de 37.000 bienes culturales en nueve años. Ecuador presidirá el Consejo de Derechos Humanos de la ONU en 2027. Perú: Expertos…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_PGA_Rohingya_visit-03.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "La ONU pide 37.000 millones de dólares para responder a las crisis humanitarias en 2027",
+    "fecha": "2026-12-07",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542258",
+    "resumen": "Los conflictos, los desastres naturales y los brotes de enfermedades siguen aumentando las necesidades humanitarias en el mundo. La ONU y sus socios esperan asistir a 148 millones de personas en 41 países el próximo año, 13 millones más que en 2026. El…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/20-08-2026-WFP-Gaza-nutrition-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "América Latina, en busca de su patrimonio perdido",
+    "fecha": "2026-12-07",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542256",
+    "resumen": "América Latina y el Caribe ha recuperado más de 37.000 bienes culturales entre 2015 y 2023, y con ellos, parte de su historia e identidad. Según un informe pionero de la UNESCO, México y Perú concentran dos tercios de las piezas recuperadas. Sin embargo,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_Adobe_Colombia.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
     "fecha": "2026-12-06",
@@ -122,49 +162,16 @@ window.NOTICIAS={
     "resumen": "Millones de personas en Sudán, Sudán del Sur y Somalia están al borde de una catástrofe alimentaria. Los conflictos armados, los fenómenos climáticos extremos y el encarecimiento de los alimentos agravan una crisis que amenaza con convertirse en hambruna,…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "El lago Baikal, reflejo del convulso estado del clima",
-    "fecha": "2026-12-02",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542236",
-    "resumen": "Una exposición en la ONU con exposición conmemora los 30 años desde la inscripción del Baikal, un lago con 25 millones de años, en la Lista del Patrimonio Mundial y su importancia a la hora de investigar las condiciones climáticas del planeta.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Una nueva tragedia marítima en África Occidental deja más de 100 muertos",
-    "fecha": "2026-12-02",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542235",
-    "resumen": "Una patera que partió de Senegal rumbo a Canarias se quedó sin agua y comida a los seis días de zarpar. En noviembre llegaron a las islas más de 15.000 migrantes, seis veces más que en septiembre, y este año ya hay 870 desaparecidos o fallecidos en la ruta.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-mauritania-IOM.jpeg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El número de desplazados en Haití alcanza un triste récord de un millón y medio de desplazados en Haití",
-    "fecha": "2026-12-01",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542233",
-    "resumen": "A pesar de ello, muchos haitianos todavía ven su futuro en sus propias comunidades. Por eso debemos invertir no solo en asistencia humanitaria, sino en estabilización, recuperación comunitaria y soluciones a más largo plazo.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
-    "fecha": "2026-12-01",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542232",
-    "resumen": "Un nuevo informe de Derechos Humanos de la ONU señala que existen motivos razonables para creer que Israel cometió crímenes de guerra y que algunas de sus acciones podrían constituir crímenes de lesa humanidad en el Líbano. La investigación también documenta…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/18-08-2026-Gaza-Tyre-UNHCR-01.jpg/image560x340cropped.jpg",
-    "destacada": true
-   },
-   {
-    "titulo": "El desarrollo humano se estanca y el mundo revierte tres décadas de avances",
-    "fecha": "2026-12-01",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542230",
-    "resumen": "El deterioro de la naturaleza y la ruptura de los vínculos entre las personas amenazan las posibilidades de desarrollo de la humanidad. En un mundo cada vez más polarizado, desigual y afectado por el cambio climático, un nuevo informe de la ONU propone…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/19-08-2026-Beira-Cyclone-Moz.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
+   {
+    "titulo": "Myanmar, patrimonio de América Latina, Ecuador, Perú… Las noticias del lunes",
+    "fecha": "2026-12-07",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542257",
+    "resumen": "El Alto Comisionado pide que Myanmar cumpla el fallo que reconoce el genocidio contra los rohinyás. América Latina recupera más de 37.000 bienes culturales en nueve años. Ecuador presidirá el Consejo de Derechos Humanos de la ONU en 2027. Perú: Expertos…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_PGA_Rohingya_visit-03.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "El Líbano: El Alto Comisionado pide a Israel rendir cuentas por crímenes de guerra y posibles crímenes de lesa humanidad",
     "fecha": "2026-12-01",
@@ -297,16 +304,16 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542032",
     "resumen": "Las sanciones amenazan el derecho internacional y a las víctimas que acuden a la institución, según los expertos, mientras el titular de la ONU pide respeto. La Corte reitera que continuará ejerciendo su mandato \"con independencia e imparcialidad” y “no se…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/21-11-2024_ICC_Hague1.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Premio Nobel de la Paz: Navi Pillay, más 50 años de lucha por los derechos humanos",
-    "fecha": "2026-10-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542031",
-    "resumen": "Desde abajo y desde arriba, desde fuera y desde dentro de la ONU, como simple abogada y como Alta Comisionada de la ONU para los Derechos Humanos, Navi Pillay ha luchado contra el apartheid en Sudáfrica, juzgado el genocidio de Rwanda y probado el genocidio…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/30-10-2024_UN_News_PressConf_Navi.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
+   {
+    "titulo": "América Latina, en busca de su patrimonio perdido",
+    "fecha": "2026-12-07",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542256",
+    "resumen": "América Latina y el Caribe ha recuperado más de 37.000 bienes culturales entre 2015 y 2023, y con ellos, parte de su historia e identidad. Según un informe pionero de la UNESCO, México y Perú concentran dos tercios de las piezas recuperadas. Sin embargo,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_Adobe_Colombia.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
     "fecha": "2026-12-04",
@@ -439,13 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542081",
     "resumen": "En medio de la intensificación de las operaciones de seguridad, los grupos armados están extendiendo sus ataques a las zonas rurales. La ONU alerta de la persistencia de la violencia, que pone en peligro la celebración de unas elecciones destinadas a poner…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/17-06-2026-WFP-Haiti-02.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "El laboratorio de Nueva York que rescata sonidos e imágenes antes de que sea demasiado tarde",
-    "fecha": "2026-10-18",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542055",
-    "resumen": "Un ingeniero audiovisual y sus compañeros de la Biblioteca Pública de la ciudad trabajan contrarreloj para preservar el contenido de películas y discos que guardan más de un siglo de sonidos e imágenes en movimiento. Los soportes se deterioran, mientras…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/13-10-2026_Media%20Preservation%204.jpg/image560x340cropped.jpg"
    }
   ]
  }
