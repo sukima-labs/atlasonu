@@ -1,8 +1,40 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-08T08:18:52Z",
+ "actualizado": "2026-12-08T22:30:27Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
+    "fecha": "2026-12-08",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542264",
+    "resumen": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
+    "fecha": "2026-12-08",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542266",
+    "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Tratan a pacientes de ébola bajo fuego de las armas en la República Democrática del Congo",
+    "fecha": "2026-12-08",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542265",
+    "resumen": "La doctora Catherine Smallwood, de la OMS, resume desde Beni el peor brote de ébola de la historia del Congo, con casi 13 000 casos y más de 6000 muertes desde mayo. La respuesta: 3600 recuperados, 30 000 contactos vigilados a diario. Pero esa respuesta se…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026_UNICEF_DRC_Ebola_Children.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El mundo sigue lejos de garantizar el acceso universal al agua potable",
+    "fecha": "2026-12-08",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542263",
+    "resumen": "Con 2100 millones de personas sin acceso a agua potable segura y 3400 millones sin servicios adecuados de saneamiento, la Conferencia de las Naciones Unidas sobre el Agua arrancó este martes en Abu Dabi con un llamamiento a acelerar las inversiones y la…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UN-Abu-Dhabi-UAE-water-04.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "La Asamblea General reafirma su apoyo a la «insustituible» agencia para los refugiados palestinos UNRWA",
     "fecha": "2026-12-07",
@@ -129,38 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542243",
     "resumen": "Pese a los recortes de la ayuda humanitaria de Estados Unidos y otros países, la ONU asegura que no dará la espalda a las personas que ya enfrentan enormes barreras para obtener la ayuda y la protección que necesitan.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/06-11-2026-EducAid-Gaza-01.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027",
-    "fecha": "2026-12-03",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542241",
-    "resumen": "El mundo acaba de registrar diez días consecutivos con temperaturas medias superiores en más de 2°C a los niveles preindustriales. La excepcionalidad de el Niño “va a hacer daño”, aseguran los científicos. América Latina y el Caribe ya sufre sequías,…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Yemen: la escalada de los combates aboca al país a una catástrofe humanitaria",
-    "fecha": "2026-12-02",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542240",
-    "resumen": "La reanudación de los enfrentamientos entre los hutíes y las fuerzas gubernamentales ha puesto fin a cuatro años de relativa calma en Yemen. Desde agosto, más de 380.000 personas se han visto obligadas a abandonar sus hogares, mientras más de 18 millones…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-UNOCHA-Yemen-01.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Tragedia en el Atlántico, hambruna en África, Cisjordania, conservación marina… Las noticias del miércoles",
-    "fecha": "2026-12-02",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542237",
-    "resumen": "Una nueva tragedia en África Occidental deja más de 100 muertos. Guterres: nuevo riesgo de hambruna en el Cuerno de África. La ONU condena los ataques contra iglesias en Cisjordania. La mexicana Cristina Mittermeier, galardonada por sus fotografías marinas.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/21-07-2026-Wikipedia-Mauritania.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Riesgo de una nueva hambruna en el Cuerno de África",
-    "fecha": "2026-12-02",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542238",
-    "resumen": "Millones de personas en Sudán, Sudán del Sur y Somalia están al borde de una catástrofe alimentaria. Los conflictos armados, los fenómenos climáticos extremos y el encarecimiento de los alimentos agravan una crisis que amenaza con convertirse en hambruna,…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
