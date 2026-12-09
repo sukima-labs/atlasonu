@@ -1,5 +1,29 @@
 [
  {
+  "inicio": "2026-12-09T07:41:44+00:00",
+  "fin": "2026-12-09T07:47:59+00:00",
+  "duracion_s": 375,
+  "quien": "GitHub Actions",
+  "revisado": [
+   "Índice de mandatos de OHCHR",
+   "Biblioteca Digital de la ONU (símbolos)",
+   "Colección de Tratados (ratificaciones)",
+   "Visitas y comunicaciones de OHCHR (países y regiones)",
+   "Textos literales de tratados",
+   "Documentos oficiales por país"
+  ],
+  "documentos_marco": "conservado",
+  "noticias": "ok",
+  "resultado": "sin cambios",
+  "contadores": {
+   "mandatos": 57,
+   "actos": 424,
+   "localizados": 405,
+   "paises": 196,
+   "mecanismos": 33
+  }
+ },
+ {
   "inicio": "2026-12-08T22:24:23+00:00",
   "fin": "2026-12-08T22:30:28+00:00",
   "duracion_s": 365,

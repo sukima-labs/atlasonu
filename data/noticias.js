@@ -1,6 +1,6 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-08T22:30:27Z",
+ "actualizado": "2026-12-09T07:47:58Z",
  "temas": {
   "todas": [
    {
@@ -9,7 +9,7 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542264",
     "resumen": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
-    "destacada": false
+    "destacada": true
    },
    {
     "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
@@ -166,6 +166,13 @@ window.NOTICIAS={
   ],
   "derechos": [
    {
+    "titulo": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
+    "fecha": "2026-12-08",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542264",
+    "resumen": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg"
+   },
+   {
     "titulo": "Myanmar, patrimonio de América Latina, Ecuador, Perú… Las noticias del lunes",
     "fecha": "2026-12-07",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542257",
@@ -297,16 +304,16 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542038",
     "resumen": "De más de 520 mujeres que denunciaron delitos sexuales en un período de doce años, solo un 3% de los casos dio lugar a una condena, revela la periodista mexicana Zorayda Gallegos, ganadora del Premio Breach/Valdez de Periodismo y Derechos Humanos 2026.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-26_UN_Human-Rights_Zorayda_Gallegos.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "La Corte Penal Internacional rechaza categóricamente las sanciones de E.E. U.U. y la ONU las condena",
-    "fecha": "2026-10-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542032",
-    "resumen": "Las sanciones amenazan el derecho internacional y a las víctimas que acuden a la institución, según los expertos, mientras el titular de la ONU pide respeto. La Corte reitera que continuará ejerciendo su mandato \"con independencia e imparcialidad” y “no se…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/21-11-2024_ICC_Hague1.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
+   {
+    "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
+    "fecha": "2026-12-08",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542266",
+    "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "América Latina, en busca de su patrimonio perdido",
     "fecha": "2026-12-07",
@@ -439,13 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542093",
     "resumen": "Además, la menor creación de empleo limita los ingresos y el consumo, y dificulta reducir la informalidad. advierte el organismo, que ve un panorama desigual: América del Sur crecerá un 2,1 % y el Caribe un 7,4 %, pero sin Guyana se quedaría en un 1,2 %.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/02-12-25-Unsplash-cell-phone.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Haití: la violencia se extiende al campo mientras se aplazan las elecciones",
-    "fecha": "2026-10-19",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542081",
-    "resumen": "En medio de la intensificación de las operaciones de seguridad, los grupos armados están extendiendo sus ataques a las zonas rurales. La ONU alerta de la persistencia de la violencia, que pone en peligro la celebración de unas elecciones destinadas a poner…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/17-06-2026-WFP-Haiti-02.jpg/image560x340cropped.jpg"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-08T22:30:27Z",
+"actualizado": "2026-12-09T07:47:58Z",
 "total": 167,
 "notas": [
 {
@@ -10,7 +10,7 @@
 "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
 "visto": "2026-12-08",
 "derechos": false,
-"americas": false
+"americas": true
 },
 {
 "titulo": "Tratan a pacientes de ébola bajo fuego de las armas en la República Democrática del Congo",
@@ -27,7 +27,7 @@
 "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542264",
 "resumen": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de…",
 "visto": "2026-12-08",
-"derechos": false,
+"derechos": true,
 "americas": false
 },
 {
