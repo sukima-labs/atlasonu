@@ -1,8 +1,17 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-10T01:36:03Z",
-"total": 171,
+"actualizado": "2026-12-10T11:24:15Z",
+"total": 174,
 "notas": [
+{
+"titulo": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
+"fecha": "2026-12-09",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542276",
+"resumen": "En las cuatro provincias de la República Democrática del Congo afectadas por el ébola donde no hay violencia se ha conseguido detener la transmisión del virus. En las otras cuatro, la epidemia continúa. Ante el riesgo de que la enfermedad se propague a otros…",
+"visto": "2026-12-10",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
 "fecha": "2026-12-09",
@@ -11,6 +20,24 @@
 "visto": "2026-12-10",
 "derechos": false,
 "americas": true
+},
+{
+"titulo": "Los “Zapatos Rojos” de Chauvet representan la ausencia que deja el feminicidio, pero también el amor y la esperanza",
+"fecha": "2026-12-09",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542273",
+"resumen": "Nathalie Minard",
+"visto": "2026-12-10",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Derechos humanos, dengue y chikunguña, marineros, El Salvador… Las noticias del miércoles",
+"fecha": "2026-12-09",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542271",
+"resumen": "Türk alerta del retroceso en la protección de los derechos humanos. El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas. La ONU exige proteger a los marineros de los ataques en zonas de guerra. El Salvador: Expertos alertan de…",
+"visto": "2026-12-10",
+"derechos": false,
+"americas": false
 },
 {
 "titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",

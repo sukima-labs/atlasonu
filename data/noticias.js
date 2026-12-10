@@ -1,8 +1,40 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-10T01:36:03Z",
+ "actualizado": "2026-12-10T11:24:15Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542276",
+    "resumen": "En las cuatro provincias de la República Democrática del Congo afectadas por el ébola donde no hay violencia se ha conseguido detener la transmisión del virus. En las otras cuatro, la epidemia continúa. Ante el riesgo de que la enfermedad se propague a otros…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Derechos humanos, dengue y chikunguña, marineros, El Salvador… Las noticias del miércoles",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542271",
+    "resumen": "Türk alerta del retroceso en la protección de los derechos humanos. El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas. La ONU exige proteger a los marineros de los ataques en zonas de guerra. El Salvador: Expertos alertan de…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/01-09-2026-UNICEF-Cambodia-SEA-04.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542274",
+    "resumen": "Las sequías y las inundaciones asociadas a El Niño pueden favorecer la proliferación de mosquitos. La agencia de salud de la ONU en la región insta a los países a reforzar las medidas de prevención ante el repunte del dengue en la región andina y la…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-07-2024-NIAID-mosquito-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Los “Zapatos Rojos” de Chauvet representan la ausencia que deja el feminicidio, pero también el amor y la esperanza",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542273",
+    "resumen": "Nathalie Minard",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_Women_Mexico_Feminicidios.png/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
     "fecha": "2026-12-09",
@@ -129,38 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542251",
     "resumen": "El 86 % de los casos se concentra en América Latina y el Caribe, donde uno de cada cinco embarazos carece de los servicios para prevenir la transmisión congénita: 61000 bebés infectados en 2025, nueve veces el umbral de eliminación. La enfermedad es…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/15-11-2021_UNICEF_HIV-syphilis-test.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Meningitis en Gaza, Honduras, cannabis, precios de los alimentos… Las noticias del viernes",
-    "fecha": "2026-12-04",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542249",
-    "resumen": "La meningitis se multiplica por cuatro en Gaza y afecta sobre todo a bebés. Orlando Bloom alerta sobre la violencia que amenaza a la infancia en Honduras. La OMS clasifica el cannabis fumado como “probablemente cancerígeno” para los seres humanos. Los…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_02.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
-    "fecha": "2026-12-04",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542248",
-    "resumen": "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Nacido entre las inundaciones de Gaza: la ONU pide eliminar las barreras a la ayuda",
-    "fecha": "2026-12-04",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542247",
-    "resumen": "Más de 150.000 tiendas de campaña esperan entrar en Gaza para socorrer a una población, que tras tres años de guerra y un acuerdo de alto el fuego, sigue sufriendo no solo los bombardeos de Israel, sino también las inclemencias del tiempo, debido a que las…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El reciclaje de baterías: una oportunidad de 32.000 millones de dólares para proteger el planeta",
-    "fecha": "2026-12-03",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542246",
-    "resumen": "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que contienen estos…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/12-06-2026-Adobe-lithium.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
