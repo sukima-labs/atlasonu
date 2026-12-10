@@ -1,8 +1,44 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-09T07:47:58Z",
-"total": 167,
+"actualizado": "2026-12-10T01:36:03Z",
+"total": 171,
 "notas": [
+{
+"titulo": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
+"fecha": "2026-12-09",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542274",
+"resumen": "Las sequías y las inundaciones asociadas a El Niño pueden favorecer la proliferación de mosquitos. La agencia de salud de la ONU en la región insta a los países a reforzar las medidas de prevención ante el repunte del dengue en la región andina y la…",
+"visto": "2026-12-10",
+"derechos": false,
+"americas": true
+},
+{
+"titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
+"fecha": "2026-12-09",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542270",
+"resumen": "Expertos de las Naciones Unidas alertan sobre la vulneración de las garantías judiciales en los procesos colectivos contra presuntos miembros de pandillas en El Salvador. Advierten que nadie debería ser condenado únicamente por sus tatuajes, el lugar donde…",
+"visto": "2026-12-10",
+"derechos": true,
+"americas": true
+},
+{
+"titulo": "«Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua",
+"fecha": "2026-12-09",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542269",
+"resumen": "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
+"visto": "2026-12-10",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
+"fecha": "2026-12-09",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542262",
+"resumen": "En Tabasco, México, la UNESCO trabaja con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+"visto": "2026-12-10",
+"derechos": false,
+"americas": true
+},
 {
 "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
 "fecha": "2026-12-08",

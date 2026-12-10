@@ -1,8 +1,40 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-09T07:47:58Z",
+ "actualizado": "2026-12-10T01:36:03Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542270",
+    "resumen": "Expertos de las Naciones Unidas alertan sobre la vulneración de las garantías judiciales en los procesos colectivos contra presuntos miembros de pandillas en El Salvador. Advierten que nadie debería ser condenado únicamente por sus tatuajes, el lugar donde…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/10-01-2020_UNHCR_El-Salvador.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "«Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542269",
+    "resumen": "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026-UN-Matt-Damon.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542262",
+    "resumen": "En Tabasco, México, la UNESCO trabaja con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542266",
+    "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
     "fecha": "2026-12-08",
@@ -10,14 +42,6 @@ window.NOTICIAS={
     "resumen": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
     "destacada": true
-   },
-   {
-    "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
-    "fecha": "2026-12-08",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542266",
-    "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
-    "destacada": false
    },
    {
     "titulo": "Tratan a pacientes de ébola bajo fuego de las armas en la República Democrática del Congo",
@@ -138,33 +162,16 @@ window.NOTICIAS={
     "resumen": "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que contienen estos…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/12-06-2026-Adobe-lithium.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Del mar Negro al estrecho de Ormuz, los marinos civiles pagan el precio de las guerras",
-    "fecha": "2026-12-03",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542245",
-    "resumen": "Miles de marinos han quedado atrapados por los conflictos armados en 2026, mientras que el aumento de los ataques contra buques mercantes desordena el comercio mundial. Varios funcionarios piden ante el Consejo de Seguridad reforzar la protección de estos…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/09-08-2021_US-Navy_Somalia_piracy.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
-    "fecha": "2026-12-03",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542242",
-    "resumen": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones en Ucrania. El 43% de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-07-2025-UNDP-Peru-agrobiodiversity-06.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Un nuevo plan coloca a las personas con discapacidad en el corazón de la respuesta humanitaria",
-    "fecha": "2026-12-03",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542243",
-    "resumen": "Pese a los recortes de la ayuda humanitaria de Estados Unidos y otros países, la ONU asegura que no dará la espalda a las personas que ya enfrentan enormes barreras para obtener la ayuda y la protección que necesitan.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/06-11-2026-EducAid-Gaza-01.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
+   {
+    "titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542270",
+    "resumen": "Expertos de las Naciones Unidas alertan sobre la vulneración de las garantías judiciales en los procesos colectivos contra presuntos miembros de pandillas en El Salvador. Advierten que nadie debería ser condenado únicamente por sus tatuajes, el lugar donde…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/10-01-2020_UNHCR_El-Salvador.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
     "fecha": "2026-12-08",
@@ -297,19 +304,33 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542042",
     "resumen": "Más de la mitad son niños y el 83 % vive en zonas rurales, mientras el crecimiento demográfico supera los avances en 95 países. América Latina suma 33 millones de pobres, con 6,1 millones en pobreza severa. Aun así, muchos países, como México y Perú, han…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-10-2025-UNICEF-Haiti_file.JPG/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Violencia sexual en el Ejército mexicano: solo un 3% acaba en una condena",
-    "fecha": "2026-10-12",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542038",
-    "resumen": "De más de 520 mujeres que denunciaron delitos sexuales en un período de doce años, solo un 3% de los casos dio lugar a una condena, revela la periodista mexicana Zorayda Gallegos, ganadora del Premio Breach/Valdez de Periodismo y Derechos Humanos 2026.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-26_UN_Human-Rights_Zorayda_Gallegos.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
    {
+    "titulo": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542274",
+    "resumen": "Las sequías y las inundaciones asociadas a El Niño pueden favorecer la proliferación de mosquitos. La agencia de salud de la ONU en la región insta a los países a reforzar las medidas de prevención ante el repunte del dengue en la región andina y la…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-07-2024-NIAID-mosquito-01.jpg/image560x340cropped.jpg"
+   },
+   {
+    "titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542270",
+    "resumen": "Expertos de las Naciones Unidas alertan sobre la vulneración de las garantías judiciales en los procesos colectivos contra presuntos miembros de pandillas en El Salvador. Advierten que nadie debería ser condenado únicamente por sus tatuajes, el lugar donde…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/10-01-2020_UNHCR_El-Salvador.jpg/image560x340cropped.jpg"
+   },
+   {
+    "titulo": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
+    "fecha": "2026-12-09",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542262",
+    "resumen": "En Tabasco, México, la UNESCO trabaja con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg"
+   },
+   {
     "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542266",
     "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg"
@@ -425,27 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542119",
     "resumen": "Para 2050, 306 millones de personas en las Américas tendrán 60 años o más, pero solo 15 de los 35 Estados cuentan con un sistema formal y públicamente financiado de cuidados de larga duración, pese a que el 88 % de los países ha incluido el tema en su…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/15-12-2025-UNHCR-Poland-Ukraine.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "El embargo de Estados Unidos a Cuba vuelve a la ONU (que ya lo ha rechazado 33 veces)",
-    "fecha": "2026-10-27",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542112",
-    "resumen": "Un debate cargado de alta tensión diplomática se abrió este martes para dirimir una vez más la cuestión del bloqueo económico que el país norteamericano impuso a Cuba en 1960. Mañana miércoles, 28 de octubre, se celebrará la votación.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-10-2015-Unsplash-Havana-Cuba-01.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Construyendo Futuros: el reto de llevar la educación a las fronteras de Venezuela",
-    "fecha": "2026-10-24",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542101",
-    "resumen": "La ONG, nacida del sueño de una adolescente de 17 años, cuenta hoy con más de 150 profesionales y ha impactado a más de 450.000 personas en el país. Su directora general, Jennifer Belisario, explica en una entrevista los retos de operar en zonas remotas, la…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/23-10-2026_OCHA_Venezuela_NGO_1.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "La CEPAL rebaja al 2,0 % el crecimiento de América Latina en 2026 por las tensiones geopolíticas",
-    "fecha": "2026-10-22",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542093",
-    "resumen": "Además, la menor creación de empleo limita los ingresos y el consumo, y dificulta reducir la informalidad. advierte el organismo, que ve un panorama desigual: América del Sur crecerá un 2,1 % y el Caribe un 7,4 %, pero sin Guyana se quedaría en un 1,2 %.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/02-12-25-Unsplash-cell-phone.jpg/image560x340cropped.jpg"
    }
   ]
  }
