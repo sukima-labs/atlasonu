@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-11T04:31:17Z",
+ "actualizado": "2026-12-11T12:08:25Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
+    "fecha": "2026-12-10",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542283",
+    "resumen": "La periodista colombiana Jineth Bedoya urge a la sociedad a respetar a las mujeres que deciden alzar la voz.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_2.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "Seguridad alimentaria, opio, explotación reproductiva, derechos humanos… Las noticias del jueves",
+    "fecha": "2026-12-10",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542279",
+    "resumen": "Ocho riesgos marcarán el futuro de la seguridad alimentaria. Myanmar registra la mayor superficie de cultivo de opio en 23 años. Nepal: una experta denuncia la explotación reproductiva de tres menores. El derecho internacional sufre \"el mayor ataque hasta…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/04-05-2026-Unsplash-plastic.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "La Conferencia sobre el agua logra compromisos por valor de 53.000 millones",
     "fecha": "2026-12-10",
@@ -145,22 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542258",
     "resumen": "Los conflictos, los desastres naturales y los brotes de enfermedades siguen aumentando las necesidades humanitarias en el mundo. La ONU y sus socios esperan asistir a 148 millones de personas en 41 países el próximo año, 13 millones más que en 2026. El…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/20-08-2026-WFP-Gaza-nutrition-01.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "América Latina, en busca de su patrimonio perdido",
-    "fecha": "2026-12-07",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542256",
-    "resumen": "América Latina y el Caribe ha recuperado más de 37.000 bienes culturales entre 2015 y 2023, y con ellos, parte de su historia e identidad. Según un informe pionero de la UNESCO, México y Perú concentran dos tercios de las piezas recuperadas. Sin embargo,…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_Adobe_Colombia.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
-    "fecha": "2026-12-06",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542234",
-    "resumen": "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millones carecen de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],

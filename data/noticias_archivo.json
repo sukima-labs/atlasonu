@@ -1,7 +1,7 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-11T04:31:17Z",
-"total": 178,
+"actualizado": "2026-12-11T12:08:25Z",
+"total": 179,
 "notas": [
 {
 "titulo": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
@@ -28,6 +28,15 @@
 "resumen": "Alrededor de la mitad de las mujeres entrevistadas por ONU Mujeres en Afganistán sale de casa como máximo dos veces al mes y casi tres de cada cuatro se sienten inseguras de hacerlo solas. Las restricciones de los talibanes no solo les impiden estudiar,…",
 "visto": "2026-12-11",
 "derechos": true,
+"americas": false
+},
+{
+"titulo": "Seguridad alimentaria, opio, explotación reproductiva, derechos humanos… Las noticias del jueves",
+"fecha": "2026-12-10",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542279",
+"resumen": "Ocho riesgos marcarán el futuro de la seguridad alimentaria. Myanmar registra la mayor superficie de cultivo de opio en 23 años. Nepal: una experta denuncia la explotación reproductiva de tres menores. El derecho internacional sufre \"el mayor ataque hasta…",
+"visto": "2026-12-11",
+"derechos": false,
 "americas": false
 },
 {
