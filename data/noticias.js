@@ -1,8 +1,32 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-10T11:24:15Z",
+ "actualizado": "2026-12-11T04:31:17Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "La Conferencia sobre el agua logra compromisos por valor de 53.000 millones",
+    "fecha": "2026-12-10",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542281",
+    "resumen": "La reunión con el objetivo de facilitar el acceso universal al líquido elemento y que cierra hoy sus puertas, logra consigue además la creación de nuevas colaboraciones e importantes nuevas iniciativas.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2015/08/22442/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "En Afganistán, las mujeres son relegadas al encierro tras cinco años de régimen talibán",
+    "fecha": "2026-12-10",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542280",
+    "resumen": "Alrededor de la mitad de las mujeres entrevistadas por ONU Mujeres en Afganistán sale de casa como máximo dos veces al mes y casi tres de cada cuatro se sienten inseguras de hacerlo solas. Las restricciones de los talibanes no solo les impiden estudiar,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "Myanmar: la pobreza fuerza a las familias a cultivar opio",
+    "fecha": "2026-12-10",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542277",
+    "resumen": "Para muchas familias en las remotas regiones montañosas, el cultivo del opio es menos para ganar dinero que para tener algo que comer.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/03-12-2025-UNODC-Myanmar-opium-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
     "fecha": "2026-12-09",
@@ -55,7 +79,7 @@ window.NOTICIAS={
     "titulo": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
     "fecha": "2026-12-09",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542262",
-    "resumen": "En Tabasco, México, la UNESCO trabaja con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+    "resumen": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
     "destacada": false
    },
@@ -138,33 +162,23 @@ window.NOTICIAS={
     "resumen": "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millones carecen de…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU",
-    "fecha": "2026-12-05",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542255",
-    "resumen": "Las divisiones entre las grandes potencias han paralizado al Consejo de Seguridad y dificultan la elección del próximo Secretario General de la ONU, advierte António Guterres. A pocas semanas de concluir su mandato, el titular de las Naciones Unidas insiste…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "¡Cuidado! Su chocolate puede llevar un metal venenoso: el cadmio",
-    "fecha": "2026-12-04",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542253",
-    "resumen": "La próxima tableta que coma puede llevar una pizca de veneno: el árbol del cacao absorbe del suelo el cadmio, un metal pesado tóxico, y lo acumula en sus granos. Con solo el 34 % de los suelos de América Latina en un estado saludable, la ONU advierte que…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-04-2022-haiti-cacao.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La sífilis no frena en las Américas: 3,6 millones de nuevas infecciones en 2025, un 21 % más que en 2022",
-    "fecha": "2026-12-04",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542251",
-    "resumen": "El 86 % de los casos se concentra en América Latina y el Caribe, donde uno de cada cinco embarazos carece de los servicios para prevenir la transmisión congénita: 61000 bebés infectados en 2025, nueve veces el umbral de eliminación. La enfermedad es…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/15-11-2021_UNICEF_HIV-syphilis-test.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
+   {
+    "titulo": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
+    "fecha": "2026-12-10",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542283",
+    "resumen": "La periodista colombiana Jineth Bedoya urge a la sociedad a respetar a las mujeres que deciden alzar la voz.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_2.jpg/image560x340cropped.jpg"
+   },
+   {
+    "titulo": "En Afganistán, las mujeres son relegadas al encierro tras cinco años de régimen talibán",
+    "fecha": "2026-12-10",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542280",
+    "resumen": "Alrededor de la mitad de las mujeres entrevistadas por ONU Mujeres en Afganistán sale de casa como máximo dos veces al mes y casi tres de cada cuatro se sienten inseguras de hacerlo solas. Las restricciones de los talibanes no solo les impiden estudiar,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
     "fecha": "2026-12-09",
@@ -290,20 +304,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542098",
     "resumen": "ONU Derechos Humanos denuncia que el cierre total de Cisjordania agravará la situación de los palestinos. Sudán: las mujeres siguen sufriendo las consecuencias de la violencia en El Fasher. El brote de ébola en RD Congo supera los 9700 casos. Un comité…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/19-08-2026-UNICEF-West-Bank-01.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "El hambre retrocede en el mundo, pero la hambruna vuelve como arma de guerra",
-    "fecha": "2026-10-16",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542072",
-    "resumen": "El mundo produce suficiente comida para todos, pero el hambre sigue matando. Unos 645 millones de personas sufrieron hambre en 2025. La relatora de la ONU sobre el derecho a la alimentación denuncia \"impunidad\" ante los ataques a infraestructuras…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-01-2026-WFP-Nigeria-01.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Otros 51 millones de personas caen en la pobreza, ya son 1200 millones",
-    "fecha": "2026-10-12",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542042",
-    "resumen": "Más de la mitad son niños y el 83 % vive en zonas rurales, mientras el crecimiento demográfico supera los avances en 95 países. América Latina suma 33 millones de pobres, con 6,1 millones en pobreza severa. Aun así, muchos países, como México y Perú, han…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-10-2025-UNICEF-Haiti_file.JPG/image560x340cropped.jpg"
    }
   ],
   "americas": [
@@ -325,7 +325,7 @@ window.NOTICIAS={
     "titulo": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
     "fecha": "2026-12-09",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542262",
-    "resumen": "En Tabasco, México, la UNESCO trabaja con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+    "resumen": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg"
    },
    {

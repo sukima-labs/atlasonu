@@ -1,8 +1,44 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-10T11:24:15Z",
-"total": 174,
+"actualizado": "2026-12-11T04:31:17Z",
+"total": 178,
 "notas": [
+{
+"titulo": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
+"fecha": "2026-12-10",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542283",
+"resumen": "La periodista colombiana Jineth Bedoya urge a la sociedad a respetar a las mujeres que deciden alzar la voz.",
+"visto": "2026-12-11",
+"derechos": true,
+"americas": false
+},
+{
+"titulo": "La Conferencia sobre el agua logra compromisos por valor de 53.000 millones",
+"fecha": "2026-12-10",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542281",
+"resumen": "La reunión con el objetivo de facilitar el acceso universal al líquido elemento y que cierra hoy sus puertas, logra consigue además la creación de nuevas colaboraciones e importantes nuevas iniciativas.",
+"visto": "2026-12-11",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "En Afganistán, las mujeres son relegadas al encierro tras cinco años de régimen talibán",
+"fecha": "2026-12-10",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542280",
+"resumen": "Alrededor de la mitad de las mujeres entrevistadas por ONU Mujeres en Afganistán sale de casa como máximo dos veces al mes y casi tres de cada cuatro se sienten inseguras de hacerlo solas. Las restricciones de los talibanes no solo les impiden estudiar,…",
+"visto": "2026-12-11",
+"derechos": true,
+"americas": false
+},
+{
+"titulo": "Myanmar: la pobreza fuerza a las familias a cultivar opio",
+"fecha": "2026-12-10",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542277",
+"resumen": "Para muchas familias en las remotas regiones montañosas, el cultivo del opio es menos para ganar dinero que para tener algo que comer.",
+"visto": "2026-12-11",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "La inseguridad es el mayor obstáculo para controlar la epidemia de ébola en la RD Congo",
 "fecha": "2026-12-09",
