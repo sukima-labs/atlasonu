@@ -1,8 +1,40 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-11T12:08:25Z",
+ "actualizado": "2026-12-12T04:18:31Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "\"El mundo puede cambiar\": los niños toman la palabra en el 80º aniversario de UNICEF",
+    "fecha": "2026-12-11",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542291",
+    "resumen": "¿Por qué algunos niños pueden ir a la escuela y otros no? ¿Por qué unos tienen comida de sobra mientras otros pasan hambre? ¿Por qué tienen que sufrir por guerras que no pueden detener? Estas son algunas de las preguntas que la directora ejecutiva de UNICEF,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Desigualdad sanitaria, refugiados sin refugio, Ucrania, derechos humanos… Las noticias del viernes",
+    "fecha": "2026-12-11",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542288",
+    "resumen": "Los países ricos gastan más de 300 veces más en salud que los pobres. Millones de desplazados afrontan el invierno en viviendas precarias. Las víctimas civiles de la guerra en Ucrania aumentan un 63% en un año. Expertos alertan de amenazas para silenciar a…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/20-08-2026-UNICEF-Guinea-Bissau.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Ucrania: El número de víctimas civiles de la guerra aumenta un 60%",
+    "fecha": "2026-12-11",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542287",
+    "resumen": "Las víctimas civiles de la guerra en Ucrania han aumentado un 63% con respecto al año pasado. Ante el incremento de los ataques rusos, la Organización Mundial de la Salud ha comenzado a distribuir más de 1100 kits de emergencia quirúrgica que permitirán…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Los países ricos gastan más de 300 veces más en salud por persona que los países pobres, que tienen que pagar la deuda",
+    "fecha": "2026-12-11",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542285",
+    "resumen": "Mientras los gobiernos de los países de ingresos altos destinan una media de 2814 dólares anuales por habitante a la salud, los de los países más pobres apenas invierten nueve. La creciente brecha en la financiación sanitaria, agravada por el peso de la…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/08-10-2026-Adobe-Stock-pregnancy-hypertension.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
     "fecha": "2026-12-10",
@@ -71,7 +103,7 @@ window.NOTICIAS={
     "titulo": "Los “Zapatos Rojos” de Chauvet representan la ausencia que deja el feminicidio, pero también el amor y la esperanza",
     "fecha": "2026-12-09",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542273",
-    "resumen": "Nathalie Minard",
+    "resumen": "La artista mexicana convirtió el feminicidio de su hermana en el origen de una obra colectiva que, desde el 2009, ha llegado a 27 países a través de más de 600 instalaciones. Mediante zapatos donados y pintados por ciudadanos, “Zapatos Rojos” mantiene viva…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_Women_Mexico_Feminicidios.png/image560x340cropped.jpg",
     "destacada": false
    },
@@ -129,38 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542263",
     "resumen": "Con 2100 millones de personas sin acceso a agua potable segura y 3400 millones sin servicios adecuados de saneamiento, la Conferencia de las Naciones Unidas sobre el Agua arrancó este martes en Abu Dabi con un llamamiento a acelerar las inversiones y la…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UN-Abu-Dhabi-UAE-water-04.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La Asamblea General reafirma su apoyo a la «insustituible» agencia para los refugiados palestinos UNRWA",
-    "fecha": "2026-12-07",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542261",
-    "resumen": "El órgano más democrático de la ONU prorroga el mandato de la agencia por 148 votos a favor frente a los 11 en contra, entre ellos los de Israel, la potencia ocupante, EE. UU. y Argentina. La resolución, que exige a Israel levantar las restricciones a la…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-08-2025-UNRWA-Gaza-05.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El océano cubre el 70% del planeta, pero los países destinan menos del 1% de su inversión científica a estudiarlo",
-    "fecha": "2026-12-07",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542259",
-    "resumen": "El océano regula el clima, proporciona alimentos y sostiene una economía que sería la quinta más grande del mundo si fuera un país. Sin embargo, la inversión en estudiarlo es insuficiente y los recursos científicos se concentran en unas pocas naciones. Un…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-05-2026-Ocean-Image-Bank-Philippines.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Myanmar, patrimonio de América Latina, Ecuador, Perú… Las noticias del lunes",
-    "fecha": "2026-12-07",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542257",
-    "resumen": "El Alto Comisionado pide que Myanmar cumpla el fallo que reconoce el genocidio contra los rohinyás. América Latina recupera más de 37.000 bienes culturales en nueve años. Ecuador presidirá el Consejo de Derechos Humanos de la ONU en 2027. Perú: Expertos…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_PGA_Rohingya_visit-03.jpg/image560x340cropped.jpg",
-    "destacada": true
-   },
-   {
-    "titulo": "La ONU pide 37.000 millones de dólares para responder a las crisis humanitarias en 2027",
-    "fecha": "2026-12-07",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542258",
-    "resumen": "Los conflictos, los desastres naturales y los brotes de enfermedades siguen aumentando las necesidades humanitarias en el mundo. La ONU y sus socios esperan asistir a 148 millones de personas en 41 países el próximo año, 13 millones más que en 2026. El…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/08/20-08-2026-WFP-Gaza-nutrition-01.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
