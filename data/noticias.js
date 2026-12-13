@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-13T03:00:46Z",
+ "actualizado": "2026-12-13T10:05:57Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
+    "fecha": "2026-12-12",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542284",
+    "resumen": "La periodista y defensora indígena ñomndaa lucha con ahínco y empatía para que todas las mujeres puedan ejercer plenamente sus derechos. Una sociedad justa e incluyente es su mayor anhelo.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "Ébola, hantavirus y el \"patógeno X\": quién coordina la respuesta cuando los virus traspasan fronteras",
+    "fecha": "2026-12-12",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542286",
+    "resumen": "Los virus no conocen fronteras, y la respuesta a una amenaza sanitaria tampoco puede detenerse en ellas. En \"Aguas internacionales\", el tercer episodio de Sin la ONU, un pasajero atrapado en cuarentena y una epidemióloga de la OMS cuentan cómo se coordina el…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Graphics%20Library/2026/12/111226-who-hantavirus-archive.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "\"El mundo puede cambiar\": los niños toman la palabra en el 80º aniversario de UNICEF",
     "fecha": "2026-12-11",
@@ -146,25 +162,16 @@ window.NOTICIAS={
     "resumen": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
     "destacada": true
-   },
-   {
-    "titulo": "Tratan a pacientes de ébola bajo fuego de las armas en la República Democrática del Congo",
-    "fecha": "2026-12-08",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542265",
-    "resumen": "La doctora Catherine Smallwood, de la OMS, resume desde Beni el peor brote de ébola de la historia del Congo, con casi 13 000 casos y más de 6000 muertes desde mayo. La respuesta: 3600 recuperados, 30 000 contactos vigilados a diario. Pero esa respuesta se…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026_UNICEF_DRC_Ebola_Children.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El mundo sigue lejos de garantizar el acceso universal al agua potable",
-    "fecha": "2026-12-08",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542263",
-    "resumen": "Con 2100 millones de personas sin acceso a agua potable segura y 3400 millones sin servicios adecuados de saneamiento, la Conferencia de las Naciones Unidas sobre el Agua arrancó este martes en Abu Dabi con un llamamiento a acelerar las inversiones y la…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UN-Abu-Dhabi-UAE-water-04.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
+   {
+    "titulo": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
+    "fecha": "2026-12-12",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542284",
+    "resumen": "La periodista y defensora indígena ñomndaa lucha con ahínco y empatía para que todas las mujeres puedan ejercer plenamente sus derechos. Una sociedad justa e incluyente es su mayor anhelo.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
     "fecha": "2026-12-10",
@@ -297,13 +304,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542104",
     "resumen": "La Comisión de la ONU advierte de que \"el próximo invierno será más difícil de soportar\" debido a los ataques rusos a la energía. La investigación también documenta la imposición de la llamada educación patriótica y el entrenamiento militar a los niños…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-06.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Cisjordania, Sudán, ébola, inteligencia artificial… Las noticias del viernes",
-    "fecha": "2026-10-23",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542098",
-    "resumen": "ONU Derechos Humanos denuncia que el cierre total de Cisjordania agravará la situación de los palestinos. Sudán: las mujeres siguen sufriendo las consecuencias de la violencia en El Fasher. El brote de ébola en RD Congo supera los 9700 casos. Un comité…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/19-08-2026-UNICEF-West-Bank-01.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [

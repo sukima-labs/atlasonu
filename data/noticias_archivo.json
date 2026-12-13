@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-13T03:00:46Z",
-"total": 183,
+"actualizado": "2026-12-13T10:05:57Z",
+"total": 185,
 "notas": [
+{
+"titulo": "Ébola, hantavirus y el \"patógeno X\": quién coordina la respuesta cuando los virus traspasan fronteras",
+"fecha": "2026-12-12",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542286",
+"resumen": "Los virus no conocen fronteras, y la respuesta a una amenaza sanitaria tampoco puede detenerse en ellas. En \"Aguas internacionales\", el tercer episodio de Sin la ONU, un pasajero atrapado en cuarentena y una epidemióloga de la OMS cuentan cómo se coordina el…",
+"visto": "2026-12-13",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
+"fecha": "2026-12-12",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542284",
+"resumen": "La periodista y defensora indígena ñomndaa lucha con ahínco y empatía para que todas las mujeres puedan ejercer plenamente sus derechos. Una sociedad justa e incluyente es su mayor anhelo.",
+"visto": "2026-12-13",
+"derechos": true,
+"americas": false
+},
 {
 "titulo": "\"El mundo puede cambiar\": los niños toman la palabra en el 80º aniversario de UNICEF",
 "fecha": "2026-12-11",
