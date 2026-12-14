@@ -1,8 +1,17 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-14T02:35:01Z",
-"total": 185,
+"actualizado": "2026-12-14T10:51:27Z",
+"total": 186,
 "notas": [
+{
+"titulo": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
+"fecha": "2026-12-13",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542290",
+"resumen": "Una estudiante en una fotografía sexualmente explícita que nunca se tomó. Unos padres que reciben un video del secuestro de su hija que nunca ocurrió. Un ministro de Relaciones Exteriores que parece pronunciar palabras que jamás dijo. Bienvenidos al mundo de…",
+"visto": "2026-12-14",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Ébola, hantavirus y el \"patógeno X\": quién coordina la respuesta cuando los virus traspasan fronteras",
 "fecha": "2026-12-12",

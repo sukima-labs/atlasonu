@@ -1,8 +1,16 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-14T02:35:01Z",
+ "actualizado": "2026-12-14T10:51:27Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
+    "fecha": "2026-12-13",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542290",
+    "resumen": "Una estudiante en una fotografía sexualmente explícita que nunca se tomó. Unos padres que reciben un video del secuestro de su hija que nunca ocurrió. Un ministro de Relaciones Exteriores que parece pronunciar palabras que jamás dijo. Bienvenidos al mundo de…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
     "fecha": "2026-12-12",
@@ -154,14 +162,6 @@ window.NOTICIAS={
     "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Acceso al agua, servicios de salud reproductiva, Siria, Irán… Las noticias del martes",
-    "fecha": "2026-12-08",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542264",
-    "resumen": "Guterres pide garantizar el acceso universal al agua. Se necesitan 1000 millones de dólares para atender a 26 millones de mujeres en crisis humanitarias. Casi cuatro millones de sirios han regresado a sus hogares en dos años. Türk denuncia el agravamiento de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/12-10-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
-    "destacada": true
    }
   ],
   "derechos": [
