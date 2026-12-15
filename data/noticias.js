@@ -1,8 +1,40 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-14T10:51:27Z",
+ "actualizado": "2026-12-15T08:46:12Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "\"Imperfecta, sí. Pero imprescindible\": Guterres hace balance de una década al frente de la ONU",
+    "fecha": "2026-12-14",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542297",
+    "resumen": "Guterres se mostró consciente de las fracturas geopolíticas, los conflictos en aumento y la impunidad rampante, que deja abiertas al retirarse de su cargo, pero juró fidelidad a la Organización de por vida.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Ucrania, agricultores, colonialismo… Las noticias del lunes",
+    "fecha": "2026-12-14",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542295",
+    "resumen": "La guerra en Ucrania se intensifica pese al anuncio de una tregua navideña. Los trabajadores agrícolas cobran un 38% menos que el resto. Guterres llama a acabar definitivamente con el colonialismo y sus secuelas.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El Niño amenaza a más de dos millones de niños en Burundi",
+    "fecha": "2026-12-14",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542294",
+    "resumen": "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la llegada de refugiados…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "La violencia creciente en el Nilo Azul de Sudán desplaza a miles de personas",
+    "fecha": "2026-12-14",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542293",
+    "resumen": "En seis semanas, más personas han huido de sus hogares en el Nilo Azul que en los nueve meses anteriores de este año. La violencia creciente en esa región ha desplazado este año a más de 257.000 personas, de los que la mitad son niños, ha destruido…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
     "fecha": "2026-12-13",
@@ -129,38 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542273",
     "resumen": "La artista mexicana convirtió el feminicidio de su hermana en el origen de una obra colectiva que, desde el 2009, ha llegado a 27 países a través de más de 600 instalaciones. Mediante zapatos donados y pintados por ciudadanos, “Zapatos Rojos” mantiene viva…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_Women_Mexico_Feminicidios.png/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El Salvador: La lucha contra las pandillas no puede hacerse a costa de los derechos humanos, advierten expertos de la ONU",
-    "fecha": "2026-12-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542270",
-    "resumen": "Expertos de las Naciones Unidas alertan sobre la vulneración de las garantías judiciales en los procesos colectivos contra presuntos miembros de pandillas en El Salvador. Advierten que nadie debería ser condenado únicamente por sus tatuajes, el lugar donde…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/10-01-2020_UNHCR_El-Salvador.jpg/image560x340cropped.jpg",
-    "destacada": true
-   },
-   {
-    "titulo": "«Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua",
-    "fecha": "2026-12-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542269",
-    "resumen": "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026-UN-Matt-Damon.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
-    "fecha": "2026-12-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542262",
-    "resumen": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Volver a caminar, volver a sonreír: la lucha contra el hambre infantil en Haití",
-    "fecha": "2026-12-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542266",
-    "resumen": "La violencia de los grupos armados y el colapso de la economía han dejado a millones de familias haitianas sin alimentos suficientes. Se estima que más de 253.000 niños menores de cinco años sufrirán desnutrición aguda de aquí a mayo de 2027. En el centro…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
@@ -308,6 +308,13 @@ window.NOTICIAS={
   ],
   "americas": [
    {
+    "titulo": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
+    "fecha": "2026-12-14",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542298",
+    "resumen": "La violencia de los grupos armados está arrebatando la infancia a miles de menores en la región. El fondo para la infancia alerta de que también están expuestos al reclutamiento, la explotación sexual, las amenazas y el desplazamiento forzado.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/09-02-2026-UNICEF-Haiti-02.jpg/image560x340cropped.jpg"
+   },
+   {
     "titulo": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
     "fecha": "2026-12-09",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542274",
@@ -439,13 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542120",
     "resumen": "Haití se enfrenta a una inseguridad alimentaria récord: 6,35 millones de personas en situación de crisis o emergencia entre marzo y junio de 2027, medio millón más que en el mismo período del año anterior, y casi dos millones en nivel de \"urgencia\". La ONU…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-09-2024-WFP-Haiti-02.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Crece la demanda de cuidados de larga duración en América, al tiempo que la población envejece",
-    "fecha": "2026-10-29",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542119",
-    "resumen": "Para 2050, 306 millones de personas en las Américas tendrán 60 años o más, pero solo 15 de los 35 Estados cuentan con un sistema formal y públicamente financiado de cuidados de larga duración, pese a que el 88 % de los países ha incluido el tema en su…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/15-12-2025-UNHCR-Poland-Ukraine.jpg/image560x340cropped.jpg"
    }
   ]
  }

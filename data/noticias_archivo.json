@@ -1,8 +1,53 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-14T10:51:27Z",
-"total": 186,
+"actualizado": "2026-12-15T08:46:12Z",
+"total": 191,
 "notas": [
+{
+"titulo": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
+"fecha": "2026-12-14",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542298",
+"resumen": "La violencia de los grupos armados está arrebatando la infancia a miles de menores en la región. El fondo para la infancia alerta de que también están expuestos al reclutamiento, la explotación sexual, las amenazas y el desplazamiento forzado.",
+"visto": "2026-12-15",
+"derechos": false,
+"americas": true
+},
+{
+"titulo": "\"Imperfecta, sí. Pero imprescindible\": Guterres hace balance de una década al frente de la ONU",
+"fecha": "2026-12-14",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542297",
+"resumen": "Guterres se mostró consciente de las fracturas geopolíticas, los conflictos en aumento y la impunidad rampante, que deja abiertas al retirarse de su cargo, pero juró fidelidad a la Organización de por vida.",
+"visto": "2026-12-15",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Ucrania, agricultores, colonialismo… Las noticias del lunes",
+"fecha": "2026-12-14",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542295",
+"resumen": "La guerra en Ucrania se intensifica pese al anuncio de una tregua navideña. Los trabajadores agrícolas cobran un 38% menos que el resto. Guterres llama a acabar definitivamente con el colonialismo y sus secuelas.",
+"visto": "2026-12-15",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El Niño amenaza a más de dos millones de niños en Burundi",
+"fecha": "2026-12-14",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542294",
+"resumen": "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la llegada de refugiados…",
+"visto": "2026-12-15",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "La violencia creciente en el Nilo Azul de Sudán desplaza a miles de personas",
+"fecha": "2026-12-14",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542293",
+"resumen": "En seis semanas, más personas han huido de sus hogares en el Nilo Azul que en los nueve meses anteriores de este año. La violencia creciente en esa región ha desplazado este año a más de 257.000 personas, de los que la mitad son niños, ha destruido…",
+"visto": "2026-12-15",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
 "fecha": "2026-12-13",
