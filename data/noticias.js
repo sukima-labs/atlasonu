@@ -1,8 +1,16 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-15T08:46:12Z",
+ "actualizado": "2026-12-15T16:54:44Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
+    "fecha": "2026-12-14",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542298",
+    "resumen": "La violencia de los grupos armados está arrebatando la infancia a miles de menores en la región. El fondo para la infancia alerta de que también están expuestos al reclutamiento, la explotación sexual, las amenazas y el desplazamiento forzado.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "\"Imperfecta, sí. Pero imprescindible\": Guterres hace balance de una década al frente de la ONU",
     "fecha": "2026-12-14",
@@ -154,14 +162,6 @@ window.NOTICIAS={
     "resumen": "Las sequías y las inundaciones asociadas a El Niño pueden favorecer la proliferación de mosquitos. La agencia de salud de la ONU en la región insta a los países a reforzar las medidas de prevención ante el repunte del dengue en la región andina y la…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-07-2024-NIAID-mosquito-01.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Los “Zapatos Rojos” de Chauvet representan la ausencia que deja el feminicidio, pero también el amor y la esperanza",
-    "fecha": "2026-12-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542273",
-    "resumen": "La artista mexicana convirtió el feminicidio de su hermana en el origen de una obra colectiva que, desde el 2009, ha llegado a 27 países a través de más de 600 instalaciones. Mediante zapatos donados y pintados por ciudadanos, “Zapatos Rojos” mantiene viva…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_Women_Mexico_Feminicidios.png/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
@@ -312,7 +312,7 @@ window.NOTICIAS={
     "fecha": "2026-12-14",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542298",
     "resumen": "La violencia de los grupos armados está arrebatando la infancia a miles de menores en la región. El fondo para la infancia alerta de que también están expuestos al reclutamiento, la explotación sexual, las amenazas y el desplazamiento forzado.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/09-02-2026-UNICEF-Haiti-02.jpg/image560x340cropped.jpg"
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg"
    },
    {
     "titulo": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
