@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-15T16:54:44Z",
-"total": 191,
+"actualizado": "2026-12-16T05:07:41Z",
+"total": 193,
 "notas": [
+{
+"titulo": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
+"fecha": "2026-12-15",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542300",
+"resumen": "Detrás de ellos giran responsables políticos, hombres de negocios, miembros de las fuerzas de seguridad e intermediarios cuyos intereses convergen, según las circunstancias, con los grupos armados. Esos individuos no están en el régimen de sanciones, pero…",
+"visto": "2026-12-16",
+"derechos": true,
+"americas": true
+},
+{
+"titulo": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi",
+"fecha": "2026-12-15",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542299",
+"resumen": "La IA no solo está mejorando; está mejorando en mejorarse a sí misma, advierte el actor Joseph Gordon-Levitt, defensor mundial de la ONU para la Gobernanza Digital Centrada en el Ser Humano. El Foro de Gobernanza de Internet reúne en Nairobi a unos 11.000…",
+"visto": "2026-12-16",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
 "fecha": "2026-12-14",

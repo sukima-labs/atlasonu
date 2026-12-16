@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-15T16:54:44Z",
+ "actualizado": "2026-12-16T05:07:41Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
+    "fecha": "2026-12-15",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542300",
+    "resumen": "Detrás de ellos giran responsables políticos, hombres de negocios, miembros de las fuerzas de seguridad e intermediarios cuyos intereses convergen, según las circunstancias, con los grupos armados. Esos individuos no están en el régimen de sanciones, pero…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-Adobe-Stock-Haiti.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
+   {
+    "titulo": "La ONU pide una gobernanza de la IA inclusiva en el foro global de internet en Nairobi",
+    "fecha": "2026-12-15",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542299",
+    "resumen": "La IA no solo está mejorando; está mejorando en mejorarse a sí misma, advierte el actor Joseph Gordon-Levitt, defensor mundial de la ONU para la Gobernanza Digital Centrada en el Ser Humano. El Foro de Gobernanza de Internet reúne en Nairobi a unos 11.000…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
     "fecha": "2026-12-14",
@@ -146,25 +162,16 @@ window.NOTICIAS={
     "resumen": "En las cuatro provincias de la República Democrática del Congo afectadas por el ébola donde no hay violencia se ha conseguido detener la transmisión del virus. En las otras cuatro, la epidemia continúa. Ante el riesgo de que la enfermedad se propague a otros…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-01.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Derechos humanos, dengue y chikunguña, marineros, El Salvador… Las noticias del miércoles",
-    "fecha": "2026-12-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542271",
-    "resumen": "Türk alerta del retroceso en la protección de los derechos humanos. El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas. La ONU exige proteger a los marineros de los ataques en zonas de guerra. El Salvador: Expertos alertan de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/01-09-2026-UNICEF-Cambodia-SEA-04.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "El Niño podría favorecer la transmisión del dengue y el chikunguña en las Américas",
-    "fecha": "2026-12-09",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542274",
-    "resumen": "Las sequías y las inundaciones asociadas a El Niño pueden favorecer la proliferación de mosquitos. La agencia de salud de la ONU en la región insta a los países a reforzar las medidas de prevención ante el repunte del dengue en la región andina y la…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-07-2024-NIAID-mosquito-01.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
+   {
+    "titulo": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
+    "fecha": "2026-12-15",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542300",
+    "resumen": "Detrás de ellos giran responsables políticos, hombres de negocios, miembros de las fuerzas de seguridad e intermediarios cuyos intereses convergen, según las circunstancias, con los grupos armados. Esos individuos no están en el régimen de sanciones, pero…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-Adobe-Stock-Haiti.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
     "fecha": "2026-12-12",
@@ -297,16 +304,16 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542105",
     "resumen": "En 2025 se registraron 38.558 violaciones graves, un récord desde la creación del mandato en 1996, y por primera vez las fuerzas gubernamentales son las principales responsables. UNICEF alerta de que más del 70 % de los niños muertos o mutilados lo fueron…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-03.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Una Comisión acusa a Rusia de crímenes de guerra por sus ataques a la energía en Ucrania",
-    "fecha": "2026-10-26",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542104",
-    "resumen": "La Comisión de la ONU advierte de que \"el próximo invierno será más difícil de soportar\" debido a los ataques rusos a la energía. La investigación también documenta la imposición de la llamada educación patriótica y el entrenamiento militar a los niños…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-06.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
+   {
+    "titulo": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
+    "fecha": "2026-12-15",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542300",
+    "resumen": "Detrás de ellos giran responsables políticos, hombres de negocios, miembros de las fuerzas de seguridad e intermediarios cuyos intereses convergen, según las circunstancias, con los grupos armados. Esos individuos no están en el régimen de sanciones, pero…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-Adobe-Stock-Haiti.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Los homicidios de menores en América Latina y el Caribe superan en más de tres veces la media mundial",
     "fecha": "2026-12-14",
@@ -439,13 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542125",
     "resumen": "En Buenos Aires, jóvenes debatieron sobre entornos digitales en el marco de la iniciativa Círculos de la Paz de Naciones Unidas. Desinformación, el impacto de las redes sociales en la salud mental y crecer en la era de la inteligencia artificial fueron los…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/29-10-2026_UN_Argentina_1.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Haití: la inseguridad alimentaria en camino de alcanzar niveles récord",
-    "fecha": "2026-10-29",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542120",
-    "resumen": "Haití se enfrenta a una inseguridad alimentaria récord: 6,35 millones de personas en situación de crisis o emergencia entre marzo y junio de 2027, medio millón más que en el mismo período del año anterior, y casi dos millones en nivel de \"urgencia\". La ONU…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-09-2024-WFP-Haiti-02.jpg/image560x340cropped.jpg"
    }
   ]
  }
