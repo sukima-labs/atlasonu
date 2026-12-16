@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-16T05:07:41Z",
-"total": 193,
+"actualizado": "2026-12-16T10:18:13Z",
+"total": 195,
 "notas": [
+{
+"titulo": "Cuba atraviesa el año más difícil de su historia reciente",
+"fecha": "2026-12-15",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542303",
+"resumen": "La crisis de combustible, agravada por las sanciones estadounidenses, afecta cada vez más al transporte, el abastecimiento de agua, la atención sanitaria y la distribución de alimentos. La actividad económica está prácticamente paralizada y se estima que el…",
+"visto": "2026-12-16",
+"derechos": false,
+"americas": true
+},
+{
+"titulo": "Homicidios en América Latina, Cuba, Colombia, Venezuela, Haití… Las noticias del martes",
+"fecha": "2026-12-15",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542301",
+"resumen": "Los niños de América Latina sufren una tasa de homicidios tres veces superior a la media mundial. La ONU alerta de que la crisis económica y energética agravará las necesidades humanitarias en Cuba. La violencia en Colombia deja 128.000 desplazados y más de…",
+"visto": "2026-12-16",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
 "fecha": "2026-12-15",
