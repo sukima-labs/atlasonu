@@ -1,8 +1,32 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-16T20:23:42Z",
+ "actualizado": "2026-12-17T03:21:05Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
+    "fecha": "2026-12-16",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542307",
+    "resumen": "Israel ha reconocido que disparó contra la posición, aunque afirma que se trató de un hecho involuntario y asegura que llevará a cabo una investigación. Los fallecidos son de nacionalidad nepalí. Otros doce soldados de ese país resultaron heridos.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "De la inteligencia artificial a los conflictos mundiales: Guterres repasa una “década de extremos”",
+    "fecha": "2026-12-16",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542306",
+    "resumen": "Se normaliza la guerra y la cooperación internacional retrocede, afirma el responsable de la ONU al hacer balance durante su última rueda de prensa en Nueva York.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Secretario General, economía de América Latina, Haití, IA… Las noticias del miércoles",
+    "fecha": "2026-12-16",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542304",
+    "resumen": "Guterres se despide como Secretario General: \"La ONU no puede hacer cada vez más con cada vez menos\". América Latina crecerá un 2,4% en 2027, pero seguirá atrapada en una década de bajo crecimiento. Más de 30.000 personas huyen de la violencia en Haití en…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Cuba atraviesa el año más difícil de su historia reciente",
     "fecha": "2026-12-15",
@@ -137,30 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542283",
     "resumen": "La periodista colombiana Jineth Bedoya urge a la sociedad a respetar a las mujeres que deciden alzar la voz.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_2.jpg/image560x340cropped.jpg",
-    "destacada": true
-   },
-   {
-    "titulo": "Seguridad alimentaria, opio, explotación reproductiva, derechos humanos… Las noticias del jueves",
-    "fecha": "2026-12-10",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542279",
-    "resumen": "Ocho riesgos marcarán el futuro de la seguridad alimentaria. Myanmar registra la mayor superficie de cultivo de opio en 23 años. Nepal: una experta denuncia la explotación reproductiva de tres menores. El derecho internacional sufre \"el mayor ataque hasta…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/04-05-2026-Unsplash-plastic.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La Conferencia sobre el agua logra compromisos por valor de 53.000 millones",
-    "fecha": "2026-12-10",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542281",
-    "resumen": "La reunión con el objetivo de facilitar el acceso universal al líquido elemento y que cierra hoy sus puertas, logra consigue además la creación de nuevas colaboraciones e importantes nuevas iniciativas.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2015/08/22442/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "En Afganistán, las mujeres son relegadas al encierro tras cinco años de régimen talibán",
-    "fecha": "2026-12-10",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542280",
-    "resumen": "Alrededor de la mitad de las mujeres entrevistadas por ONU Mujeres en Afganistán sale de casa como máximo dos veces al mes y casi tres de cada cuatro se sienten inseguras de hacerlo solas. Las restricciones de los talibanes no solo les impiden estudiar,…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
     "destacada": true
    }
   ],
