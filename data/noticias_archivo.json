@@ -1,8 +1,35 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-17T17:20:01Z",
-"total": 198,
+"actualizado": "2026-12-18T02:25:05Z",
+"total": 201,
 "notas": [
+{
+"titulo": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
+"fecha": "2026-12-17",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542311",
+"resumen": "Desde 1948, cerca de 1100 miembros de las fuerzas de paz han muerto y más de 3000 han resultado heridos en actos hostiles. Tras la muerte de cuatro cascos azules nepalíes en el Golán, el Consejo de Seguridad examina cómo llevar ante la justicia a los…",
+"visto": "2026-12-18",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
+"fecha": "2026-12-17",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542310",
+"resumen": "Un día después de la muerte de cuatro cascos azules nepalíes por disparos del Ejército israelí, el Consejo de Seguridad de la ONU prorroga por unanimidad el mandato de su misión en los Altos del Golán sirio. Desde la caída del régimen de Bashar al Assad,…",
+"visto": "2026-12-18",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
+"fecha": "2026-12-17",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542308",
+"resumen": "La Corte Penal Internacional hace públicas órdenes de detención contra dos altos mandos militares venezolanos. La ONU condena la muerte de cuatro cascos azules en el Golán y prorroga su misión de observación. Las lluvias agravan el sufrimiento de los…",
+"visto": "2026-12-18",
+"derechos": true,
+"americas": false
+},
 {
 "titulo": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
 "fecha": "2026-12-16",

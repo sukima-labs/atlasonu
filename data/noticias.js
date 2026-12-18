@@ -1,8 +1,32 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-17T17:20:01Z",
+ "actualizado": "2026-12-18T02:25:05Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
+    "fecha": "2026-12-17",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542311",
+    "resumen": "Desde 1948, cerca de 1100 miembros de las fuerzas de paz han muerto y más de 3000 han resultado heridos en actos hostiles. Tras la muerte de cuatro cascos azules nepalíes en el Golán, el Consejo de Seguridad examina cómo llevar ante la justicia a los…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
+    "fecha": "2026-12-17",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542310",
+    "resumen": "Un día después de la muerte de cuatro cascos azules nepalíes por disparos del Ejército israelí, el Consejo de Seguridad de la ONU prorroga por unanimidad el mandato de su misión en los Altos del Golán sirio. Desde la caída del régimen de Bashar al Assad,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-01-2026-UNDOF-patrol.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
+    "fecha": "2026-12-17",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542308",
+    "resumen": "La Corte Penal Internacional hace públicas órdenes de detención contra dos altos mandos militares venezolanos. La ONU condena la muerte de cuatro cascos azules en el Golán y prorroga su misión de observación. Las lluvias agravan el sufrimiento de los…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/25-08-2025_Unsplash_Caracas.jpg/image560x340cropped.jpg",
+    "destacada": true
+   },
    {
     "titulo": "Dos cascos azules mueren en un ataque israelí contra una posición de la ONU en los Altos del Golán",
     "fecha": "2026-12-16",
@@ -138,33 +162,16 @@ window.NOTICIAS={
     "resumen": "Los países ricos gastan más de 300 veces más en salud que los pobres. Millones de desplazados afrontan el invierno en viviendas precarias. Las víctimas civiles de la guerra en Ucrania aumentan un 63% en un año. Expertos alertan de amenazas para silenciar a…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/20-08-2026-UNICEF-Guinea-Bissau.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Ucrania: El número de víctimas civiles de la guerra aumenta un 60%",
-    "fecha": "2026-12-11",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542287",
-    "resumen": "Las víctimas civiles de la guerra en Ucrania han aumentado un 63% con respecto al año pasado. Ante el incremento de los ataques rusos, la Organización Mundial de la Salud ha comenzado a distribuir más de 1100 kits de emergencia quirúrgica que permitirán…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-UNICEF-Ukraine-01.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Los países ricos gastan más de 300 veces más en salud por persona que los países pobres, que tienen que pagar la deuda",
-    "fecha": "2026-12-11",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542285",
-    "resumen": "Mientras los gobiernos de los países de ingresos altos destinan una media de 2814 dólares anuales por habitante a la salud, los de los países más pobres apenas invierten nueve. La creciente brecha en la financiación sanitaria, agravada por el peso de la…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/08-10-2026-Adobe-Stock-pregnancy-hypertension.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Jineth Bedoya: Cuando violentas a una comunicadora, le quitas la posibilidad a una comunidad de que pueda informarse",
-    "fecha": "2026-12-10",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542283",
-    "resumen": "La periodista colombiana Jineth Bedoya urge a la sociedad a respetar a las mujeres que deciden alzar la voz.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_2.jpg/image560x340cropped.jpg",
-    "destacada": true
    }
   ],
   "derechos": [
+   {
+    "titulo": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
+    "fecha": "2026-12-17",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542308",
+    "resumen": "La Corte Penal Internacional hace públicas órdenes de detención contra dos altos mandos militares venezolanos. La ONU condena la muerte de cuatro cascos azules en el Golán y prorroga su misión de observación. Las lluvias agravan el sufrimiento de los…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/25-08-2025_Unsplash_Caracas.jpg/image560x340cropped.jpg"
+   },
    {
     "titulo": "Los jefes de pandilla no son más que la punta del iceberg del sistema criminal que corroe a Haití, según expertos",
     "fecha": "2026-12-15",
@@ -297,13 +304,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542112",
     "resumen": "Un debate cargado de alta tensión diplomática se abrió este martes para dirimir una vez más la cuestión del bloqueo económico que el país norteamericano impuso a Cuba en 1960. Mañana miércoles, 28 de octubre, se celebrará la votación.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-10-2015-Unsplash-Havana-Cuba-01.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "Niños en conflictos: 30 años de promesas y un número récord de violaciones",
-    "fecha": "2026-10-26",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542105",
-    "resumen": "En 2025 se registraron 38.558 violaciones graves, un récord desde la creación del mandato en 1996, y por primera vez las fuerzas gubernamentales son las principales responsables. UNICEF alerta de que más del 70 % de los niños muertos o mutilados lo fueron…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-03.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
