@@ -1,6 +1,6 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-19T02:14:45Z",
+ "actualizado": "2026-12-19T16:00:00Z",
  "temas": {
   "todas": [
    {
@@ -25,7 +25,7 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542312",
     "resumen": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/30-12-2025_Wiki_Caracas.jpg/image560x340cropped.jpg",
-    "destacada": false
+    "destacada": true
    },
    {
     "titulo": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
@@ -166,6 +166,13 @@ window.NOTICIAS={
   ],
   "derechos": [
    {
+    "titulo": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
+    "fecha": "2026-12-18",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542312",
+    "resumen": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/30-12-2025_Wiki_Caracas.jpg/image560x340cropped.jpg"
+   },
+   {
     "titulo": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
     "fecha": "2026-12-17",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542308",
@@ -297,13 +304,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542113",
     "resumen": "Con esta son 34 ocasiones desde 1992 que la Asamblea General, el órgano más representativo de la diplomacia internacional, rechaza la medida unilateral. La resolución reitera la exigencia internacional de levantar el bloqueo económico, comercial y financiero…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Graphics%20Library/2026/10/28-10-2026_cuba_voting.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "El embargo de Estados Unidos a Cuba vuelve a la ONU (que ya lo ha rechazado 33 veces)",
-    "fecha": "2026-10-27",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/10/1542112",
-    "resumen": "Un debate cargado de alta tensión diplomática se abrió este martes para dirimir una vez más la cuestión del bloqueo económico que el país norteamericano impuso a Cuba en 1960. Mañana miércoles, 28 de octubre, se celebrará la votación.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/27-10-2015-Unsplash-Havana-Cuba-01.jpg/image560x340cropped.jpg"
    }
   ],
   "americas": [
