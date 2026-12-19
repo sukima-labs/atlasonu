@@ -1,8 +1,35 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-18T16:52:29Z",
-"total": 201,
+"actualizado": "2026-12-19T02:14:45Z",
+"total": 204,
 "notas": [
+{
+"titulo": "Muere un recién nacido por el frío extremo mientras las tormentas azotan los campamentos de desplazados en Gaza",
+"fecha": "2026-12-18",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542315",
+"resumen": "Es el segundo niño que muere por esta causa en lo que va de invierno. La oficina de asuntos humanitarios subraya que los esfuerzos para proteger a las familias de las inclemencias del tiempo se ven obstaculizados por las restricciones impuestas por las…",
+"visto": "2026-12-19",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Líbano: la ONU organiza la retirada de los cascos azules sin definir qué habrá después",
+"fecha": "2026-12-18",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542313",
+"resumen": "Tras 48 años de presencia en el sur del Líbano, la misión de paz de la ONU pondrá fin a su mandato el 31 de diciembre. Una resolución aprobada este viernes por el Consejo de Seguridad permitirá que siga prestando apoyo al Ejército libanés durante su retirada…",
+"visto": "2026-12-19",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
+"fecha": "2026-12-18",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542312",
+"resumen": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir…",
+"visto": "2026-12-19",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
 "fecha": "2026-12-17",

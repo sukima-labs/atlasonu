@@ -1,8 +1,32 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-18T16:52:29Z",
+ "actualizado": "2026-12-19T02:14:45Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Muere un recién nacido por el frío extremo mientras las tormentas azotan los campamentos de desplazados en Gaza",
+    "fecha": "2026-12-18",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542315",
+    "resumen": "Es el segundo niño que muere por esta causa en lo que va de invierno. La oficina de asuntos humanitarios subraya que los esfuerzos para proteger a las familias de las inclemencias del tiempo se ven obstaculizados por las restricciones impuestas por las…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_UNNews_Gaza_Rain_05.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Líbano: la ONU organiza la retirada de los cascos azules sin definir qué habrá después",
+    "fecha": "2026-12-18",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542313",
+    "resumen": "Tras 48 años de presencia en el sur del Líbano, la misión de paz de la ONU pondrá fin a su mandato el 31 de diciembre. Una resolución aprobada este viernes por el Consejo de Seguridad permitirá que siga prestando apoyo al Ejército libanés durante su retirada…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-05-2026-UNIFIL-explosive-ordnance-01.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
+    "fecha": "2026-12-18",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542312",
+    "resumen": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/30-12-2025_Wiki_Caracas.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
     "fecha": "2026-12-17",
@@ -138,30 +162,6 @@ window.NOTICIAS={
     "resumen": "La periodista y defensora indígena ñomndaa lucha con ahínco y empatía para que todas las mujeres puedan ejercer plenamente sus derechos. Una sociedad justa e incluyente es su mayor anhelo.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg",
     "destacada": true
-   },
-   {
-    "titulo": "Ébola, hantavirus y el \"patógeno X\": quién coordina la respuesta cuando los virus traspasan fronteras",
-    "fecha": "2026-12-12",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542286",
-    "resumen": "Los virus no conocen fronteras, y la respuesta a una amenaza sanitaria tampoco puede detenerse en ellas. En \"Aguas internacionales\", el tercer episodio de Sin la ONU, un pasajero atrapado en cuarentena y una epidemióloga de la OMS cuentan cómo se coordina el…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Graphics%20Library/2026/12/111226-who-hantavirus-archive.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "\"El mundo puede cambiar\": los niños toman la palabra en el 80º aniversario de UNICEF",
-    "fecha": "2026-12-11",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542291",
-    "resumen": "¿Por qué algunos niños pueden ir a la escuela y otros no? ¿Por qué unos tienen comida de sobra mientras otros pasan hambre? ¿Por qué tienen que sufrir por guerras que no pueden detener? Estas son algunas de las preguntas que la directora ejecutiva de UNICEF,…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Desigualdad sanitaria, refugiados sin refugio, Ucrania, derechos humanos… Las noticias del viernes",
-    "fecha": "2026-12-11",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542288",
-    "resumen": "Los países ricos gastan más de 300 veces más en salud que los pobres. Millones de desplazados afrontan el invierno en viviendas precarias. Las víctimas civiles de la guerra en Ucrania aumentan un 63% en un año. Expertos alertan de amenazas para silenciar a…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/20-08-2026-UNICEF-Guinea-Bissau.jpg/image560x340cropped.jpg",
-    "destacada": false
    }
   ],
   "derechos": [
