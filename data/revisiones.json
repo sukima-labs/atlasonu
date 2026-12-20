@@ -1,5 +1,29 @@
 [
  {
+  "inicio": "2026-12-20T16:09:47+00:00",
+  "fin": "2026-12-20T16:15:26+00:00",
+  "duracion_s": 339,
+  "quien": "GitHub Actions",
+  "revisado": [
+   "Índice de mandatos de OHCHR",
+   "Biblioteca Digital de la ONU (símbolos)",
+   "Colección de Tratados (ratificaciones)",
+   "Visitas y comunicaciones de OHCHR (países y regiones)",
+   "Textos literales de tratados",
+   "Documentos oficiales por país"
+  ],
+  "documentos_marco": "conservado",
+  "noticias": "ok",
+  "resultado": "sin cambios",
+  "contadores": {
+   "mandatos": 57,
+   "actos": 424,
+   "localizados": 405,
+   "paises": 196,
+   "mecanismos": 33
+  }
+ },
+ {
   "inicio": "2026-12-20T01:55:24+00:00",
   "fin": "2026-12-20T02:01:28+00:00",
   "duracion_s": 364,
@@ -2371,30 +2395,6 @@
    "mandatos": 57,
    "actos": 421,
    "localizados": 401,
-   "paises": 196,
-   "mecanismos": 33
-  }
- },
- {
-  "inicio": "2026-11-03T03:56:50+00:00",
-  "fin": "2026-11-03T04:04:54+00:00",
-  "duracion_s": 484,
-  "quien": "GitHub Actions",
-  "revisado": [
-   "Índice de mandatos de OHCHR",
-   "Biblioteca Digital de la ONU (símbolos)",
-   "Colección de Tratados (ratificaciones)",
-   "Visitas y comunicaciones de OHCHR (países y regiones)",
-   "Textos literales de tratados",
-   "Documentos oficiales por país"
-  ],
-  "documentos_marco": "conservado",
-  "noticias": "ok",
-  "resultado": "cambios en los datos",
-  "contadores": {
-   "mandatos": 57,
-   "actos": 421,
-   "localizados": 402,
    "paises": 196,
    "mecanismos": 33
   }
