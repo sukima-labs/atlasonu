@@ -1,8 +1,40 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-21T02:08:18Z",
+ "actualizado": "2026-12-21T20:21:04Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "La ONU advierte de una hambruna inminente en tres zonas de Sudán del Sur",
+    "fecha": "2026-12-21",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542320",
+    "resumen": "Tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo del año que viene, según advierten varias agencias de la ONU, que reclaman un aumento inmediato de la financiación y acceso humanitario sin obstáculos.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-06-2025-UNICEF-South-Sudan.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Mucho más que un juego: el baloncesto ayuda a los jóvenes a encontrar oportunidades y protegerse del extremismo",
+    "fecha": "2026-12-21",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542319",
+    "resumen": "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida. Con motivo…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_Basketball.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El Foro de Gobernanza de Internet concluye con un llamamiento a una IA responsable",
+    "fecha": "2026-12-18",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542318",
+    "resumen": "Mientras la inteligencia artificial transforma el panorama digital y miles de millones de personas siguen sin conexión, el Foro de Gobernanza de Internet concluyó en Nairobi con un llamamiento a adoptar enfoques más responsables y centrados en las personas…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Antes de dejar su cargo, Guterres reclama continuidad para la reforma de la ONU",
+    "fecha": "2026-12-18",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542317",
+    "resumen": "El responsable de la organización presentó un balance de su iniciativa “ONU80”. Advirtió de que, para continuar las reformas, será necesario mantener la voluntad política de los Estados miembros, realizar inversiones y reforzar la cooperación entre las…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Muere un recién nacido por el frío extremo mientras las tormentas azotan los campamentos de desplazados en Gaza",
     "fecha": "2026-12-18",
@@ -130,38 +162,6 @@ window.NOTICIAS={
     "resumen": "La guerra en Ucrania se intensifica pese al anuncio de una tregua navideña. Los trabajadores agrícolas cobran un 38% menos que el resto. Guterres llama a acabar definitivamente con el colonialismo y sus secuelas.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "El Niño amenaza a más de dos millones de niños en Burundi",
-    "fecha": "2026-12-14",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542294",
-    "resumen": "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la llegada de refugiados…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La violencia creciente en el Nilo Azul de Sudán desplaza a miles de personas",
-    "fecha": "2026-12-14",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542293",
-    "resumen": "En seis semanas, más personas han huido de sus hogares en el Nilo Azul que en los nueve meses anteriores de este año. La violencia creciente en esa región ha desplazado este año a más de 257.000 personas, de los que la mitad son niños, ha destruido…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Sudan-UNICEF.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
-    "fecha": "2026-12-13",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542290",
-    "resumen": "Una estudiante en una fotografía sexualmente explícita que nunca se tomó. Unos padres que reciben un video del secuestro de su hija que nunca ocurrió. Un ministro de Relaciones Exteriores que parece pronunciar palabras que jamás dijo. Bienvenidos al mundo de…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Marcela de Jesús Natalia, la valentía de alzar la voz y ser defensora",
-    "fecha": "2026-12-12",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542284",
-    "resumen": "La periodista y defensora indígena ñomndaa lucha con ahínco y empatía para que todas las mujeres puedan ejercer plenamente sus derechos. Una sociedad justa e incluyente es su mayor anhelo.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg",
-    "destacada": true
    }
   ],
   "derechos": [

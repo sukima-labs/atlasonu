@@ -1,8 +1,44 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-21T02:08:18Z",
-"total": 204,
+"actualizado": "2026-12-21T20:21:04Z",
+"total": 208,
 "notas": [
+{
+"titulo": "La ONU advierte de una hambruna inminente en tres zonas de Sudán del Sur",
+"fecha": "2026-12-21",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542320",
+"resumen": "Tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo del año que viene, según advierten varias agencias de la ONU, que reclaman un aumento inmediato de la financiación y acceso humanitario sin obstáculos.",
+"visto": "2026-12-21",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Mucho más que un juego: el baloncesto ayuda a los jóvenes a encontrar oportunidades y protegerse del extremismo",
+"fecha": "2026-12-21",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542319",
+"resumen": "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida. Con motivo…",
+"visto": "2026-12-21",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El Foro de Gobernanza de Internet concluye con un llamamiento a una IA responsable",
+"fecha": "2026-12-18",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542318",
+"resumen": "Mientras la inteligencia artificial transforma el panorama digital y miles de millones de personas siguen sin conexión, el Foro de Gobernanza de Internet concluyó en Nairobi con un llamamiento a adoptar enfoques más responsables y centrados en las personas…",
+"visto": "2026-12-21",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Antes de dejar su cargo, Guterres reclama continuidad para la reforma de la ONU",
+"fecha": "2026-12-18",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542317",
+"resumen": "El responsable de la organización presentó un balance de su iniciativa “ONU80”. Advirtió de que, para continuar las reformas, será necesario mantener la voluntad política de los Estados miembros, realizar inversiones y reforzar la cooperación entre las…",
+"visto": "2026-12-21",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Muere un recién nacido por el frío extremo mientras las tormentas azotan los campamentos de desplazados en Gaza",
 "fecha": "2026-12-18",
