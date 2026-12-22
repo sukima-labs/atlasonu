@@ -1,8 +1,17 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-22T04:01:59Z",
-"total": 209,
+"actualizado": "2026-12-22T18:04:22Z",
+"total": 211,
 "notas": [
+{
+"titulo": "China confirma tres casos de coronavirus MERS-CoV, uno de ellos mortal",
+"fecha": "2026-12-21",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542322",
+"resumen": "El virus se transmite a las personas a través de camellos y dromedarios infectados y puede causar el síndrome respiratorio de Oriente Medio. La enfermedad se conoce desde 2012. Los tres casos se detectaron en la ciudad china de Urumqi y uno de ellos acabó en…",
+"visto": "2026-12-22",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "RD Congo: el director de la OMS pide paz para poder hacer frente al ébola",
 "fecha": "2026-12-21",
@@ -27,6 +36,15 @@
 "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542319",
 "resumen": "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida. Con motivo…",
 "visto": "2026-12-21",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El Consejo de Seguridad recomienda a Catherine Pollard como Secretaria General interina de la ONU",
+"fecha": "2026-12-21",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542316",
+"resumen": "La propuesta será ahora examinada por la Asamblea General, integrada por 193 miembros, que tiene la autoridad para realizar el nombramiento.",
+"visto": "2026-12-22",
 "derechos": false,
 "americas": false
 },
