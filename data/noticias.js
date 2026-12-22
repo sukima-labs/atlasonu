@@ -1,8 +1,16 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-21T20:21:04Z",
+ "actualizado": "2026-12-22T04:01:59Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "RD Congo: el director de la OMS pide paz para poder hacer frente al ébola",
+    "fecha": "2026-12-21",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542321",
+    "resumen": "Centros de salud saqueados e incendiados, trabajadores sanitarios que huyen y pacientes de ébola en paradero desconocido. En el país africano, la violencia armada está alimentando la epidemia.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "La ONU advierte de una hambruna inminente en tres zonas de Sudán del Sur",
     "fecha": "2026-12-21",
@@ -12,7 +20,7 @@ window.NOTICIAS={
     "destacada": false
    },
    {
-    "titulo": "Mucho más que un juego: el baloncesto ayuda a los jóvenes a encontrar oportunidades y protegerse del extremismo",
+    "titulo": "Mucho más que un juego: el baloncesto ayuda a los jóvenes a protegerse del extremismo",
     "fecha": "2026-12-21",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542319",
     "resumen": "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida. Con motivo…",
@@ -153,14 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542297",
     "resumen": "Guterres se mostró consciente de las fracturas geopolíticas, los conflictos en aumento y la impunidad rampante, que deja abiertas al retirarse de su cargo, pero juró fidelidad a la Organización de por vida.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Ucrania, agricultores, colonialismo… Las noticias del lunes",
-    "fecha": "2026-12-14",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542295",
-    "resumen": "La guerra en Ucrania se intensifica pese al anuncio de una tregua navideña. Los trabajadores agrícolas cobran un 38% menos que el resto. Guterres llama a acabar definitivamente con el colonialismo y sus secuelas.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
