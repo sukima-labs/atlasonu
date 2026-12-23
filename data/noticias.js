@@ -1,8 +1,16 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-23T03:25:07Z",
+ "actualizado": "2026-12-23T17:59:58Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Kenya supera el brote de ébola, mientras los combates en RD Congo comprometen la respuesta",
+    "fecha": "2026-12-23",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542329",
+    "resumen": "Kenya alcanza los 42 días sin registrar nuevos casos del virus de Bundibugyo. En cambio, en la vecina República Democrática del Congo, la violencia armada ha obligado a organizaciones humanitarias a suspender sus actividades o trasladar a su personal. Allí,…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/21-10-2026-WHO-Kenya-ebola.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Catherine Pollard: una carrera entre bastidores en las Naciones Unidas",
     "fecha": "2026-12-22",
@@ -153,14 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542306",
     "resumen": "Se normaliza la guerra y la cooperación internacional retrocede, afirma el responsable de la ONU al hacer balance durante su última rueda de prensa en Nueva York.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Secretario General, economía de América Latina, Haití, IA… Las noticias del miércoles",
-    "fecha": "2026-12-16",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542304",
-    "resumen": "Guterres se despide como Secretario General: \"La ONU no puede hacer cada vez más con cada vez menos\". América Latina crecerá un 2,4% en 2027, pero seguirá atrapada en una década de bajo crecimiento. Más de 30.000 personas huyen de la violencia en Haití en…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
