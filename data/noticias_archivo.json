@@ -1,8 +1,44 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-22T18:04:22Z",
-"total": 211,
+"actualizado": "2026-12-23T03:25:07Z",
+"total": 215,
 "notas": [
+{
+"titulo": "Catherine Pollard: una carrera entre bastidores en las Naciones Unidas",
+"fecha": "2026-12-22",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542328",
+"resumen": "La veterana funcionaria con décadas de experiencia en la Organización, ha sido recomendada por el Consejo de Seguridad para ejercer como Secretaria General interina. Si la Asamblea General la nombra, se convertirá en la primera mujer al frente de la ONU.",
+"visto": "2026-12-23",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Ucrania: cientos de miles de niños se ven obligados a vivir su infancia bajo tierra",
+"fecha": "2026-12-22",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542327",
+"resumen": "Los ataques incesantes obligan a cientos de miles de niños de todo el país a pasar cada vez más tiempo de su infancia bajo tierra, alerta UNICEF.",
+"visto": "2026-12-23",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Los seguros climáticos ayudan a proteger a miles de familias ante la amenaza de El Niño en América Latina",
+"fecha": "2026-12-22",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542326",
+"resumen": "El fenómeno se acerca a su punto máximo, pero sus efectos sobre las cosechas, los medios de vida y la seguridad alimentaria se prolongarán durante 2027. Hasta 16 millones de personas más podrían sufrir hambre aguda en la región a medida que se intensifique.",
+"visto": "2026-12-23",
+"derechos": false,
+"americas": true
+},
+{
+"titulo": "La ONU pide 4600 millones de dólares para atender las necesidades humanitarias en Gaza y Cisjordania",
+"fecha": "2026-12-22",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542325",
+"resumen": "Millones de palestinos tienen dificultades para conseguir lo más básico: seguridad, refugio, alimentos, agua, atención sanitaria y educación. Mientras tanto, las restricciones de acceso impuestas por Israel siguen limitando gravemente la entrada de la ayuda…",
+"visto": "2026-12-23",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "China confirma tres casos de coronavirus MERS-CoV, uno de ellos mortal",
 "fecha": "2026-12-21",
