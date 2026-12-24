@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-23T17:59:58Z",
-"total": 216,
+"actualizado": "2026-12-24T03:20:47Z",
+"total": 218,
 "notas": [
+{
+"titulo": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
+"fecha": "2026-12-23",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542331",
+"resumen": "Natural de Guyana, la veterana funcionaria se convierte en la primera mujer en dirigir las Naciones Unidas. Ocupará el cargo hasta el 28 de febrero de 2027, mientras continúa el proceso para designar a quien sucederá a António Guterres.",
+"visto": "2026-12-24",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Guterres pide convertir la tregua de Navidad en un alto el fuego en Ucrania",
+"fecha": "2026-12-23",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542330",
+"resumen": "A pocos días de concluir su mandato, el responsable de la ONU insta a Kyiv y Moscú a aprovechar las pausas anunciadas por Navidad y Año Nuevo para negociar un verdadero alto el fuego. También pide a los donantes que aumenten la financiación de la ayuda…",
+"visto": "2026-12-24",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Kenya supera el brote de ébola, mientras los combates en RD Congo comprometen la respuesta",
 "fecha": "2026-12-23",
