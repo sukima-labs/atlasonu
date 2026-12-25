@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-24T17:50:51Z",
-"total": 218,
+"actualizado": "2026-12-25T03:11:20Z",
+"total": 220,
 "notas": [
+{
+"titulo": "Sudán lanza una amplia campaña de vacunación contra la polio en plena guerra",
+"fecha": "2026-12-24",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542333",
+"resumen": "A pesar de los combates, el país concluye la segunda fase de una campaña de vacunación en 12 estados, con el objetivo de proteger a 6,6 millones de niños menores de cinco años. Según la agencia de salud de la ONU, la poliomielitis ya ha provocado parálisis…",
+"visto": "2026-12-25",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Ante el auge de la ciberdelincuencia, la ONU insta a los Estados a ratificar su tratado",
+"fecha": "2026-12-24",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542332",
+"resumen": "Desde los programas de secuestro de datos hasta los centros de estafas del sudeste asiático, las redes criminales aprovechan las tecnologías digitales para expandir sus actividades más allá de las fronteras.",
+"visto": "2026-12-25",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
 "fecha": "2026-12-23",

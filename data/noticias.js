@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-24T17:50:51Z",
+ "actualizado": "2026-12-25T03:11:20Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Sudán lanza una amplia campaña de vacunación contra la polio en plena guerra",
+    "fecha": "2026-12-24",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542333",
+    "resumen": "A pesar de los combates, el país concluye la segunda fase de una campaña de vacunación en 12 estados, con el objetivo de proteger a 6,6 millones de niños menores de cinco años. Según la agencia de salud de la ONU, la poliomielitis ya ha provocado parálisis…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Ante el auge de la ciberdelincuencia, la ONU insta a los Estados a ratificar su tratado",
+    "fecha": "2026-12-24",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542332",
+    "resumen": "Desde los programas de secuestro de datos hasta los centros de estafas del sudeste asiático, las redes criminales aprovechan las tecnologías digitales para expandir sus actividades más allá de las fronteras.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
     "fecha": "2026-12-23",
@@ -146,22 +162,6 @@ window.NOTICIAS={
     "resumen": "Desde 1948, cerca de 1100 miembros de las fuerzas de paz han muerto y más de 3000 han resultado heridos en actos hostiles. Tras la muerte de cuatro cascos azules nepalíes en el Golán, el Consejo de Seguridad examina cómo llevar ante la justicia a los…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg",
     "destacada": false
-   },
-   {
-    "titulo": "Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
-    "fecha": "2026-12-17",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542310",
-    "resumen": "Un día después de la muerte de cuatro cascos azules nepalíes por disparos del Ejército israelí, el Consejo de Seguridad de la ONU prorroga por unanimidad el mandato de su misión en los Altos del Golán sirio. Desde la caída del régimen de Bashar al Assad,…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-01-2026-UNDOF-patrol.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Venezuela, Altos del Golán, Palestina, Ecuador… Las noticias del jueves",
-    "fecha": "2026-12-17",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542308",
-    "resumen": "La Corte Penal Internacional hace públicas órdenes de detención contra dos altos mandos militares venezolanos. La ONU condena la muerte de cuatro cascos azules en el Golán y prorroga su misión de observación. Las lluvias agravan el sufrimiento de los…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/Embargoed%202/25-08-2025_Unsplash_Caracas.jpg/image560x340cropped.jpg",
-    "destacada": true
    }
   ],
   "derechos": [
