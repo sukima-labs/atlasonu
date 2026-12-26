@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-25T17:51:05Z",
+ "actualizado": "2026-12-26T03:05:27Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Navidad en Gaza: deseos de paz y justicia para todos",
+    "fecha": "2026-12-25",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542335",
+    "resumen": "En medio de las difíciles condiciones de vida en la Franja, familias palestinas intentan mantener vivas las tradiciones navideñas con celebraciones sencillas y la esperanza de un futuro mejor para sus hijos. Desde la iglesia de la Sagrada Familia, los fieles…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "Un llamado a construir un mundo mejor: el legado del general mexicano Ramón Guardado Sánchez al concluir su misión de paz",
+    "fecha": "2026-12-25",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542334",
+    "resumen": "El primer mexicano en dirigir una misión de paz de la ONU reflexiona sobre su gestión, el valor de proteger vidas y el compromiso de México con la paz.",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNMexico_UNMOGIP_2.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Sudán lanza una amplia campaña de vacunación contra la polio en plena guerra",
     "fecha": "2026-12-24",
@@ -145,22 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542313",
     "resumen": "Tras 48 años de presencia en el sur del Líbano, la misión de paz de la ONU pondrá fin a su mandato el 31 de diciembre. Una resolución aprobada este viernes por el Consejo de Seguridad permitirá que siga prestando apoyo al Ejército libanés durante su retirada…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-05-2026-UNIFIL-explosive-ordnance-01.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
-    "fecha": "2026-12-18",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542312",
-    "resumen": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/30-12-2025_Wiki_Caracas.jpg/image560x340cropped.jpg",
-    "destacada": true
-   },
-   {
-    "titulo": "Los crímenes contra los cascos azules siguen quedando impunes en gran medida",
-    "fecha": "2026-12-17",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542311",
-    "resumen": "Desde 1948, cerca de 1100 miembros de las fuerzas de paz han muerto y más de 3000 han resultado heridos en actos hostiles. Tras la muerte de cuatro cascos azules nepalíes en el Golán, el Consejo de Seguridad examina cómo llevar ante la justicia a los…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],

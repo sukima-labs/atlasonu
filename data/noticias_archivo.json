@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-25T17:51:05Z",
-"total": 220,
+"actualizado": "2026-12-26T03:05:27Z",
+"total": 222,
 "notas": [
+{
+"titulo": "Navidad en Gaza: deseos de paz y justicia para todos",
+"fecha": "2026-12-25",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542335",
+"resumen": "En medio de las difíciles condiciones de vida en la Franja, familias palestinas intentan mantener vivas las tradiciones navideñas con celebraciones sencillas y la esperanza de un futuro mejor para sus hijos. Desde la iglesia de la Sagrada Familia, los fieles…",
+"visto": "2026-12-26",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Un llamado a construir un mundo mejor: el legado del general mexicano Ramón Guardado Sánchez al concluir su misión de paz",
+"fecha": "2026-12-25",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542334",
+"resumen": "El primer mexicano en dirigir una misión de paz de la ONU reflexiona sobre su gestión, el valor de proteger vidas y el compromiso de México con la paz.",
+"visto": "2026-12-26",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Sudán lanza una amplia campaña de vacunación contra la polio en plena guerra",
 "fecha": "2026-12-24",
