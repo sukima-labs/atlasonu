@@ -1,8 +1,17 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-28T02:57:18Z",
-"total": 223,
+"actualizado": "2026-12-28T21:35:52Z",
+"total": 224,
 "notas": [
+{
+"titulo": "Cuba: Guterres condena el ataque militar de Estados Unidos y afirma que viola el derecho internacional",
+"fecha": "2026-12-28",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542337",
+"resumen": "El Secretario General de la ONU instó a Washington y La Habana a abstenerse de emprender nuevas acciones militares y a resolver sus diferencias por la vía diplomática, especialmente ante el deterioro de la situación humanitaria en la isla.",
+"visto": "2026-12-28",
+"derechos": false,
+"americas": true
+},
 {
 "titulo": "La ONU moviliza ayuda en Ecuador ante las inundaciones por El Niño y un derrame de petróleo",
 "fecha": "2026-12-27",
