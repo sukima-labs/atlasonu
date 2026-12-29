@@ -1,8 +1,26 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-29T04:45:33Z",
-"total": 226,
+"actualizado": "2026-12-29T18:55:49Z",
+"total": 228,
 "notas": [
+{
+"titulo": "Ecuador: Más de 57.000 niños necesitan ayuda humanitaria por las inundaciones asociadas a El Niño",
+"fecha": "2026-12-29",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542341",
+"resumen": "Las lluvias y el agua estancada favorecen la proliferación de los mosquitos que transmiten el dengue, una enfermedad que este año ha cobrado la vida de 44 menores de 20 años en el país. UNICEF advierte también del creciente riesgo de desnutrición, violencia…",
+"visto": "2026-12-29",
+"derechos": false,
+"americas": true
+},
+{
+"titulo": "El Consejo de Seguridad se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+"fecha": "2026-12-29",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542340",
+"resumen": "El máximo órgano de seguridad de la ONU aborda este martes la situación en Cuba, un día después de los ataques militares estadounidenses contra la isla. El Secretario General advierte del riesgo de una escalada en un país que ya atraviesa una profunda crisis…",
+"visto": "2026-12-29",
+"derechos": false,
+"americas": true
+},
 {
 "titulo": "Sudán: Los combates en la frontera con Etiopía amenazan con extender la guerra al Cuerno de África",
 "fecha": "2026-12-28",

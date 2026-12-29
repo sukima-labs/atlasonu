@@ -1,8 +1,24 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-29T04:45:33Z",
+ "actualizado": "2026-12-29T18:55:49Z",
  "temas": {
   "todas": [
+   {
+    "titulo": "Ecuador: Más de 57.000 niños necesitan ayuda humanitaria por las inundaciones asociadas a El Niño",
+    "fecha": "2026-12-29",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542341",
+    "resumen": "Las lluvias y el agua estancada favorecen la proliferación de los mosquitos que transmiten el dengue, una enfermedad que este año ha cobrado la vida de 44 menores de 20 años en el país. UNICEF advierte también del creciente riesgo de desnutrición, violencia…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNICEF_Ecuador.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
+   {
+    "titulo": "El Consejo de Seguridad se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+    "fecha": "2026-12-29",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542340",
+    "resumen": "El máximo órgano de seguridad de la ONU aborda este martes la situación en Cuba, un día después de los ataques militares estadounidenses contra la isla. El Secretario General advierte del riesgo de una escalada en un país que ya atraviesa una profunda crisis…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba.jpg/image560x340cropped.jpg",
+    "destacada": false
+   },
    {
     "titulo": "Sudán: Los combates en la frontera con Etiopía amenazan con extender la guerra al Cuerno de África",
     "fecha": "2026-12-28",
@@ -145,22 +161,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542321",
     "resumen": "Centros de salud saqueados e incendiados, trabajadores sanitarios que huyen y pacientes de ébola en paradero desconocido. En el país africano, la violencia armada está alimentando la epidemia.",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "La ONU advierte de una hambruna inminente en tres zonas de Sudán del Sur",
-    "fecha": "2026-12-21",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542320",
-    "resumen": "Tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo del año que viene, según advierten varias agencias de la ONU, que reclaman un aumento inmediato de la financiación y acceso humanitario sin obstáculos.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-06-2025-UNICEF-South-Sudan.jpg/image560x340cropped.jpg",
-    "destacada": false
-   },
-   {
-    "titulo": "Mucho más que un juego: el baloncesto ayuda a los jóvenes a protegerse del extremismo",
-    "fecha": "2026-12-21",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542319",
-    "resumen": "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida. Con motivo…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_Basketball.jpg/image560x340cropped.jpg",
     "destacada": false
    }
   ],
@@ -308,6 +308,20 @@ window.NOTICIAS={
   ],
   "americas": [
    {
+    "titulo": "Ecuador: Más de 57.000 niños necesitan ayuda humanitaria por las inundaciones asociadas a El Niño",
+    "fecha": "2026-12-29",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542341",
+    "resumen": "Las lluvias y el agua estancada favorecen la proliferación de los mosquitos que transmiten el dengue, una enfermedad que este año ha cobrado la vida de 44 menores de 20 años en el país. UNICEF advierte también del creciente riesgo de desnutrición, violencia…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNICEF_Ecuador.jpg/image560x340cropped.jpg"
+   },
+   {
+    "titulo": "El Consejo de Seguridad se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+    "fecha": "2026-12-29",
+    "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542340",
+    "resumen": "El máximo órgano de seguridad de la ONU aborda este martes la situación en Cuba, un día después de los ataques militares estadounidenses contra la isla. El Secretario General advierte del riesgo de una escalada en un país que ya atraviesa una profunda crisis…",
+    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba.jpg/image560x340cropped.jpg"
+   },
+   {
     "titulo": "Cuba: Guterres condena el ataque militar de Estados Unidos y afirma que viola el derecho internacional",
     "fecha": "2026-12-28",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542337",
@@ -432,20 +446,6 @@ window.NOTICIAS={
     "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542203",
     "resumen": "Diez años después de la firma del Acuerdo de Paz en Colombia, el músico César López vuelve a encontrarse con su escopetarra en la sede de las Naciones Unidas. El instrumento, nacido de uno de los episodios más dolorosos de la violencia en Colombia, encierra…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/24-11-26-Cesar_Lopez4_Colombia.jpeg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "La diáspora latinoamericana se triplica 30 años: 48 millones viven fuera de su país de nacimiento",
-    "fecha": "2026-11-23",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542204",
-    "resumen": "Un informe sobre migración y población mide cómo la migración ha alterado nacimientos, defunciones y edades. El resultado es contundente: si desde 1990 el saldo migratorio hubiera sido cero, América del Norte tendría hoy un 23% menos de habitantes, Oceanía…",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-03-2026-IOM-Colombia-07.jpg/image560x340cropped.jpg"
-   },
-   {
-    "titulo": "El Darién se vacía: los cruces caen un 90 %, mientras nace una gran ruta migratoria hacia el sur de América",
-    "fecha": "2026-11-18",
-    "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542188",
-    "resumen": "Muchos venezolanos están regresando a casa y muchos cubanos se están instalando en Brasil y Uruguay. \"La migración no ha parado: la gente busca nuevas rutas y otras direcciones\", señala la agencia de la ONU para las migraciones.",
-    "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-11-2025_UNODC_trafficking3.jpg/image560x340cropped.jpg"
    }
   ]
  }
