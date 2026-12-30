@@ -1,6 +1,6 @@
 window.NOTICIAS={
  "fuente": "Noticias ONU (news.un.org)",
- "actualizado": "2026-12-29T18:55:49Z",
+ "actualizado": "2026-12-30T03:37:39Z",
  "temas": {
   "todas": [
    {
@@ -12,10 +12,10 @@ window.NOTICIAS={
     "destacada": false
    },
    {
-    "titulo": "El Consejo de Seguridad se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+    "titulo": "El Consejo de Seguridad de la ONU se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
     "fecha": "2026-12-29",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542340",
-    "resumen": "El máximo órgano de seguridad de la ONU aborda este martes la situación en Cuba, un día después de los ataques militares estadounidenses contra la isla. El Secretario General advierte del riesgo de una escalada en un país que ya atraviesa una profunda crisis…",
+    "resumen": "Washington defiende su intervención militar, mientras La Habana pide a la ONU que impida una nueva agresión y asegura que sus fuerzas armadas están listas para combatir. En un Consejo de Seguridad profundamente dividido, António Guterres advierte del riesgo…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba.jpg/image560x340cropped.jpg",
     "destacada": false
    },
@@ -315,10 +315,10 @@ window.NOTICIAS={
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNICEF_Ecuador.jpg/image560x340cropped.jpg"
    },
    {
-    "titulo": "El Consejo de Seguridad se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+    "titulo": "El Consejo de Seguridad de la ONU se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
     "fecha": "2026-12-29",
     "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542340",
-    "resumen": "El máximo órgano de seguridad de la ONU aborda este martes la situación en Cuba, un día después de los ataques militares estadounidenses contra la isla. El Secretario General advierte del riesgo de una escalada en un país que ya atraviesa una profunda crisis…",
+    "resumen": "Washington defiende su intervención militar, mientras La Habana pide a la ONU que impida una nueva agresión y asegura que sus fuerzas armadas están listas para combatir. En un Consejo de Seguridad profundamente dividido, António Guterres advierte del riesgo…",
     "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba.jpg/image560x340cropped.jpg"
    },
    {
