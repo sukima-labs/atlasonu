@@ -1,8 +1,35 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2026-12-30T18:32:43Z",
-"total": 228,
+"actualizado": "2026-12-31T03:47:52Z",
+"total": 231,
 "notas": [
+{
+"titulo": "Cuba: Expertos independientes advierten que ningún Estado está a salvo si las potencias pueden “derrocar gobiernos a su antojo”",
+"fecha": "2026-12-30",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542344",
+"resumen": "Diez expertos en derechos humanos califican los ataques militares de Estados Unidos contra la isla de “acto de agresión” y exigen el cese inmediato del uso de la fuerza. Advierten que la intervención militar agrava la emergencia humanitaria y piden la…",
+"visto": "2026-12-31",
+"derechos": true,
+"americas": true
+},
+{
+"titulo": "Líbano: La ONU inicia la retirada de sus cascos azules tras casi medio siglo de presencia en el país",
+"fecha": "2026-12-30",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542343",
+"resumen": "El Secretario General pide el cese total de las hostilidades, la retirada de las fuerzas israelíes del territorio libanés y el desarme de todos los grupos armados. La salida de los efectivos de la ONU, que deberá completarse en el plazo de un año, comienza…",
+"visto": "2026-12-31",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "El brote de ébola supera los 14.000 casos y las 7000 muertes en la República Democrática del Congo",
+"fecha": "2026-12-30",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542342",
+"resumen": "Una de cada dos personas que contraen el virus muere. Aunque cuatro provincias están a punto de ser declaradas libres de ébola, la violencia armada y la desconfianza de las comunidades dificultan los esfuerzos por contener la epidemia en el este del país.…",
+"visto": "2026-12-31",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Ecuador: Más de 57.000 niños necesitan ayuda humanitaria por las inundaciones asociadas a El Niño",
 "fecha": "2026-12-29",
