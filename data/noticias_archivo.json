@@ -1,8 +1,44 @@
 {
 "fuente": "Noticias ONU (news.un.org)",
-"actualizado": "2027-01-01T03:54:45Z",
-"total": 231,
+"actualizado": "2027-01-01T18:57:21Z",
+"total": 235,
 "notas": [
+{
+"titulo": "Ucrania: el Alto Comisionado pide respetar la tregua de Año Nuevo",
+"fecha": "2026-12-31",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542348",
+"resumen": "El llamamiento llega después de que los recientes ataques rusos a gran escala contra las infraestructuras energéticas de Ucrania hayan agravado considerablemente las condiciones de vida de la población en pleno invierno. Uno de ellos dañó instalaciones…",
+"visto": "2027-01-01",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "Gaza y Cisjordania: continúan los ataques mortales y la violencia contra los palestinos",
+"fecha": "2026-12-31",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542347",
+"resumen": "En su último balance, la Oficina de Derechos Humanos denuncia la persistencia de los asesinatos, las expulsiones forzosas y las violaciones de los derechos fundamentales en los Territorios Palestinos Ocupados. Hasta finales de diciembre, se han producido…",
+"visto": "2027-01-01",
+"derechos": true,
+"americas": false
+},
+{
+"titulo": "La ONU recorta su presupuesto a 3390 millones de dólares para 2027",
+"fecha": "2026-12-31",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542346",
+"resumen": "Además del presupuesto, la Asamblea General aprueba varias reformas importantes, entre ellas las que afectan a las condiciones de empleo del personal. Estos cambios se enmarcan en los esfuerzos de modernización de la iniciativa ONU80.",
+"visto": "2027-01-01",
+"derechos": false,
+"americas": false
+},
+{
+"titulo": "12 razones para ser optimistas sobre la salud mundial en 2027",
+"fecha": "2026-12-31",
+"enlace": "https://news.un.org/feed/view/es/story/2026/12/1542345",
+"resumen": "Pese a los conflictos, los desastres y las dificultades de financiación que siguen afectando al sector de la salud en todo el mundo, en 2026 se lograron importantes avances en la prevención y el tratamiento de enfermedades, que permitieron salvar vidas y…",
+"visto": "2027-01-01",
+"derechos": false,
+"americas": false
+},
 {
 "titulo": "Cuba: Expertos independientes advierten que ningún Estado está a salvo si las potencias pueden “derrocar gobiernos a su antojo”",
 "fecha": "2026-12-30",
